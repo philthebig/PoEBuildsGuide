@@ -1232,8 +1232,10 @@ body.no-scroll { overflow: hidden; }
 .poe2-link:hover, .poe2-link.active { background: rgba(111, 180, 214, 0.18); color: #fff; }
 body.poe2 { --gold: #7fc0de; --gold-bright: #bfe3f2; --gold-deep: #3e86a8; --line: rgba(111, 180, 214, 0.22); --line-strong: rgba(111, 180, 214, 0.45); }
 body.poe2 .btn-gold { background: linear-gradient(180deg, #bfe3f2, #6fb4d6); color: #0d1418; }
-.poe2-home .poe2-card { max-width: 34rem; display: block; border: 1px solid #3e86a8; border-radius: var(--radius); padding: 1rem 1.1rem; background: rgba(27, 24, 20, 0.7); }
-.poe2-home .poe2-card:hover { border-color: #7fc0de; transform: translateY(-2px); }
+.poe2-card { display: block; border: 1px solid #3e86a8; border-radius: var(--radius); padding: 1rem 1.1rem; background: rgba(27, 24, 20, 0.7); }
+.poe2-card:hover { border-color: #7fc0de; transform: translateY(-2px); }
+.poe2-card.featured { border-color: #7fc0de; box-shadow: 0 0 0 1px rgba(127, 192, 222, 0.35), var(--shadow); }
+.poe2-grid { margin: 0.8rem 0 0.4rem; }
 .poe2-home h2 .status-poe2 { margin-left: 0.6rem; vertical-align: middle; }
 .tag { display: inline-block; font: 700 0.62rem var(--font-ui); letter-spacing: 0.07em; padding: 0.06rem 0.38rem 0.03rem; border-radius: 4px; vertical-align: 0.1em; white-space: nowrap; }
 .tag-unc { color: #1a1206; background: #e0b25a; }

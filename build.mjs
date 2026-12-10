@@ -12,7 +12,14 @@ const builds = fs.readdirSync(path.join(ROOT, "builds"))
   .map((f) => JSON.parse(fs.readFileSync(path.join(ROOT, "builds", f), "utf8")))
   .sort((a, b) => (a.order ?? 99) - (b.order ?? 99));
 const featured = builds.find((b) => b.featured) || builds[0];
-const poe2 = (await import("./poe2/sword-knight.mjs")).default;
+// PoE 2 area: a hub page (/poe2) plus one page per build module in poe2/builds/ (/poe2/<slug>).
+const poe2Hub = (await import("./poe2/hub.mjs")).default;
+const poe2Builds = (await Promise.all(fs.readdirSync(path.join(ROOT, "poe2", "builds"))
+  .filter((f) => f.endsWith(".mjs"))
+  .map(async (f) => ({ file: f, mod: (await import(`./poe2/builds/${f}`)).default }))))
+  .map(({ file, mod }) => { if (`${mod.slug}.mjs` !== file) throw new Error(`poe2/builds/${file}: slug must match the file name`); return mod; })
+  .sort((a, b) => (a.order ?? 99) - (b.order ?? 99));
+const poe2Featured = poe2Builds.find((b) => b.featured) || poe2Builds[0];
 const readJson = (p, dflt) => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, p), "utf8")); } catch { return dflt; } };
 const hl = readJson("highlight.json", {});
 const viewerCfg = readJson("viewer.json", {});
@@ -55,6 +62,16 @@ for (const b of builds) {
   const ids = new Set();
   const walk = (o) => { if (Array.isArray(o)) o.forEach(walk); else if (o && typeof o === "object") { if (o.id && typeof o.id === "string" && o.text !== undefined) { if (ids.has(o.id)) throw new Error(`${b.slug}: duplicate step id ${o.id}`); ids.add(o.id); } Object.values(o).forEach(walk); } };
   walk(b.leveling.acts);
+}
+
+{
+  const keys = new Set([poe2Hub.storageKey]);
+  for (const p of poe2Builds) {
+    for (const k of ["slug", "storageKey", "status", "hero", "stages", "before", "after", "callouts"]) if (!p[k]) throw new Error(`poe2/${p.slug || "?"}: missing ${k}`);
+    if (keys.has(p.storageKey)) throw new Error(`poe2/${p.slug}: storageKey ${p.storageKey} is used twice`);
+    keys.add(p.storageKey);
+  }
+  if (!poe2Builds.some((p) => p.slug === poe2Hub.legacyHashTarget)) throw new Error("poe2 hub: legacyHashTarget does not match a build");
 }
 
 // ---------- shared pieces
@@ -104,10 +121,18 @@ const switcher = (current) => `<label class="build-switch"><span class="sr-only"
       ${builds.map((b) => `<option value="/builds/${b.slug}"${current === b.slug ? " selected" : ""}>${esc(b.name)} — ${esc(b.status)}</option>`).join("")}
       </optgroup>
       <optgroup label="Path of Exile 2 · 1.0">
-      <option value="/poe2"${current === "poe2" ? " selected" : ""}>${esc(poe2.hero.title)} — launch plan</option>
+      <option value="/poe2"${current === "poe2" ? " selected" : ""}>PoE 2 launch plan (both characters)</option>
+      ${poe2Builds.map((p) => `<option value="/poe2/${p.slug}"${current === `poe2:${p.slug}` ? " selected" : ""}>${esc(p.hero.title)} — ${esc(p.status)}</option>`).join("")}
       </optgroup>
     </select></label>`;
 const poe2Link = (active) => `<a class="btn poe2-link hide-sm${active ? " active" : ""}" href="/poe2">PoE 2 · 1.0</a>`;
+const poe2Toc = (activeSlug) => `<li><a class="build-link${activeSlug === "hub" ? " active-build" : ""}" href="/poe2">Launch plan (both characters)</a></li>${poe2Builds.map((p) => `<li><a class="build-link${activeSlug === p.slug ? " active-build" : ""}" href="/poe2/${p.slug}">${esc(p.hero.title)} <span class="status-tag status-poe2">${esc(p.status)}</span></a></li>`).join("")}`;
+const poe2Card = (p) => `<a class="build-card poe2-card${p.featured ? " featured" : ""}" href="/poe2/${p.slug}">
+        <span class="status-tag status-poe2">${esc(p.status)}</span>
+        <h2>${esc(p.hero.title)}</h2>
+        <p class="build-class">${esc(p.listBlurb)} · patch ${esc(p.patch)}</p>
+        <p>${esc(p.homeBlurb)}</p>
+      </a>`;
 
 // ---------- build page
 const LEGEND = `<div class="hl-legend" aria-label="Color legend"><b>Legend</b>
@@ -153,7 +178,7 @@ function buildPage(b) {
       <h2 class="toc-builds">Builds</h2>
       <ul class="toc">${builds.map((x) => `<li><a class="build-link${x.slug === b.slug ? " active-build" : ""}" href="/builds/${x.slug}">${esc(x.name)} <span class="status-tag ${statusClass(x.status)}">${esc(x.status)}</span></a></li>`).join("")}<li><a class="build-link" href="/">All builds</a></li></ul>
       <h2 class="toc-builds">Path of Exile 2</h2>
-      <ul class="toc"><li><a class="build-link" href="/poe2">${esc(poe2.hero.title)} <span class="status-tag status-poe2">PoE 2 · 1.0</span></a></li></ul>
+      <ul class="toc">${poe2Toc(null)}</ul>
     </aside>
     <main class="main" id="top">
       <section class="hero">${rain}<div class="hero-glow" aria-hidden="true"></div>
@@ -227,13 +252,8 @@ function homePage() {
     </div>
     <section class="section poe2-home" id="poe2-home">
       <h2>Path of Exile 2 — 1.0 <span class="status-tag status-poe2">separate from PoE 1</span></h2>
-      <p>A separate area for the PoE 2 full release (Fri Dec 11 2026, 2 PM Toronto). Its checklist progress is stored separately from the PoE 1 builds.</p>
-      <a class="build-card poe2-card" href="/poe2">
-        <span class="status-tag status-poe2">${esc(poe2.status)}</span>
-        <h2>${esc(poe2.hero.title)}</h2>
-        <p class="build-class">${esc(poe2.listBlurb)} · patch ${esc(poe2.patch)}</p>
-        <p>${esc(poe2.homeBlurb)}</p>
-      </a>
+      <p>A separate area for the PoE 2 full release (Fri Dec 11 2026, 2 PM Toronto): ${esc(poe2Featured.hero.title)} for launch weekend, then the next character mid-week. <a href="/poe2">Open the launch plan</a>. Checklist progress is stored separately from the PoE 1 builds and per PoE 2 build.</p>
+      <div class="build-grid poe2-grid">${poe2Builds.map(poe2Card).join("\n")}</div>
     </section>
     <section class="section">${common.launch ? `<h2>${esc(common.launch.title)}</h2>${common.launch.html}` : ""}</section>
     <footer class="footer">Personal reference for GreySky. Not affiliated with Grinding Gear Games.</footer>
@@ -268,7 +288,7 @@ function poe2Page(p) {
     <button class="btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="sidebar" aria-label="Open table of contents">☰</button>
     ${brand(`PoE 2 · 1.0 · ${p.status}`).replace(esc(common.site.kicker), "GreySky · Path of Exile 2")}
     <div class="header-actions">
-      ${poe2Link(true)}${switcher("poe2")}
+      ${poe2Link(true)}${switcher(`poe2:${p.slug}`)}
       <span class="progress-chip" id="progress-chip"><strong>0</strong> / 0 steps done</span>
     </div>
   </header>
@@ -278,7 +298,7 @@ function poe2Page(p) {
       <h2>Contents</h2>
       <nav aria-label="On this page"><ul class="toc">${toc.map(([id, t]) => `<li><a href="#${esc(id)}">${esc(t)}</a></li>`).join("")}</ul></nav>
       <h2 class="toc-builds">Path of Exile 2</h2>
-      <ul class="toc"><li><a class="build-link active-build" href="/poe2">${esc(p.hero.title)} <span class="status-tag status-poe2">PoE 2 · 1.0</span></a></li></ul>
+      <ul class="toc">${poe2Toc(p.slug)}</ul>
       <h2 class="toc-builds">Path of Exile 1 · 3.30</h2>
       <ul class="toc">${builds.map((x) => `<li><a class="build-link" href="/builds/${x.slug}">${esc(x.name)} <span class="status-tag ${statusClass(x.status)}">${esc(x.status)}</span></a></li>`).join("")}<li><a class="build-link" href="/">All builds</a></li></ul>
     </aside>
@@ -293,13 +313,13 @@ function poe2Page(p) {
       ${p.before.map((s) => `<section class="section" id="${esc(s.id)}"><h2>${esc(s.title)}</h2>${s.html}</section>`).join("\n")}
       <section class="section" id="leveling">
         <h2>Leveling by stage</h2>
-        <p>Stages follow the gem levels creators listed (FGKorbyn21, Mordarim). The tree is not published, so there are no passive point lists here: ${"<strong>pending</strong>"}. Tick steps as you go; progress saves in this browser only, separate from PoE 1.</p>
+        <p>${p.levelingIntro || "Tick steps as you go; progress saves in this browser only."}</p>
         <div class="act-jump" role="navigation" aria-label="Jump to stage"><span>I’m in stage</span>${p.stages.map((st) => `<button type="button" data-goto-act="${st.n}">${st.n}</button>`).join("")}</div>
         ${p.stages.map(stageBlock).join("\n")}
-        <p><button class="btn" type="button" id="reset-progress">Reset PoE 2 progress</button></p>
+        <p><button class="btn" type="button" id="reset-progress">Reset progress for this build</button></p>
       </section>
       ${p.after.map((s) => `<section class="section" id="${esc(s.id)}"><h2>${esc(s.title)}</h2>${s.html}</section>`).join("\n")}
-      <footer class="footer">Personal reference for GreySky · Path of Exile 2 area, patch ${esc(p.patch)}. Progress is saved only in this browser. Not affiliated with Grinding Gear Games. <a href="/">PoE 1 builds</a></footer>
+      <footer class="footer">Personal reference for GreySky · Path of Exile 2 area, patch ${esc(p.patch)}, compiled ${esc(p.compiled || "")}. Progress is saved only in this browser. Not affiliated with Grinding Gear Games. <a href="/poe2">PoE 2 plan</a> · <a href="/">PoE 1 builds</a></footer>
     </main>
   </div>
   <script src="/app.js"></script>
@@ -307,11 +327,67 @@ function poe2Page(p) {
 </html>`;
 }
 
+// ---------- PoE 2 hub (/poe2): the plan, shared launch info, build cards, shortlist
+function poe2HubPage(h) {
+  const ids = new Set();
+  for (const s of h.sections) for (const m of String(s.html).matchAll(/id="([^"]+)"/g)) { if (ids.has(m[1])) throw new Error("poe2 hub: duplicate id " + m[1]); ids.add(m[1]); }
+  const toc = [["plan", "The plan"], ["builds", "Builds"], ...h.sections.map((s) => [s.id, s.title])];
+  return `${head("PoE 2 1.0 — launch plan", h.hero.lede.replace(/<[^>]+>/g, ""))}
+<body class="poe2" data-storage-key="${esc(h.storageKey)}" data-build="poe2-hub">
+  <header class="site-header">
+    <button class="btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="sidebar" aria-label="Open table of contents">☰</button>
+    ${brand("PoE 2 · 1.0 · Launch plan").replace(esc(common.site.kicker), "GreySky · Path of Exile 2")}
+    <div class="header-actions">${poe2Link(true)}${switcher("poe2")}</div>
+  </header>
+  <div class="overlay" id="overlay"></div>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar">
+      <h2>Contents</h2>
+      <nav aria-label="On this page"><ul class="toc">${toc.map(([id, t]) => `<li><a href="#${esc(id)}">${esc(t)}</a></li>`).join("")}</ul></nav>
+      <h2 class="toc-builds">Path of Exile 2</h2>
+      <ul class="toc">${poe2Toc("hub")}</ul>
+      <h2 class="toc-builds">Path of Exile 1 · 3.30</h2>
+      <ul class="toc">${builds.map((x) => `<li><a class="build-link" href="/builds/${x.slug}">${esc(x.name)} <span class="status-tag ${statusClass(x.status)}">${esc(x.status)}</span></a></li>`).join("")}<li><a class="build-link" href="/">All builds</a></li></ul>
+    </aside>
+    <main class="main" id="top">
+      <section class="hero">${rain}<div class="hero-glow" aria-hidden="true"></div>
+        <p class="eyebrow">${esc(h.hero.eyebrow)} <span class="status-tag status-poe2">PoE 2 only</span></p>
+        <h1>${esc(h.hero.title)}</h1>
+        <p class="lede">${h.hero.lede}</p>
+        <div class="meta-row">${h.hero.pills.map((x) => `<span class="pill">${esc(x)}</span>`).join("")}</div>
+        <p><a class="btn btn-gold" href="/poe2/${poe2Featured.slug}">Open the weekend build: ${esc(poe2Featured.hero.title)}</a></p>
+      </section>
+      <section class="section" id="plan"><h2>The plan</h2>
+        <div class="rot"><ol class="rot-steps">${h.plan.map(([when, what, why], i) => `<li><span class="rot-n">${i + 1}</span><div><strong>${esc(when)} · ${esc(what)}</strong><br>${esc(why)}</div></li>`).join("")}</ol></div>
+      </section>
+      <section class="section" id="builds"><h2>Builds</h2>
+        <div class="build-grid poe2-grid">${poe2Builds.map(poe2Card).join("\n")}</div>
+      </section>
+      ${h.sections.map((s) => `<section class="section" id="${esc(s.id)}"><h2>${esc(s.title)}</h2>${s.html}</section>`).join("\n")}
+      <footer class="footer">Personal reference for GreySky · Path of Exile 2 area. Progress is saved only in this browser. Not affiliated with Grinding Gear Games. <a href="/">PoE 1 builds</a></footer>
+    </main>
+  </div>
+  <script>
+    // Before Dec 10 /poe2 was the sword guide itself: send its old anchors (/poe2#pending, /poe2#act-3, ...) to that page.
+    (function () {
+      var h = decodeURIComponent(location.hash.slice(1));
+      if (!h || document.getElementById(h)) return;
+      if (h === "reference") { location.replace("#shortlist"); return; }
+      location.replace("/poe2/${esc(h.legacyHashTarget)}#" + encodeURIComponent(h));
+    })();
+  </script>
+  <script src="/app.js"></script>
+</body>
+</html>`;
+}
+
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(path.join(OUT, "builds"), { recursive: true });
+fs.mkdirSync(path.join(OUT, "poe2"), { recursive: true });
 fs.writeFileSync(path.join(OUT, "index.html"), homePage());
 for (const b of builds) fs.writeFileSync(path.join(OUT, "builds", `${b.slug}.html`), buildPage(b));
-fs.writeFileSync(path.join(OUT, "poe2.html"), poe2Page(poe2));
+fs.writeFileSync(path.join(OUT, "poe2.html"), poe2HubPage(poe2Hub));
+for (const p of poe2Builds) fs.writeFileSync(path.join(OUT, "poe2", `${p.slug}.html`), poe2Page(p));
 for (const f of ["styles.css", "app.js", "viewer.js"]) fs.copyFileSync(path.join(ROOT, f), path.join(OUT, f));
 for (const d of ["data", "assets"]) if (fs.existsSync(path.join(ROOT, d))) fs.cpSync(path.join(ROOT, d), path.join(OUT, d), { recursive: true, filter: (p) => !p.endsWith(".raw.json") && !/[\\/]assets[\\/]art([\\/]|$)/.test(p) });
-console.log(`Built PoE 2 page (poe2.html). Built home + ${builds.length} builds: ${builds.map((b) => b.slug).join(", ")} (featured: ${featured.slug})`);
+console.log(`Built PoE 2 hub + ${poe2Builds.length} PoE 2 builds: ${poe2Builds.map((p) => p.slug).join(", ")}. Built home + ${builds.length} builds: ${builds.map((b) => b.slug).join(", ")} (featured: ${featured.slug})`);
