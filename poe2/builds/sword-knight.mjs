@@ -12,9 +12,11 @@ const card = (slot, tag, gems) => ({ slot, nlink: tag, gems });
 
 export default {
   slug: "sword-knight",
+  order: 2,
   storageKey: "poe2-1-0-sword-knight",
   title: "PoE 2 — 1.0 · Sword Duelist (Master at Arms pick, Knight alternative)",
-  status: "Launch plan · PoE 2 1.0",
+  status: "Second character · mid-week",
+  levelingIntro: `Stages follow the gem levels creators listed (FGKorbyn21, Mordarim). The tree is not published, so there are no passive point lists here: <strong>pending</strong>. Tick steps as you go; progress saves in this browser only, separate from PoE 1 and from the other PoE 2 builds.`,
   patch: "1.0.0 (official notes, Dec 7 2026 PST, with GGG’s Dec 8 and Dec 10 updates)",
   compiled: "Tue Dec 8 2026, updated Thu Dec 10 2026 (America/Toronto)",
   listBlurb: "Duelist → Master at Arms (Knight alternative)",
@@ -22,10 +24,12 @@ export default {
   hero: {
     eyebrow: "Path of Exile 2 · Full Release 1.0 · Conquerors of Wraeclast",
     title: "Duelist Master at Arms, two-handed sword",
-    lede: "Phil’s PoE 2 launch build: Bloodied Blade + Charged Slash while leveling, Cyclone from about level 22, Echoing Strikes about 31–32, Worldcutter for bosses from about 41–42. <strong>Updated Dec 10:</strong> GGG revealed the Master at Arms ascendancy, and on paper it fits this skill plan better than the Knight. Likely strong, <strong>not proven</strong>: nobody has played it live, the passive tree is unpublished and the preview numbers were bugged or overtuned.",
-    pills: ["PoE 2 only", "Patch 1.0.0 + Dec 10 update", "Softcore trade", "Launch Fri Dec 11 · 2 PM Toronto", "Updated Dec 10 2026"],
+    lede: "Phil’s second PoE 2 character, to start mid-week once the tree, PoBs and the first ladder data are out (the launch-weekend pick is the <a href=\"/poe2/djinn-disciple\">Djinn Disciple</a>). Bloodied Blade + Charged Slash while leveling, Cyclone from about level 22, Echoing Strikes about 31–32, Worldcutter for bosses from about 41–42. <strong>Updated Dec 10:</strong> GGG revealed the Master at Arms ascendancy, and on paper it fits this skill plan better than the Knight. Likely strong, <strong>not proven</strong>: nobody has played it live, the passive tree is unpublished and the preview numbers were bugged or overtuned.",
+    pills: ["PoE 2 only", "Patch 1.0.0 + Dec 10 update", "Softcore trade", "Start mid-week", "Updated Dec 10 2026"],
   },
   callouts: [
+    { kind: "info", title: "Plan change (Dec 10): this is now the mid-week character",
+      html: `With little playtime on launch weekend, the plan is to level the <a href="/poe2/djinn-disciple">Djinn Disciple</a> first (safest campaign, no unknowns) and start this sword Duelist mid-week, when the passive tree, real PoBs and a few days of poe.ninja data exist. Everything below still applies; the <a href="#pending">launch-day verification</a> list just gets done before you start this character instead of on Friday.` },
     { kind: "info", title: "Dec 10 update: Master at Arms is out (recommended over Knight, with caveats)",
       html: `GGG posted the Master at Arms tree on X on Dec 10 (03:00 UTC = Dec 9, 10 PM Toronto): ${a("https://x.com/pathofexile/status/2130860053838385435", "official post, five pictures")}. Every node is listed word for word in <a href="#maa-nodes">Master at Arms: every node</a> ${O}. <strong>Verdict: take Master at Arms</strong> for this build (see <a href="#ascendancy">Ascendancy</a>), because it fixes the 2H sword’s two weak points (no parry for Blood Stance, few Frenzy Charges) and adds a third weapon set. Caveats: nobody has played it, the per-node ascendancy point costs are not shown, and several key effects depend on mechanics we can’t verify yet. The Knight was not changed in the Dec 8 or Dec 10 notes updates ${O}.` },
     { kind: "warn", title: "Pending: passive tree + verified PoB / poe.ninja data on launch day",
@@ -35,27 +39,13 @@ export default {
   ],
   before: [
     {
-      id: "launch", title: "Launch overview",
+      id: "changes", title: "1.0 changes that matter for swords",
       html: `
-<dl class="props">
-<dt>Launch</dt><dd><strong>Fri Dec 11 2026, 2:00 PM Toronto</strong> (11:00 AM PST, 19:00 UTC), all platforms at once ${O}</dd>
-<dt>Realms down</dt><dd>Dec 10, 11:00 PM PST = <strong>Fri Dec 11, 2:00 AM Toronto</strong>, 12 hours early so existing players can download the update ${O}</dd>
-<dt>Download</dt><dd>About <strong>150 GB</strong>. New players: standalone PC client downloadable from realm shutdown; other platforms only at launch; Mac link at launch ${O}</dd>
-<dt>League</dt><dd><strong>Conquerors of Wraeclast</strong> (Standard, Hardcore and Solo Self-Found variants); Runes of Aldur / Forbidden Rites ended Dec 7 PST ${O}</dd>
-<dt>Patch</dt><dd>${a("https://pathofexile2.com/community/post/683", "Official 1.0.0 patch notes")} (Dec 7 2026) · GGG launch FAQ: ${a("https://store.steampowered.com/news/app/2694490/view/698783137904199598", "Steam news, Dec 6")}</dd>
-<dt>Campaign</dt><dd>Acts 5 and 6 added, Interludes removed; Duelist and Shadow are new classes ${O}</dd>
-</dl>
-<p class="note">Times checked against GGG’s FAQ. GGG normally posts a “launches soon” post the evening before (Dec 10): confirm the hour there. The Toronto times above assume EST (UTC-5).</p>
-<h3>Launch-night pre-flight</h3>
-<ul class="checklist" data-group="preflight">
-  <li><label><input type="checkbox" id="pf-space"><span>Enough free disk space for the ~150 GB download.</span></label></li>
-  <li><label><input type="checkbox" id="pf-reg"><span>Registered on pathofexile2.com (existing Early Access players have to register too, per GGG, Oct 19 2026).</span></label></li>
-  <li><label><input type="checkbox" id="pf-dl"><span>Update/download started after realms go down (Fri Dec 11, 2 AM Toronto).</span></label></li>
+<p class="note">Launch times, download size and the launch-night checklist are on the <a href="/poe2">PoE 2 plan page</a>. All points below are from the ${NOTES} unless tagged.</p>
+<ul class="checklist" data-group="start">
   <li><label><input type="checkbox" id="pf-char"><span>Character created in <strong>Conquerors of Wraeclast (softcore)</strong>, class Duelist.</span></label></li>
-  <li><label><input type="checkbox" id="pf-pending"><span>Did the <a href="#pending">launch-day verification</a> below before picking passives.</span></label></li>
+  <li><label><input type="checkbox" id="pf-pending"><span>Did the <a href="#pending">verification list</a> below before picking passives.</span></label></li>
 </ul>
-<h3>1.0 changes that matter for swords</h3>
-<p class="note">All from the ${NOTES} unless tagged.</p>
 <ul>
   <li><strong>Attack time:</strong> “Total Attack Time” became <em>Added Attack Time</em>, which scales with attack speed. Movement from animation skills now scales with your move speed and pathfinds; smooth turning at the end of skill animations; cooldowns start when the effect begins.</li>
   <li><strong>Two-handed weapons</strong> now deal roughly 1.3x a one-hander (was 1.4x), and added-damage explicit mods on two-handers were cut by roughly 9%. The line names quarterstaves, 2H maces and crossbows; swords are not named, so the exact sword ratio is ${U}.</li>
@@ -69,9 +59,9 @@ export default {
 </ul>`,
     },
     {
-      id: "pending", title: "Pending: launch-day verification",
+      id: "pending", title: "Pending: verify before you start this character",
       html: `
-<div class="callout warn pending-box"><p class="lead">Pending: passive tree + verified PoB / poe.ninja data on launch day</p><p>Do this before spending passive points beyond the early ones. Nothing below can be filled in today.</p></div>
+<div class="callout warn pending-box"><p class="lead">Pending: passive tree + verified PoB / poe.ninja data</p><p>Do this before spending passive points beyond the early ones. Nothing below could be filled in on Dec 10; by mid-week most of it should be answerable.</p></div>
 <ul class="checklist" data-group="pending">
   <li><label><input type="checkbox" id="pd-tree"><span>Passive tree JSON published? Open a PoB build or the in-game tree and find the Duelist/Mercenary section (140 new passives). ${PEND}</span></label></li>
   <li><label><input type="checkbox" id="pd-pob"><span>A real PoB / poe.ninja build exists for Cyclone/Worldcutter on Master at Arms (and on Knight), with gem links for Cyclone, Echoing Strikes and Worldcutter. ${PEND}</span></label></li>
@@ -114,7 +104,7 @@ export default {
 <div class="tbl-wrap"><table class="tbl">
 <thead><tr><th>Skill</th><th>What it does</th><th>Notes</th></tr></thead>
 <tbody>
-<tr><td>Bloodied Blade</td><td>Beach skill: 9 mana at lvl 1, 60% attack damage; hold for Ready/Blood Stance</td><td>Dual wielding adds one extra hit</td></tr>
+<tr><td>Bloodied Blade</td><td>Stance starter: 9 mana at lvl 1, 60% attack damage; hold for Ready/Blood Stance</td><td>Dual wielding adds one extra hit</td></tr>
 <tr><td>Charged Slash</td><td>Ready-Stance follow-up, 360° slash</td><td>Good trash clear, not for bossing (Korbyn)</td></tr>
 <tr><td>Sword Slash</td><td>Default attack; applies Bleed in Blood Stance (bleed lasts 8 s)</td><td>Single-target option from Ready Stance</td></tr>
 <tr><td>Cyclone</td><td>Channelled spin with movement; tier 7 gem</td><td>Needs a stance to be good; mana and clear speed are the open questions</td></tr>
@@ -361,37 +351,11 @@ export default {
 <thead><tr><th>Fallback</th><th>Why</th><th>1.0.0 facts</th><th>Confidence</th></tr></thead>
 <tbody>
 <tr><td><strong>Knight (same sword build)</strong> — Squire + Vaal Standard</td><td>Stay on the same skills if Master at Arms disappoints on launch day; the Knight was not changed in the Dec 8 / Dec 10 updates</td><td>Banners need 100 Glory, last 10 s, one per type, half Glory per hit, 50% less from Unique monsters</td><td>Medium (the only one with hands-on footage)</td></tr>
-<tr><td><strong>Wyvern Shaman</strong> — Druid / Shaman, Wing Blast + Pounce + Devour (Oil Barrage on bosses)</td><td>Only build I found already tested on 1.0 in Standard (Acts 1–4)</td><td>Wing Blast about 10% more damage; Flame Breath cooldown 6 s (was 10); Furious Slam quality 20% phys; Pounce 0.35 s added attack time</td><td>Medium-high (p4wnyhof, Mobalytics Dec 8)</td></tr>
-<tr><td><strong>Mace Warbringer / Titan</strong> — Warrior, Boneshatter or Shield Wall/Earthshatter/Sunder</td><td>Cheap, solid, maces lost their attack-speed penalty</td><td>Boneshatter, Earthquake, Earthshatter, Forge Hammer, Sunder at 100% base speed; Boneshatter gives Endurance Charges on stun; Sunder animation more fluid</td><td>Medium</td></tr>
+<tr><td><strong>Shield Wall Warbringer</strong> — Warrior, the safest melee start after the notes</td><td>Still melee, but blocks and totems carry the defence, so gear matters less</td><td>Shield Wall attack time 1 s (was 1.25 s); Wooden Wall sends 30% of hit damage to the nearest Totem (was 20%); small block passives 8% (was 6%) (geekyinc summary of the notes) ${U}</td><td>Medium-high</td></tr>
+<tr><td><strong>Mace Titan / Warbringer</strong> — Warrior, Boneshatter or Earthshatter/Sunder</td><td>Cheap, solid, maces lost their attack-speed penalty</td><td>Boneshatter, Earthquake, Earthshatter, Forge Hammer, Sunder at 100% base speed; Boneshatter gives Endurance Charges on stun; Sunder animation more fluid</td><td>Medium</td></tr>
+<tr><td><strong><a href="/poe2/djinn-disciple">Djinn Disciple</a></strong> — keep playing the weekend character</td><td>If the sword isn’t clicking, there is no shame in pushing the Djinn into maps instead</td><td>Campaign untouched; endgame lost Archon of Undeath and Muster (see its page)</td><td>High for the campaign</td></tr>
 </tbody></table></div>
-<p class="note">Full reasoning: kb file POE2-1.0-starter-survey-2026-12-08.md. Re-check after the tree and the first poe.ninja data (Dec 11–12).</p>`,
-    },
-    {
-      id: "reference", title: "Reference: starter shortlist and avoid list",
-      html: `
-<p class="note">From the Dec 8 2026 starter survey (patch 1.0.0). Ratings 1–5 are my judgement, not official; “?” means no 1.0 data; Monk excluded on purpose. Only the Wyvern Druid build was already tested on 1.0.</p>
-<div class="tbl-wrap"><table class="tbl">
-<thead><tr><th>#</th><th>Build</th><th>Power</th><th>Feel</th><th>Boss</th><th>Budget</th><th>Confidence</th></tr></thead>
-<tbody>
-<tr><td>1</td><td>Wyvern Shaman (Druid): Wing Blast + Pounce + Devour</td><td>4</td><td>4</td><td>4</td><td>4</td><td>Medium-high</td></tr>
-<tr><td>2</td><td>Gas Arrow / poison Pathfinder (Ranger)</td><td>3.5–4</td><td>4</td><td>4</td><td>3</td><td>Low-medium</td></tr>
-<tr class="hl-row"><td>3</td><td><strong>Cyclone / Worldcutter Master at Arms (Duelist; Knight alternative) — this guide</strong></td><td>4?</td><td>4</td><td>4?</td><td>3</td><td>Low (no live data)</td></tr>
-<tr><td>4</td><td>Infiltrator traps/Shades (Shadow)</td><td>3.5?</td><td>5?</td><td>3?</td><td>?</td><td>Low (zero live data)</td></tr>
-<tr><td>5</td><td>Mace Titan / Warbringer (Warrior)</td><td>3.5</td><td>4</td><td>3.5</td><td>5</td><td>Medium</td></tr>
-<tr><td>6</td><td>Essence Drain / Contagion Lich (Witch)</td><td>4</td><td>2</td><td>3</td><td>5</td><td>Medium-high</td></tr>
-<tr><td>7</td><td>Djinn minions (Disciple of Varashta)</td><td>3.5</td><td>3</td><td>3.5</td><td>4</td><td>Medium (not untouched: Muster/Archon Undead-only)</td></tr>
-<tr><td>8</td><td>Ice Shot Deadeye (Ranger)</td><td>3</td><td>4</td><td>3.5</td><td>4</td><td>Medium (“nerfed but fast”)</td></tr>
-</tbody></table></div>
-<h3>Avoid / nerfed</h3>
-<ul>
-  <li>Grim Pillars Spell Totem Oracle: heavy nerf (fewer pillars, slower cast, totems pay skill costs).</li>
-  <li>Twister Gemling Legionnaire: Twister base cut to 65–171% (was 80–232%), slower hit interval.</li>
-  <li>Gas Grenade Pathfinder: reported “appears dead” (Dreamcore, Mobalytics Dec 8); clouds capped one per monster; Persistent Ground III removed.</li>
-  <li>Crit-stack builds in general: almost no crit chance left on the tree.</li>
-  <li>Witchhunter Sorcery Ward: cap 5,000 (was 32,000).</li>
-  <li>Anything relying on Muster / Archon / Withered-chaos minion setups unless it uses Undead skeletons.</li>
-  <li>Setups needing Poison I–III, Bleed I–IV, Persistent Ground III or Upwelling I/II (can no longer be obtained).</li>
-</ul>`,
+<p class="note">Druid and Monk fallbacks were dropped on purpose (Phil doesn’t want to play them). The full starter shortlist and avoid list are on the <a href="/poe2#shortlist">PoE 2 plan page</a>. Re-check with real poe.ninja data before switching.</p>`,
     },
     {
       id: "sources", title: "Sources and what is unverified",

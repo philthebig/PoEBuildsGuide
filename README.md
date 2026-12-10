@@ -74,5 +74,13 @@ A build without an entry in `viewer.json` (Toxic Rain) gets gem tooltips and the
 
 When the 3.30 game data lands (RePoE-fork re-export) rerun `build_assets.py` after deleting `tools3/cache/gems.json`, `base_items.json`, `uniques.json`, and update the tree commit in the script if GGG republishes. When a PoB changes, re-decode it to `/workspace/pob/<id>.xml` and rerun steps 1-2.
 
-## Path of Exile 2 area (added 8 Dec 2026)
-Separate from the PoE 1 builds. Page `/poe2` (`dist/poe2.html`) is rendered by `build.mjs` from `poe2/sword-knight.mjs` (a JS module with HTML strings, not in `builds/`, so PoE 1 code never reads it). It has its own `storageKey` (`poe2-1-0-sword-knight`) and reuses `app.js` (stages use the `.act-block` / `act-N` ids). Skills and supports are rendered as neutral cards (no socket colors, no `data-gem` tooltips). PoE 2 styles are at the end of `styles.css`. Source text: `/home/box/agent-data/poe-kb/POE2-1.0-sword-duelist-plan-2026-12-08.md`. Deploy script used (Vercel REST API, production): `/workspace/poe-guide-330-deploy/deploy.py` (needs `VERCEL_TOKEN` in the environment). TODO on launch day: fill the Pending items (passive tree, PoB/poe.ninja data, Cyclone supports).
+## Path of Exile 2 area (added 8 Dec 2026, multi-build since 10 Dec 2026)
+Separate from the PoE 1 builds. Everything lives in `poe2/` (JS modules with HTML strings, not in `builds/`, so PoE 1 code never reads them):
+
+| Page | Source | Status |
+|---|---|---|
+| `/poe2` (`dist/poe2.html`) | `poe2/hub.mjs` | The plan (weekend + mid-week), launch overview and pre-flight, build cards, starter shortlist and avoid list. Old `/poe2#anchor` links redirect to the sword page (`legacyHashTarget`). |
+| `/poe2/djinn-disciple` | `poe2/builds/djinn-disciple.mjs` | **Launch pick · weekend** (order 1, `featured`) |
+| `/poe2/sword-knight` | `poe2/builds/sword-knight.mjs` | Second character · mid-week (order 2). Keeps its original `storageKey` so existing ticks survive. |
+
+To add a PoE 2 build, drop `poe2/builds/<slug>.mjs` (file name must match `slug`) with a **new unique `storageKey`**, `order`, `status`, `hero`, `callouts`, `before`, `stages`, `after` and optional `levelingIntro`; `build.mjs` picks it up, lists it in the switcher, sidebars and home page, and fails on duplicate ids or storage keys. Each build reuses `app.js` (stages use the `.act-block` / `act-N` ids). Skills and supports are rendered as neutral cards (no socket colors, no `data-gem` tooltips). PoE 2 styles are at the end of `styles.css`. Source text: `/home/box/agent-data/poe-kb/POE2-1.0-sword-duelist-plan-2026-12-08.md`. Deploy script used (Vercel REST API, production): `/workspace/poe-guide-330-deploy/deploy.py` (needs `VERCEL_TOKEN` in the environment). TODO on launch day: fill the Pending items (passive tree, PoB/poe.ninja data, Cyclone supports).
