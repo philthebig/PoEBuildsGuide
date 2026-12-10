@@ -1,0 +1,74 @@
+{
+  "earthshatter-berserker": {
+    "default": "lvl-1",
+    "order": [
+      "lvl",
+      "lit",
+      "imx"
+    ],
+    "intro": "Library_IT_guy\u2019s 12 November paste is the plan: <b>LEVELING 1\u20136</b> for the campaign trees, then <b>Early Mapping</b> through the Uber swap. Early Mapping is still a Sunder 5-link; Earthshatter becomes the main skill on the Echoes of Creation loadout (level 94). The author did not label the leveling trees by act \u2014 checkpoint mapping is by node count and is marked on the labels. <b>ImExile</b> (3.28) stays as a reference only. Hover (or tap) an item, a gem or a tree node for details.",
+    "checkpoints": {
+      "cp-act3": "lvl-3",
+      "cp-act5": "lvl-4",
+      "cp-act8": "lvl-5",
+      "cp-act10": "lvl-6",
+      "cp-maps": "lit-1"
+    },
+    "labels": {
+      "lvl-1": "Library PoB, LEVELING 1 (early Act 1; inferred, not labelled by the author)",
+      "lvl-2": "Library PoB, LEVELING 2 (around the end of Act 2; inferred)",
+      "lvl-3": "Library PoB, LEVELING 3 (\u2248 Normal Lab node count, Crave the Slaughter)",
+      "lvl-4": "Library PoB, LEVELING 4 (mid campaign, still 2 ascendancy points)",
+      "lvl-5": "Library PoB, LEVELING 5 (after Cruel Lab, Rite of Ruin)",
+      "lvl-6": "Library PoB, LEVELING 6 (end of campaign / Merciless, Aspect of Carnage)",
+      "lit-1": "Library PoB, Early Mapping (level 75, still Sunder)",
+      "lit-2": "Library PoB, Red Maps (level 93, still Sunder)",
+      "lit-3": "Library PoB, Echoes of Creation (level 94; first Earthshatter main link)",
+      "lit-4": "Library PoB, Clusters + Echoes, pre-Mageblood (level 96)",
+      "lit-5": "Library PoB, Mageblood Transition (level 98)",
+      "lit-6": "Library PoB, Min Max Expensive (level 100)",
+      "lit-7": "Library PoB, Uber Pinnacle swap (Perforate of Duality)",
+      "imx-1": "ImExile PoB, 1\u201320 (reference only)",
+      "imx-2": "ImExile PoB, Normal Lab (reference only)",
+      "imx-3": "ImExile PoB, Cruel Lab (reference only)",
+      "imx-4": "ImExile PoB, Maps (reference only; he switches to Earthshatter here)",
+      "imx-5": "ImExile PoB, Midgame (reference only)",
+      "imx-6": "ImExile PoB, Endgame (reference only)",
+      "imx-7": "ImExile PoB, Endgame suppress (reference only)"
+    }
+  },
+  "boneshatter-juggernaut": {
+    "default": "ziz-8",
+    "order": [
+      "ziz"
+    ],
+    "intro": "Zizaran\u2019s PoB: seven leveling tree stages (tree only, no gear in the file) and the Early Game, Midgame and Endgame stages with gear, gems and stats. Hover (or tap) an item, a gem or a tree node for details.",
+    "checkpoints": {
+      "cp-act10": "ziz-8",
+      "cp-maps": "ziz-8",
+      "cp-act3": "ziz-3",
+      "cp-act5": "ziz-4",
+      "cp-act8": "ziz-6"
+    },
+    "labels": {
+      "ziz-8": "Ziz PoB, Early Game",
+      "ziz-3": "Ziz PoB, level 32 tree",
+      "ziz-4": "Ziz PoB, level 44 tree",
+      "ziz-6": "Ziz PoB, level 60 tree"
+    }
+  },
+  "penance-brand-elementalist": {
+    "default": "day1-1",
+    "order": [
+      "day1",
+      "dot"
+    ],
+    "checkpoints": {
+      "cp-act10": "day1-1",
+      "cp-maps": "day1-1"
+    },
+    "labels": {
+      "day1-1": "animeprincess Day 1 PoB"
+    }
+  }
+}

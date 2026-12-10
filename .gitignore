@@ -1,0 +1,5 @@
+dist/
+.vercel/
+tools3/cache/
+**/__pycache__/
+node_modules/

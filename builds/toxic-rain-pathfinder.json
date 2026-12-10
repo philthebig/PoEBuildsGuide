@@ -1,0 +1,2090 @@
+{
+ "slug": "toxic-rain-pathfinder",
+ "name": "Toxic Rain Pathfinder",
+ "class": "Ranger",
+ "ascendancy": "Pathfinder",
+ "status": "Archived",
+ "statusNote": "Superseded on 11 Nov 2026: Phil wants a build that scales to Ubers. Kept for reference.",
+ "featured": false,
+ "order": 4,
+ "storageKey": "poe-tr-pf-330",
+ "pob": "https://pobb.in/NlUa8ZnB3YGK",
+ "summary": "Bow DoT mapper from PathofEvening’s 3.29 guide. Untouched by 3.30 notes, but rejected as the main pick because it tops out around comfortable 2-stone content for this player.",
+ "guideCredit": "PathofEvening (PoE Vault, 3.29)",
+ "hero": {
+  "eyebrow": "Path of Exile 1 · Archived build",
+  "title": "Toxic Rain Pathfinder: 3.30 launch guide",
+  "lede": "A practical personal guide for GreySky — softcore, limited playtime, one strong all-rounder. Skill, tree, gear, and flask details are from PathofEvening’s 3.29 guide and PoB. Official 3.30.0 notes did not nerf this setup. No 3.30-updated PathofEvening PoB had been published as of the evening of 10 November 2026, America/Toronto.",
+  "pills": [
+   "Softcore trade",
+   "Ranger → Pathfinder",
+   "Launch Fri 13 Nov 2026 (PST)",
+   "Launch 2:00 PM ET (confirmed)"
+  ]
+ },
+ "callouts": [
+  {
+   "kind": "warn",
+   "title": "Archived — not the main 3.30 pick",
+   "html": "Phil switched to <a href=\"/builds/penance-brand-elementalist\">Penance Brand Ignite Elementalist</a> on 11 November 2026 because he wants a build that goes all the way to Uber bosses. This page is kept exactly as written on 10 November 2026 for reference."
+  },
+  {
+   "kind": "warn",
+   "title": "No 3.30 PathofEvening PoB yet",
+   "html": "The PoE Vault guide is still titled for Curse of the Allflame 3.29 (PathofEvening, 17 September 2026). The linked Path of Building paste is <a href=\"https://pobb.in/NlUa8ZnB3YGK\">https://pobb.in/NlUa8ZnB3YGK</a> (<span class=\"mono\" style=\"border:0;background:none;padding:0\">treeVersion 3_29</span>). PoE Vault’s 3.30 starters page had not been updated when this guide was written. Use that PoB unless the author posts a 3.30 version — then prefer the new one. 3.29 material is marked with <span class=\"tag-329\">3.29</span>; official-notes facts with <span class=\"tag-330\">3.30</span>."
+  }
+ ],
+ "before": [
+  {
+   "id": "start",
+   "title": "How to use this guide",
+   "html": "<p>This is a working reference for league start and the first weeks of mapping, not a replacement for Path of Building. Open the PoB in the Community Fork and follow its named skill sets and tree specs; they are labelled so the braces match (for example skill set “Level 12–33 {2}” goes with tree “Act 3 {2}”).</p>\n<p>Official 3.30.0 notes (Stacey_GGG, 10 November 2026, 6:40:59 p.m. America/Toronto) did not change Toxic Rain, Caustic Arrow, or Mirage Archer. Where 3.30 does change Pathfinder flask notables, pantheon vessels, or the Atlas, the official wording is quoted. Checkboxes on this site are saved in this browser only (localStorage). They are a personal tracker, not a live shared list.</p>\n<p class=\"copy-row\">\n<span>PoB:</span>\n<code>https://pobb.in/NlUa8ZnB3YGK</code>\n<button class=\"btn btn-gold\" data-copy=\"https://pobb.in/NlUa8ZnB3YGK\" type=\"button\">Copy link</button>\n<a class=\"btn\" href=\"https://pobb.in/NlUa8ZnB3YGK\" rel=\"noopener\" target=\"_blank\">Open</a>\n</p>"
+  },
+  {
+   "id": "why",
+   "title": "Why Toxic Rain Pathfinder",
+   "html": "<p>Profile: softcore, limited playtime, one all-rounder that farms well and handles mapping plus most bosses. You played Winter Orb last league and liked it, and leaned Toxic Rain if the notes supported it.</p>\n<p><span class=\"tag-330\">3.30</span> <strong>Start Toxic Rain Pathfinder.</strong> Confidence is high that the quotations match the official first post, and high that this is the better default than Winter Orb for this profile after the notes. Confidence is medium on absolute endgame power, because no 3.30 PathofEvening PoB existed yet when this was written. If you love Winter Orb’s feel and accept a weaker gem, it is still a legitimate personal start — it is no longer the notes-supported default.</p>\n<h3>Winter Orb was nerfed</h3>\n<blockquote class=\"quote\">\n          Winter Orb: Now fires 2 Projectiles at all gem levels (previously 2-3 at gem levels 1-20), and has 70% Effectiveness of Added Damage (previously 80%). Now deals 40 to 59 Cold Damage at gem level 1 (previously 39 to 59), scaling up to 307 to 460 at gem level 20 (previously 360 to 539).\n          <cite>Official 3.30.0 notes, Skill Gem Changes</cite>\n</blockquote>\n<blockquote class=\"quote\">\n          Summon Flame Golem: Golems now grant 15% increased Area of Effect (previously 20%), and Golems now grant 15-24% increased Damage at gem levels 1-20 (previously 20-29%). Summon Lightning Golem: Golems now grant 8% increased Attack and Cast Speed (previously 10%). Summon Stone Golem: Golems now grant 16% increased Defences (previously 20%).\n          <cite>Official 3.30.0 notes, Skill Gem Changes</cite>\n</blockquote>\n<p>Arithmetic from those quoted ranges only (not an official DPS figure): at gem level 20 the average of the listed cold-damage range is 383.5, versus 449.5 before, which is about 15% lower base damage. Added-damage effectiveness is 70 instead of 80. At gem level 20 the skill now fires 2 projectiles instead of 3. Common Elementalist golem auras were also cut. Ice Golem and Chaos Golem are not listed. Elementalist “Shaper of…” notables in the notes sit under Ruthless-specific Changes only and do not apply to softcore trade.</p>\n<h3>Toxic Rain was left alone</h3>\n<p><span class=\"tag-330\">3.30</span> Toxic Rain, Caustic Arrow, and Mirage Archer are not mentioned anywhere in the official notes. There is no general character Passive Skill Tree rework, and no flask-charge-generation change for softcore Pathfinder. Softcore Pathfinder flask notables did change slightly — see the next section. Nature’s Reprisal, Nature’s Adrenaline, Nature’s Boon, and Master Toxicist rewrites are Ruthless-only.</p>\n<p><span class=\"tag-329\">3.29</span> PathofEvening describes the build as a fast, smooth mapper that can clear all content, do pinnacle bosses, and run almost all map mods, with a later one-button playstyle. It is “tanky for a bow character,” which the same guide says is not actually tanky — fine on softcore, expect more deaths than Righteous Fire. Ubers still need investment.</p>"
+  },
+  {
+   "id": "changes",
+   "title": "What 3.30 actually changed for this build",
+   "html": "<p>Softcore Pathfinder, from the official Ascendancy Changes section. These are the only standard-notes Pathfinder lines. The recommended ascendancy order in the 3.29 guide does not take Master Distiller or Master Alchemist, but Master Surgeon is the third notable, so the wording change matters.</p>\n<blockquote class=\"quote\">\n          The Pathfinder's Master Surgeon Notable Passive Skill now has 50% less Life Flask Recovery Rate (previously 50% less Life Recovery from Flasks). The Pathfinder's Master Alchemist Notable Passive Skill now has Removes Ailments when you use a Flask (previously Removes Elemental Ailments when you use a Flask). The Pathfinder's Master Distiller Notable Passive Skill now Grant bonuses to Non-Channelling Skills you use by consuming 3 Charges from a Flask of each of the following types, if possible: If Bismuth Flask Charges are consumed, Penetrate 30% Elemental Resistances (previously 25%). If Diamond Flask Charges are consumed, +100% to Critical Strike Multiplier (previously 250% increased Critical Strike Chance). If Amethyst Flask Charges are consumed, 47% of Physical Damage as Extra Chaos Damage (previously 37%).\n          <cite>Official 3.30.0 notes, Ascendancy Changes</cite>\n</blockquote>\n<p>Your planned notables are unchanged except for Master Surgeon’s new wording. Typical Toxic Rain starts do not use Master Distiller.</p>\n<p><span class=\"tag-330\">3.30</span> Pantheon upgrades changed. The 3.29 guide said to put a Divine Vessel in the Map Device with the correct map. Official notes now say Divine Vessels are currency used on maps to apply a Deified enchantment: Deified Areas empower map bosses (the notes list 25% increased Damage, 25% increased Attack and Cast Speed, 100% increased Toughness, 25% increased Area of Effect, and 50% increased Rarity of items dropped), and in those areas you can capture certain map-boss souls, dropping a filled Divine Vessel for the pantheon upgrade. Use the new method, not the 3.29 Map Device fragment method. Endgame Atlas and loot are rebuilt; Scarabs are gone — see Atlas below.</p>"
+  }
+ ],
+ "leveling": {
+  "introHtml": "<p id=\"checkpoints\"><span class=\"tag-329\">3.29 route</span> Play this act by act on a second monitor. Tick a line when you finish it; the tick is saved in this browser. Use <strong>I’m in Act</strong> to jump and highlight your current act. Completed acts collapse on their own. Gear checkpoints (buy, leave) sit inside Acts 3, 5, 8 and 10; the early-maps card is after Act 10. Habits are in <a href=\"#fast\">Fast leveling</a>.</p>\n<p>The zone order and quest hand-ins follow the <a href=\"https://heartofphos.github.io/exile-leveling/\" rel=\"noopener\" target=\"_blank\">Exile Leveling</a> league-start route (Alira; Library marked optional), from the <a href=\"https://github.com/HeartofPhos/exile-leveling\" rel=\"noopener\" target=\"_blank\">HeartofPhos/exile-leveling</a> data last updated 2 August 2026 (“update 3.29 gems”). Quest picks use that project’s quest and gem tables (seeded from game data and wiki cargo). Gem timing and the socket groups are from the PathofEvening 3.29 PoB skill sets. Recommended boss levels are only printed where Exile Leveling states them — there is no invented end-of-act target level.</p>\n<p><span class=\"tag-330\">3.30</span> The official 3.30.0 first post does not rewrite the campaign zone order. It does add Covens and Fates: do rites in areas, commit a Fate, and empower the area boss before you kill it. Press, ExileCon, and the knowledge base also describe more than two dozen new campaign bosses and layouts rearranged “where necessary.” That named list is not in the official first-post bullets, so this route does not invent new bosses or a new zone order — expect extras in some areas that used to be empty.</p>\n<p>Socket colours follow the <a href=\"https://www.poewiki.net/wiki/Item_socket\" rel=\"noopener\" target=\"_blank\">poewiki Item socket</a> page: red = strength, green = dexterity, blue = intelligence. Each gem’s attribute is from official <span class=\"mono\" style=\"border:0;background:none;padding:0\">GrantedEffects.Attribute</span> data as recorded in exile-leveling’s gems table (live poewiki gem pages were behind a bot check when this was written).</p>\n<div class=\"callout info\">\n<p class=\"lead\">Anti over-leveling</p>\n<p>Stay on the route. Don’t farm extra zones for experience or loot. Being a couple of levels under the zone is fine. One pass through the campaign.</p>\n</div>",
+  "regex": {
+   "note": "Paste into the vendor or stash search in town. Generated from <a href=\"https://poe.re/vendor\" rel=\"noopener\" target=\"_blank\">poe.re</a> (<span class=\"mono\" style=\"border:0;background:none;padding:0\">OutputString.ts</span>). Each string is under 50 characters. A +gem-level bow search is omitted: poe.re’s “+1 gem” options are wand mods, not bows. Copy and leave.",
+   "rows": [
+    [
+     "3-link + MS boots",
+     "g-g-b|g-[gb]-g|b-g-g|Runn|rint"
+    ],
+    [
+     "3-link G or GB",
+     "g-g-b|g-[gb]-g|b-g-g"
+    ],
+    [
+     "MS boots 10% or 15%",
+     "Runn|rint"
+    ],
+    [
+     "Any 4-link",
+     "-\\w-.-"
+    ],
+    [
+     "4-link, 3 green 1 blue",
+     "ts:.+(?=(\\S*g){3})(\\S*b){1}"
+    ]
+   ]
+  },
+  "acts": [
+   {
+    "n": 1,
+    "title": "Lioneye’s Watch",
+    "meta": "Hillock to Merveil",
+    "intro": "Beeline Primal Spirit on the tree (PoB notes). Skip A Dirty Job / Fetid Pool — it is not on this league-start route. Grab crafting recipes if you pass them; they are not listed on every line.",
+    "blocks": [
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a1s1",
+        "text": "Twilight Strand: kill Hillock. Enter Lioneye’s Watch.",
+        "n": 1
+       },
+       {
+        "id": "a1s2",
+        "text": "Hand in Enemy at the Gate — pick Caustic Arrow.",
+        "n": 2
+       }
+      ]
+     },
+     {
+      "type": "setup",
+      "kicker": "after Enemy at the Gate",
+      "cards": [
+       {
+        "slot": "Bow",
+        "nlink": "1 socket",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Caustic Arrow",
+          "color": "g",
+          "new": true
+         }
+        ]
+       }
+      ],
+      "note": null
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a1s3",
+        "text": "The Coast (take waypoint) → Mud Flats (3 Glyphs; rhoa nests usually form a triangle) → Submerged Passage.",
+        "n": 3
+       },
+       {
+        "id": "a1s4",
+        "text": "Waypoint back to The Coast → Tidal Island: kill Hailrake, take the Medicine Chest (Exile Leveling recommended level: 4). Logout.",
+        "n": 4
+       },
+       {
+        "id": "a1s5",
+        "text": "Hand in Breaking Some Eggs — pick Dash. Puncture is also offered; use it on Brutus only. Hand in Mercy Mission — pick Pierce and Mirage Archer.",
+        "n": 5
+       }
+      ]
+     },
+     {
+      "type": "setup",
+      "kicker": "after Breaking Some Eggs and Mercy Mission",
+      "cards": [
+       {
+        "slot": "Bow",
+        "nlink": "2-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Caustic Arrow",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Pierce",
+          "color": "g",
+          "new": true
+         }
+        ]
+       },
+       {
+        "slot": "Helmet / leftover sockets",
+        "nlink": "Unlinked",
+        "unlinked": true,
+        "gems": [
+         {
+          "name": "Dash",
+          "color": "g",
+          "new": true
+         },
+         {
+          "name": "Puncture",
+          "color": "g",
+          "new": true
+         }
+        ]
+       }
+      ],
+      "note": "Mirage Archer is also offered here — keep it for the Toxic Rain swap at level 12. Use Puncture on Brutus only."
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a1s6",
+        "text": "Waypoint Submerged Passage → Flooded Depths (right of the bridge): kill the Dweller of the Deep. Take the boat back.",
+        "n": 6
+       },
+       {
+        "id": "a1s7",
+        "text": "The Ledge → The Climb → Lower Prison. Waypoint to Lioneye’s Watch.",
+        "n": 7
+       },
+       {
+        "id": "a1s8",
+        "text": "Hand in The Dweller of the Deep (Skill Book). Hand in The Caged Brute (supports, Nessa) — pick Void Manipulation. Buy Clarity from Tarkleigh around character level 10; do not overlevel it (stop around 5–8).",
+        "n": 8
+       }
+      ]
+     },
+     {
+      "type": "setup",
+      "kicker": "after Caged Brute (supports) and Clarity",
+      "cards": [
+       {
+        "slot": "Bow",
+        "nlink": "3-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Caustic Arrow",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Pierce",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Void Manipulation",
+          "color": "g",
+          "new": true
+         }
+        ]
+       },
+       {
+        "slot": "Body / any socket",
+        "nlink": "1 socket",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Clarity",
+          "color": "b",
+          "new": true
+         }
+        ]
+       },
+       {
+        "slot": "Helmet / leftover sockets",
+        "nlink": "Unlinked",
+        "unlinked": true,
+        "gems": [
+         {
+          "name": "Dash",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Puncture",
+          "color": "g",
+          "new": false
+         }
+        ]
+       }
+      ],
+      "note": "Do not overlevel Clarity (PoB: stop around 5–8). Arrow Nova is also offered with the supports — keep it for a later Caustic Arrow clear setup. Buy Clarity from Tarkleigh around character level 10."
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a1s9",
+        "text": "Waypoint Lower Prison. Complete the Lab trial (usually north-east). Enter Upper Prison.",
+        "n": 9
+       },
+       {
+        "id": "a1s10",
+        "text": "Optional: Chemist’s Strongbox (often a Quicksilver). Vendor recipe: Quicksilver + Orb of Augmentation + boots for movement-speed boots.",
+        "optional": true
+       },
+       {
+        "id": "a1s11",
+        "text": "Kill Brutus (Exile Leveling recommended level: 8); use Puncture. Logout.",
+        "n": 10
+       },
+       {
+        "id": "a1s12",
+        "text": "Hand in The Caged Brute — pick Blink Arrow. Buy Withering Step from Tarkleigh.",
+        "n": 11
+       }
+      ]
+     },
+     {
+      "type": "setup",
+      "kicker": "after Caged Brute (skill)",
+      "cards": [
+       {
+        "slot": "Bow",
+        "nlink": "3-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Caustic Arrow",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Pierce",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Void Manipulation",
+          "color": "g",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Body / any socket",
+        "nlink": "1 socket",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Clarity",
+          "color": "b",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Helmet / leftover sockets",
+        "nlink": "Unlinked",
+        "unlinked": true,
+        "gems": [
+         {
+          "name": "Dash",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Puncture",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Blink Arrow",
+          "color": "g",
+          "new": true
+         },
+         {
+          "name": "Withering Step",
+          "color": "g",
+          "new": true
+         }
+        ]
+       }
+      ],
+      "note": null
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a1s13",
+        "text": "Prisoner’s Gate → Ship Graveyard (down the ledge next to the road): kill Captain Fairgraves, take the Allflame → Cavern of Wrath.",
+        "n": 12
+       },
+       {
+        "id": "a1s14",
+        "text": "Waypoint to town. Hand in The Marooned Mariner (Skill Book). Hand in The Siren’s Cadence — pick Toxic Rain. Swap to Toxic Rain at level 12.",
+        "n": 13
+       }
+      ]
+     },
+     {
+      "type": "setup",
+      "kicker": "swap to Toxic Rain at level 12",
+      "cards": [
+       {
+        "slot": "Bow (main)",
+        "nlink": "3-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Toxic Rain",
+          "color": "g",
+          "new": true
+         },
+         {
+          "name": "Mirage Archer",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Void Manipulation",
+          "color": "g",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Spare socket (optional, Merveil)",
+        "nlink": "1 socket",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Caustic Arrow",
+          "color": "g",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Body / any socket",
+        "nlink": "1 socket",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Clarity",
+          "color": "b",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Movement / leftover",
+        "nlink": "Unlinked",
+        "unlinked": true,
+        "gems": [
+         {
+          "name": "Dash",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Blink Arrow",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Withering Step",
+          "color": "g",
+          "new": false
+         }
+        ]
+       }
+      ],
+      "note": "Vicious Projectiles is not available yet (Sharp and Cruel in Act 2; gem requires level 18). If you already have two 3-links, a clear setup of Caustic Arrow — Pierce — Arrow Nova is optional."
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a1s15",
+        "text": "Cavern of Wrath → Cavern of Anger (follow the water). Get a Sapphire Ring (or two) before Merveil. Kill Merveil (Exile Leveling recommended level: 12). You may keep Caustic Arrow in a spare socket for this fight.",
+        "n": 14
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "title": "The Forest Encampment",
+    "meta": "Help Alira · Oversoul 20–22",
+    "intro": "Help Alira (PathofEvening / this route). Kill Kraityn and Oak. Skill toward Thrill of Battle later, not necessarily this act.",
+    "blocks": [
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a2s1",
+        "text": "Southern Forest → Forest Encampment → Old Fields (north-east). Find The Den and set a portal, then continue to The Crossroads (follow the road).",
+        "n": 1
+       },
+       {
+        "id": "a2s2",
+        "text": "Waypoint town, take the portal into The Den: kill the Great White Beast. Logout. Hand in The Great White Beast.",
+        "n": 2
+       },
+       {
+        "id": "a2s3",
+        "text": "Waypoint Crossroads → Chamber of Sins Level 1 (north-west) → Level 2 (same direction as the waypoint). Complete the Lab trial. Kill Fidelitas, take the Baleful Gem (Exile Leveling recommended level: 14–15). Logout.",
+        "n": 3
+       },
+       {
+        "id": "a2s4",
+        "text": "Hand in Intruders in Black. Buy Summon Skitterbots from Greust.",
+        "n": 4
+       }
+      ]
+     },
+     {
+      "type": "setup",
+      "kicker": "after Intruders in Black",
+      "cards": [
+       {
+        "slot": "Bow (main)",
+        "nlink": "3-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Toxic Rain",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Mirage Archer",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Void Manipulation",
+          "color": "g",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Aura (temporary)",
+        "nlink": "1 socket",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Summon Skitterbots",
+          "color": "b",
+          "new": true
+         }
+        ]
+       },
+       {
+        "slot": "Body / any socket",
+        "nlink": "1 socket",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Clarity",
+          "color": "b",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Movement / leftover",
+        "nlink": "Unlinked",
+        "unlinked": true,
+        "gems": [
+         {
+          "name": "Dash",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Blink Arrow",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Withering Step",
+          "color": "g",
+          "new": false
+         }
+        ]
+       }
+      ],
+      "note": "PoB notes: Skitterbots is the best aura when it becomes available early in Act 2, then drop it later; keep leveling it in an offhand."
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a2s5",
+        "text": "Waypoint Crossroads → Fellshrine Ruins (south-east) → Crypt Level 1 (follow the road). Complete the Lab trial. Crypt Level 2: take the Golden Hand from the Altar. Logout.",
+        "n": 5
+       },
+       {
+        "id": "a2s6",
+        "text": "Hand in Through Sacred Ground (Skill Book).",
+        "n": 6
+       },
+       {
+        "id": "a2s7",
+        "text": "Riverways (south-west of town; take waypoint, follow the road) → Western Forest (follow the road, take waypoint) → Weaver’s Chambers (side of the road opposite the waypoint).",
+        "n": 7
+       },
+       {
+        "id": "a2s8",
+        "text": "Kill the Weaver, take Maligaro’s Spike (Exile Leveling recommended level: 16). Logout.",
+        "n": 8
+       },
+       {
+        "id": "a2s9",
+        "text": "Hand in Sharp and Cruel — pick Vicious Projectiles. Add it as the fourth link when you have a 4-link.",
+        "n": 9
+       }
+      ]
+     },
+     {
+      "type": "setup",
+      "kicker": "after Sharp and Cruel",
+      "cards": [
+       {
+        "slot": "Bow (main)",
+        "nlink": "4-link (or 3-link until you find one)",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Toxic Rain",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Mirage Archer",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Void Manipulation",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Vicious Projectiles",
+          "color": "g",
+          "new": true
+         }
+        ]
+       },
+       {
+        "slot": "Body (clear, if you have sockets)",
+        "nlink": "3–4 link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Caustic Arrow",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Pierce",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Void Manipulation",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Arrow Nova",
+          "color": "g",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Aura (temporary)",
+        "nlink": "1 socket",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Summon Skitterbots",
+          "color": "b",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Body / any socket",
+        "nlink": "1 socket",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Clarity",
+          "color": "b",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Movement / leftover",
+        "nlink": "Unlinked",
+        "unlinked": true,
+        "gems": [
+         {
+          "name": "Dash",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Blink Arrow",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Withering Step",
+          "color": "g",
+          "new": false
+         }
+        ]
+       }
+      ],
+      "note": "PathofEvening’s first 4-link goal is around level 25 (four green, or three green and one blue with Efficacy). Don’t sit in town if you only have a 3-link yet. Efficacy is bought later (optional Siosa in Act 3, or Lilly Roth in Act 6)."
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a2s10",
+        "text": "Waypoint Crossroads → Broken Bridge (north-east, follow the road): kill Kraityn, take Kraityn’s Amulet. Logout.",
+        "n": 10
+       },
+       {
+        "id": "a2s11",
+        "text": "Waypoint Riverways → Wetlands (two pillars near the waypoint, follow the trail): kill Oak, take Oak’s Amulet.",
+        "n": 11
+       },
+       {
+        "id": "a2s12",
+        "text": "Waypoint Western Forest (search opposite the encampment entrance): help Alira (torch touching the road, follow the trail), take The Apex.",
+        "n": 12
+       },
+       {
+        "id": "a2s13",
+        "text": "In Western Forest, follow the road south-west: kill Captain Arteri, take the Thaumetic Emblem, activate the Thaumetic Seal. Logout.",
+        "n": 13
+       },
+       {
+        "id": "a2s14",
+        "text": "Waypoint Lioneye’s Watch. Hand in The Way Forward (Skill Book).",
+        "n": 14
+       },
+       {
+        "id": "a2s15",
+        "text": "Waypoint Wetlands: poison the Tree Roots → Vaal Ruins → Northern Forest → The Caverns → Ancient Pyramid.",
+        "n": 15
+       },
+       {
+        "id": "a2s16",
+        "text": "Kill the Vaal Oversoul (Exile Leveling recommended level: 20–22).",
+        "n": 16
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "title": "The Sarn Encampment",
+    "meta": "Gear checkpoint · optional Siosa",
+    "intro": "Optional Library / Siosa for early Flame Dash, Malevolence, and Efficacy. Gear checkpoint in town: good enough, buy, leave.",
+    "blocks": [
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a3s1",
+        "text": "City of Sarn: help and talk to Clarissa → Sarn Encampment.",
+        "n": 1
+       },
+       {
+        "id": "a3s2",
+        "text": "The Slums (north) → Crematorium (follow stairs). Complete the Lab trial. Kill Piety, take Tolman’s Bracelet. Logout.",
+        "n": 2
+       },
+       {
+        "id": "a3s3",
+        "text": "Talk to Clarissa, take the Sewer Keys. Hand in Lost in Love — pick Despair (Grace is also offered; optional). Buy Haste from Maramoa at character level 24; Automation is also on her vendor (Purity of Elements optional).",
+        "n": 3
+       }
+      ]
+     },
+     {
+      "type": "setup",
+      "kicker": "after Lost in Love (Haste at level 24)",
+      "cards": [
+       {
+        "slot": "Bow (main)",
+        "nlink": "4-link (3-link is still fine)",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Toxic Rain",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Mirage Archer",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Void Manipulation",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Vicious Projectiles",
+          "color": "g",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Gloves (auras)",
+        "nlink": "2-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Haste",
+          "color": "g",
+          "new": true
+         },
+         {
+          "name": "Clarity",
+          "color": "b",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Boots",
+        "nlink": "2-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Withering Step",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Automation",
+          "color": "b",
+          "new": true
+         }
+        ]
+       },
+       {
+        "slot": "Curse / leftover",
+        "nlink": "1 socket",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Despair",
+          "color": "b",
+          "new": true
+         }
+        ]
+       },
+       {
+        "slot": "Movement",
+        "nlink": "Unlinked",
+        "unlinked": true,
+        "gems": [
+         {
+          "name": "Dash",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Blink Arrow",
+          "color": "g",
+          "new": false
+         }
+        ]
+       }
+      ],
+      "note": "Haste requires level 24 (buy from Maramoa). Drop Skitterbots as your aura; keep leveling it in an offhand. Grace and Purity of Elements are also on this quest’s rewards/vendor — optional campaign auras only."
+     },
+     {
+      "type": "checkpoint",
+      "id": "cp-act3",
+      "label": "Act 3",
+      "items": [
+       [
+        "Bow",
+        "a 3-link (green-green-green, or green-green-blue with Efficacy). A 4-link is a bonus; PathofEvening’s first 4-link goal is around level 25, so don’t wait in town for one here."
+       ],
+       [
+        "Boots",
+        "any movement speed (10% is enough)."
+       ],
+       [
+        "Resists",
+        "no story penalty yet. If elemental hits aren’t killing you, it’s good enough. Don’t craft a perfect rare."
+       ],
+       [
+        "Vendor-check",
+        "3-link bows and movement-speed boots. Life or resist pieces only if you are actually dying."
+       ]
+      ],
+      "rule": "If you have a 3-link bow and MS boots, and you’re not dying to resists, leave town.",
+      "checks": [
+       [
+        "c3-bow",
+        "3-link bow on"
+       ],
+       [
+        "c3-boots",
+        "Movement-speed boots on"
+       ],
+       [
+        "c3-res",
+        "Resists good enough (not dying)"
+       ],
+       [
+        "c3-leave",
+        "Left town"
+       ]
+      ]
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a3s4",
+        "text": "The Slums → The Sewers: find 3 Platinum Busts (take the waypoint when you see it) → Marketplace (take waypoint).",
+        "n": 4
+       },
+       {
+        "id": "a3s5",
+        "text": "Optional but on this league-start route: nearby Catacombs Lab trial, then logout.",
+        "n": 5
+       },
+       {
+        "id": "a3s6",
+        "text": "Hand in Victario’s Secrets (Skill Book).",
+        "n": 6
+       },
+       {
+        "id": "a3s7",
+        "text": "Waypoint Marketplace → Battlefront (search north, take waypoint): take the Ribbon Spool (north-west, then south-west).",
+        "n": 7
+       },
+       {
+        "id": "a3s8",
+        "text": "Solaris Temple Level 1 (north-east) → Level 2. Waypoint Battlefront → The Docks (north-west): take the Thaumetic Sulphite. Logout.",
+        "n": 8
+       },
+       {
+        "id": "a3s9",
+        "text": "Waypoint Solaris Temple Level 2. Talk to Lady Dialla. Hand in The Ribbon Spool and Fiery Dust — take Infernal Talc.",
+        "n": 9
+       },
+       {
+        "id": "a3s10",
+        "text": "Waypoint The Sewers: burn the Undying Blockage → Ebony Barracks (take waypoint). Kill General Gravicius (north-west).",
+        "n": 10
+       },
+       {
+        "id": "a3s11",
+        "text": "Lunaris Temple Level 1 → Level 2: kill Piety, take the Tower Key (follow stairs going up; at the wagon fork take the 1-wagon path). Logout.",
+        "n": 11
+       },
+       {
+        "id": "a3s12",
+        "text": "Hand in Piety’s Pets (Skill Book) and Sever the Right Hand.",
+        "n": 12
+       },
+       {
+        "id": "a3s13",
+        "text": "Waypoint Ebony Barracks → Imperial Gardens (north-east, take waypoint, follow the road). Complete the Lab trial (north), then logout and waypoint back.",
+        "n": 13
+       },
+       {
+        "id": "a3s14",
+        "text": "Optional: Library (north-west of Imperial Gardens). Loose Candle in a narrow corridor → Archives: find 4 Golden Pages. Logout. Hand in A Fixture of Fate to Siosa — buy Flame Dash, Malevolence, and Efficacy if you need them.",
+        "optional": true
+       }
+      ]
+     },
+     {
+      "type": "setup",
+      "kicker": "optional Siosa (A Fixture of Fate)",
+      "cards": [
+       {
+        "slot": "Bow (main)",
+        "nlink": "4-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Toxic Rain",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Mirage Archer",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Void Manipulation",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Vicious Projectiles",
+          "color": "g",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Bow alternative, if 3 green 1 blue",
+        "nlink": "4-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Toxic Rain",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Mirage Archer",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Void Manipulation",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Efficacy",
+          "color": "b",
+          "new": true
+         }
+        ]
+       },
+       {
+        "slot": "Gloves (auras)",
+        "nlink": "3-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Haste",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Malevolence",
+          "color": "b",
+          "new": true
+         },
+         {
+          "name": "Clarity",
+          "color": "b",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Boots",
+        "nlink": "2-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Withering Step",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Automation",
+          "color": "b",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Curse / leftover",
+        "nlink": "1 socket",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Despair",
+          "color": "b",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Movement",
+        "nlink": "Unlinked",
+        "unlinked": true,
+        "gems": [
+         {
+          "name": "Blink Arrow",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Flame Dash",
+          "color": "b",
+          "new": true
+         },
+         {
+          "name": "Dash",
+          "color": "g",
+          "new": false
+         }
+        ]
+       }
+      ],
+      "note": "You do not have to do the Library. This is the early source for Flame Dash, Malevolence, and Efficacy. If you skip it, buy the same gems from Lilly Roth after Fallen from Grace in Act 6. For a 3g1b bow, Efficacy is the blue socket; the all-green 4-link above is the default PathofEvening campaign setup."
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a3s15",
+        "text": "Sceptre of God → Upper Sceptre of God (stairs in a corner). Kill Dominus (look for barricades).",
+        "n": 14
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "title": "Highgate",
+    "meta": "Normal Lab after Crystal Veins",
+    "intro": "Exile Leveling runs Normal Lab after Crystal Veins / An Indomitable Spirit, from Sarn Encampment to Aspirants’ Plaza. The 3.29 Vault page says to go once you have reached Act 4 town; it is tuned for level 33. Follow the route timing unless Izaro still feels hard — then wait until he is easy (Fast leveling also notes around 33–38).",
+    "blocks": [
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a4s1",
+        "text": "The Aqueduct → Highgate → Dried Lake: kill Voll, take Deshret’s Banner. Logout.",
+        "n": 1
+       },
+       {
+        "id": "a4s2",
+        "text": "Break Deshret’s Seal. Hand in Breaking the Seal.",
+        "n": 2
+       },
+       {
+        "id": "a4s3",
+        "text": "Mines Level 1 → Level 2: free Deshret → Crystal Veins. Waypoint Highgate. Hand in An Indomitable Spirit (Skill Book).",
+        "n": 3
+       },
+       {
+        "id": "a4s4",
+        "text": "Waypoint Sarn Encampment → Aspirants’ Plaza (take waypoint). Run Normal Lab (first two Pathfinder points: Nature’s Reprisal, then Nature’s Adrenaline — 3.29 Vault order). Grab the Lab crafting recipe.",
+        "n": 4
+       },
+       {
+        "id": "a4s5",
+        "text": "Waypoint Crystal Veins → Daresso’s Dream → Grand Arena. Waypoint Crystal Veins → Kaom’s Dream → Kaom’s Stronghold (north-east, follow bridges).",
+        "n": 5
+       },
+       {
+        "id": "a4s6",
+        "text": "Caldera of the King: kill King Kaom, take the Eye of Fury. Use a portal. Waypoint Grand Arena → Ring of Blades: kill Daresso, take the Eye of Desire (follow exits westward). Logout.",
+        "n": 6
+       },
+       {
+        "id": "a4s7",
+        "text": "Waypoint Crystal Veins. Talk to Lady Dialla → Belly of the Beast Level 1 → Level 2 → Bowels of the Beast: kill Piety. Talk to Piety.",
+        "n": 7
+       },
+       {
+        "id": "a4s8",
+        "text": "The Harvest: kill Doedre (Malachai’s Lungs), Maligaro (Malachai’s Heart), and Shavronne (Malachai’s Entrails). Hand in Corpus Malachus.",
+        "n": 8
+       },
+       {
+        "id": "a4s9",
+        "text": "The Black Core: kill Malachai. Logout.",
+        "n": 9
+       },
+       {
+        "id": "a4s10",
+        "text": "Hand in The Eternal Nightmare. The Ascent: activate The Resonator, use the Oriath Portal.",
+        "n": 10
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "title": "Overseer’s Tower",
+    "meta": "Gear checkpoint · −30% after the act",
+    "intro": "No story resist penalty during the Kitava fight. The −30% to all resistances (including chaos) applies when you <em>complete</em> Act 5 (poewiki Resistance, 25 June 2026 archived wording). Recap after the act, toward 75% on the sheet.",
+    "blocks": [
+     {
+      "type": "checkpoint",
+      "id": "cp-act5",
+      "label": "Act 5",
+      "items": [
+       [
+        "Bow",
+        "a 4-link if you see one (four green, or three green one blue). A 3-link is still fine. Don’t sit in town for a 4-link."
+       ],
+       [
+        "Boots",
+        "movement speed."
+       ],
+       [
+        "Resists",
+        "the −30% to all resistances (including chaos) applies when you <em>complete</em> Act 5, not during the Kitava fight. Kill Kitava, then recap. After the penalty, get the character sheet at or near the default cap of 75% elemental resists. A flask or a bench craft is enough."
+       ],
+       [
+        "Vendor-check",
+        "any 4-link, MS boots, and resist gear for the post-Kitava recap."
+       ]
+      ],
+      "rule": "If the bow is at least a 3-link, boots have MS, and you can recap after Kitava, leave town.",
+      "checks": [
+       [
+        "c5-bow",
+        "Bow is at least a 3-link (4-link if it was cheap)"
+       ],
+       [
+        "c5-boots",
+        "Movement-speed boots on"
+       ],
+       [
+        "c5-res",
+        "Recapped toward 75% after completing Act 5"
+       ],
+       [
+        "c5-leave",
+        "Left town"
+       ]
+      ]
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a5s1",
+        "text": "Slave Pens: kill Overseer Krow (south to the hanged Karui, then loop west). Enter Overseer’s Tower. Hand in Return to Oriath.",
+        "n": 1
+       },
+       {
+        "id": "a5s2",
+        "text": "Control Blocks: take the Miasmeter (go west as much as possible). Kill Justicar Casticus, take Eyes of Zeal (north-east from the Miasmeter).",
+        "n": 2
+       },
+       {
+        "id": "a5s3",
+        "text": "Oriath Square → Templar Courts (north-east) → Chamber of Innocence (loop clockwise).",
+        "n": 3
+       },
+       {
+        "id": "a5s4",
+        "text": "Optional Exile Leveling farm note in Chamber of Innocence: area levels 40–42 — skip if you are already moving; don’t over-level.",
+        "optional": true
+       },
+       {
+        "id": "a5s5",
+        "text": "Sanctum of Innocence: kill High Templar Avarius (north-west, counter-clockwise spiral). Logout.",
+        "n": 4
+       },
+       {
+        "id": "a5s6",
+        "text": "Hand in The Key to Freedom, In Service to Science (Skill Book), and Death to Purity.",
+        "n": 5
+       },
+       {
+        "id": "a5s7",
+        "text": "Waypoint Chamber of Innocence → Torched Courts → Ruined Square (loop counter-clockwise, take waypoint, then north-west).",
+        "n": 6
+       },
+       {
+        "id": "a5s8",
+        "text": "The Ossuary: take the Sign of Purity. Logout.",
+        "n": 7
+       },
+       {
+        "id": "a5s9",
+        "text": "Waypoint Ruined Square → The Reliquary (south-west to the plaza, then south): find 3 Kitava’s Torments in the corners. Logout.",
+        "n": 8
+       },
+       {
+        "id": "a5s10",
+        "text": "Hand in Kitava’s Torments (Skill Book).",
+        "n": 9
+       },
+       {
+        "id": "a5s11",
+        "text": "Waypoint Ruined Square → Cathedral Rooftop (south-west) → Cathedral Apex: kill Kitava. Talk to Lilly Roth, sail to Wraeclast.",
+        "n": 10
+       },
+       {
+        "id": "a5s12",
+        "text": "After the act completes: recap elemental resists toward 75% for the −30% penalty.",
+        "n": 11
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "title": "Lioneye’s Watch",
+    "meta": "Lilly gems · Brine King pantheon",
+    "intro": "If you skipped Siosa, buy remaining gems from Lilly Roth after Fallen from Grace. After the Brine King, select Pantheons (PathofEvening: Brine King major; add a minor when one is available).",
+    "blocks": [
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a6s1",
+        "text": "Lioneye’s Watch → Twilight Strand: kill everything. Logout. Hand in Fallen from Grace (Skill Book). Buy Flame Dash, Malevolence, and Efficacy from Lilly Roth if you don’t have them; Immortal Call is also on her vendor at level 34 (used later).",
+        "n": 1
+       }
+      ]
+     },
+     {
+      "type": "setup",
+      "kicker": "Act 6 vendor (Lilly Roth) / mid-campaign (PoB 33–70)",
+      "cards": [
+       {
+        "slot": "Bow (main)",
+        "nlink": "4-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Toxic Rain",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Mirage Archer",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Void Manipulation",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Vicious Projectiles",
+          "color": "g",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Body (clear, if sockets allow)",
+        "nlink": "3–4 link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Caustic Arrow",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Pierce",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Void Manipulation",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Arrow Nova",
+          "color": "g",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Gloves (auras)",
+        "nlink": "3-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Haste",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Malevolence",
+          "color": "b",
+          "new": true
+         },
+         {
+          "name": "Clarity",
+          "color": "b",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Boots",
+        "nlink": "2-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Withering Step",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Automation",
+          "color": "b",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Curse / leftover",
+        "nlink": "1 socket",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Despair",
+          "color": "b",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Movement",
+        "nlink": "Unlinked",
+        "unlinked": true,
+        "gems": [
+         {
+          "name": "Blink Arrow",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Flame Dash",
+          "color": "b",
+          "new": true
+         }
+        ]
+       }
+      ],
+      "note": "If you already bought these from Siosa, this is just the mid-campaign snapshot (PoB skill set “Level 33–70”). Efficacy still waits for a 5-link / 3g1b; don’t stall the campaign for it."
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a6s2",
+        "text": "The Coast → Mud Flats: kill the Dishonoured Queen, take the Eye of Conquest (north-east, often by a house).",
+        "n": 2
+       },
+       {
+        "id": "a6s3",
+        "text": "Karui Fortress → Tukohama’s Keep: kill Tukohama (north-east).",
+        "n": 3
+       },
+       {
+        "id": "a6s4",
+        "text": "League-start note: a monster pack on the island to the south-west can drop a Tattoo.",
+        "optional": true
+       },
+       {
+        "id": "a6s5",
+        "text": "The Ridge (north) → Lower Prison. Complete the Lab trial. → Shavronne’s Tower → Prison Rooftop: kill Shavronne the Returned and Reassembled Brutus.",
+        "n": 4
+       },
+       {
+        "id": "a6s6",
+        "text": "Prisoner’s Gate → Valley of the Fire Drinker (down the ledge next to the road): kill Abberath. Use a portal. Hand in The Cloven One (Skill Book).",
+        "n": 5
+       },
+       {
+        "id": "a6s7",
+        "text": "Waypoint Prisoner’s Gate → Western Forest (follow the road). At the torch that touches the road, follow that trail → Riverways (follow the road, take waypoint) → Wetlands (two pillars near the waypoint).",
+        "n": 6
+       },
+       {
+        "id": "a6s8",
+        "text": "The Spawning Ground: kill Ryslatha (north-west). Logout.",
+        "n": 7
+       },
+       {
+        "id": "a6s9",
+        "text": "Hand in The Father of War (Skill Book), Essence of Umbra, and The Puppet Mistress (Skill Book).",
+        "n": 8
+       },
+       {
+        "id": "a6s10",
+        "text": "Waypoint Riverways → Southern Forest (follow the road to the end, then south-east) → Cavern of Anger: take The Black Flag → The Beacon (follow the shore).",
+        "n": 9
+       },
+       {
+        "id": "a6s11",
+        "text": "Complete Pillar Push. Light the Beacon, throw in The Black Flag. Talk to Weylam Roth, sail to the Brine King’s Reef.",
+        "n": 10
+       },
+       {
+        "id": "a6s12",
+        "text": "Kill Tsoagoth, the Brine King. Logout. Select Pantheons.",
+        "n": 11
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "title": "The Bridge Encampment",
+    "meta": "Cruel Lab before Temple of Decay",
+    "intro": "Exile Leveling runs Cruel Lab after the Vaal City hand-ins, before the Temple of Decay. The 3.29 Vault page says Cruel Lab once you have reached Act 8 town (tuned for 55). The route is earlier; either timing is sourced — don’t force it if Izaro is still punishing.",
+    "blocks": [
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a7s1",
+        "text": "Bridge Encampment → Broken Bridge: take the Silver Locket (follow the road; look for the broken waypoint).",
+        "n": 1
+       },
+       {
+        "id": "a7s2",
+        "text": "The Crossroads (follow the road, take waypoint) → Fellshrine Ruins (south-east) → The Crypt (follow the road). Complete the Lab trial. Open the sarcophagus; take Maligaro’s Map. Logout.",
+        "n": 2
+       },
+       {
+        "id": "a7s3",
+        "text": "Waypoint Crossroads → Chamber of Sins Level 1 (north-west, take waypoint). Activate the Map Device with Maligaro’s Map → Maligaro’s Sanctum.",
+        "n": 3
+       },
+       {
+        "id": "a7s4",
+        "text": "Maligaro’s Workshop: kill Maligaro, take Black Venom (follow edges and corner bridges). Logout.",
+        "n": 4
+       },
+       {
+        "id": "a7s5",
+        "text": "Hand in Essence of the Artist and The Silver Locket.",
+        "n": 5
+       },
+       {
+        "id": "a7s6",
+        "text": "Waypoint Chamber of Sins Level 1. Hand in Web of Secrets — take the Obsidian Key. Enter Chamber of Sins Level 2 (same direction as the waypoint).",
+        "n": 6
+       },
+       {
+        "id": "a7s7",
+        "text": "Complete the Lab trial (switch hidden behind the Trial plaque; optional hidden quality gem). Open the Secret Passage → The Den → Ashen Fields.",
+        "n": 7
+       },
+       {
+        "id": "a7s8",
+        "text": "The Forest Encampment: kill Greust (south-west).",
+        "n": 8
+       },
+       {
+        "id": "a7s9",
+        "text": "Northern Forest (take waypoint) → The Causeway: take Kishara’s Star → Vaal City (find the waypoint).",
+        "n": 9
+       },
+       {
+        "id": "a7s10",
+        "text": "Waypoint Northern Forest → Dread Thicket: find 7 Fireflies. Den of Despair: kill Gruthkul. Use a portal.",
+        "n": 10
+       },
+       {
+        "id": "a7s11",
+        "text": "Hand in The Master of a Million Faces (Skill Book), Queen of Despair (Skill Book), and Kishara’s Star (Skill Book).",
+        "n": 11
+       },
+       {
+        "id": "a7s12",
+        "text": "Waypoint Aspirants’ Plaza. Run Cruel Lab (next Pathfinder notable in the 3.29 Vault order: Master Surgeon). Grab the Lab crafting recipe.",
+        "n": 12
+       },
+       {
+        "id": "a7s13",
+        "text": "Waypoint Vaal City. Hand in Lighting the Way. Temple of Decay Level 1 → Level 2.",
+        "n": 13
+       },
+       {
+        "id": "a7s14",
+        "text": "Arakaali’s Web: kill Arakaali.",
+        "n": 14
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "title": "The Sarn Encampment",
+    "meta": "Gear checkpoint · sisters, then Yugul",
+    "intro": "The Act 5 −30% resist penalty is already on the sheet — stay at or near 75%. Exile Leveling marks an optional farm on the Blood Aqueduct (area levels 58–62); skip it if you are just passing through. This route does the Bath House trial and Yugul after Highgate.",
+    "blocks": [
+     {
+      "type": "checkpoint",
+      "id": "cp-act8",
+      "label": "Act 8",
+      "items": [
+       [
+        "Bow",
+        "a 4-link is the good-enough bar. If you already have one, don’t shop for a better one."
+       ],
+       [
+        "Boots",
+        "movement speed."
+       ],
+       [
+        "Resists",
+        "the Act 5 −30% is already on the character sheet. Be at or near 75% elemental resists. Bench-craft if you’re short."
+       ],
+       [
+        "Vendor-check",
+        "a 4-link only if you still lack one; resist or life gear only if you are uncapped or dying."
+       ]
+      ],
+      "rule": "If you have a 4-link (or are still clearing fine on a 3-link), MS boots, and resists at or near cap, leave town.",
+      "checks": [
+       [
+        "c8-bow",
+        "4-link on, or happy on the 3-link"
+       ],
+       [
+        "c8-boots",
+        "Movement-speed boots on"
+       ],
+       [
+        "c8-res",
+        "Elemental resists at or near 75%"
+       ],
+       [
+        "c8-leave",
+        "Left town"
+       ]
+      ]
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a8s1",
+        "text": "Sarn Ramparts → Sarn Encampment → Toxic Conduits (west) → Doedre’s Cesspool (follow black paint). The Cauldron: kill Doedre the Vile.",
+        "n": 1
+       },
+       {
+        "id": "a8s2",
+        "text": "The Quay (north-east): take the Ankh of Eternity (follow the west wall). Resurrection Site (south-east): talk to Clarissa, kill Tolman.",
+        "n": 2
+       },
+       {
+        "id": "a8s3",
+        "text": "Grain Gate: kill the Gemling Legionnaires (follow dead guards by doorways; look for a book icon) → Imperial Fields (follow dead guards) → Solaris Temple Level 1 (follow the road to the waypoint, then north-west).",
+        "n": 3
+       },
+       {
+        "id": "a8s4",
+        "text": "Solaris Temple Level 2: kill Dawn, take the Sun Orb. Logout.",
+        "n": 4
+       },
+       {
+        "id": "a8s5",
+        "text": "Hand in Essence of the Hag, The Gemling Legion (Skill Book), and Love is Dead (Skill Book).",
+        "n": 5
+       },
+       {
+        "id": "a8s6",
+        "text": "Waypoint Solaris Temple Level 1 → Solaris Concourse → Harbour Bridge (south-west) → Lunaris Concourse (take waypoint, then north-west).",
+        "n": 6
+       },
+       {
+        "id": "a8s7",
+        "text": "Lunaris Temple Level 1 → Level 2: kill Dusk, take the Moon Orb. Logout.",
+        "n": 7
+       },
+       {
+        "id": "a8s8",
+        "text": "Waypoint Lunaris Concourse → Harbour Bridge (south-east) → Sky Shrine: activate the Statue of the Sisters. Kill Lunaris and Solaris.",
+        "n": 8
+       },
+       {
+        "id": "a8s9",
+        "text": "Blood Aqueduct → Highgate.",
+        "n": 9
+       },
+       {
+        "id": "a8s10",
+        "text": "Optional Exile Leveling farm note on Blood Aqueduct: area levels 58–62 — skip if you are moving on; don’t over-level.",
+        "optional": true
+       },
+       {
+        "id": "a8s11",
+        "text": "Waypoint Lunaris Concourse → Bath House (south). Complete the Lab trial (search the west side).",
+        "n": 10
+       },
+       {
+        "id": "a8s12",
+        "text": "The High Gardens (west side) → Pools of Terror: kill Yugul. Use a portal. Hand in Reflection of Terror (Skill Book).",
+        "n": 11
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "title": "Highgate",
+    "meta": "Shakari, Garukhan, Trinity",
+    "intro": "",
+    "blocks": [
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a9s1",
+        "text": "Highgate → The Descent → Vastiri Desert (take waypoint, go east): take The Storm Blade.",
+        "n": 1
+       },
+       {
+        "id": "a9s2",
+        "text": "The Foothills (north-west, take waypoint; north-east to the cliff, then north-west) → Boiling Lake: kill the Basilisk, take Basilisk Acid (north-east, look for petrified soldiers). Logout.",
+        "n": 2
+       },
+       {
+        "id": "a9s3",
+        "text": "Talk to Sin. Hand in the Storm Blade / Bottled Storm quest steps — take the Bottled Storm.",
+        "n": 3
+       },
+       {
+        "id": "a9s4",
+        "text": "Waypoint Vastiri Desert → The Oasis (north-east) → Sand Pit: kill Shakari. Logout. Hand in Queen of the Sands (Skill Book).",
+        "n": 4
+       },
+       {
+        "id": "a9s5",
+        "text": "Waypoint Foothills → The Tunnel (north-west). Before the waypoint, complete the Lab trial (hidden switch halfway to the Trial plaque, opposite the entrance). → The Quarry (take waypoint).",
+        "n": 5
+       },
+       {
+        "id": "a9s6",
+        "text": "Shrine of the Winds: kill Garukhan, take the Sekhema Feather (north-east or south-west). Logout. Hand in The Ruler of Highgate (Skill Book).",
+        "n": 6
+       },
+       {
+        "id": "a9s7",
+        "text": "Waypoint The Quarry → The Refinery (north-west or north-east): kill General Adus, take Trarthan Powder (north-east, follow cart tracks). Logout.",
+        "n": 7
+       },
+       {
+        "id": "a9s8",
+        "text": "Waypoint The Quarry. Talk to Sin → Belly of the Beast → Rotting Core → Black Core. Talk to Sin.",
+        "n": 8
+       },
+       {
+        "id": "a9s9",
+        "text": "Kill Doedre, Maligaro, and Shavronne in their arenas. Talk to Sin → Black Heart: kill the Depraved Trinity. Use a portal.",
+        "n": 9
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "title": "Oriath Docks",
+    "meta": "Merciless Lab · Kitava · maps",
+    "intro": "Run Merciless Lab before the Canals / Kitava (this route and the 3.29 Vault page agree; Vault tunes it for 68). During the Kitava fight you still have only the Act 5 −30%. After you complete Act 10, a second −30% applies (−60% total). Recap before maps.",
+    "blocks": [
+     {
+      "type": "checkpoint",
+      "id": "cp-act10",
+      "label": "Act 10",
+      "items": [
+       [
+        "Bow",
+        "a 4-link is enough. Weapon damage does not matter on this build. Don’t hunt a new bow."
+       ],
+       [
+        "Boots",
+        "movement speed."
+       ],
+       [
+        "Resists",
+        "during the Act 10 Kitava fight you still have only the Act 5 −30%. Be at or near 75% on the sheet before the kill run. After you complete Act 10, another −30% applies (−60% total). Recap in the epilogue before maps."
+       ],
+       [
+        "Vendor-check",
+        "resist gear for the post-Kitava recap, not a new weapon."
+       ]
+      ],
+      "rule": "If the 4-link and MS boots are on, and resists are capped or a flask/craft away, leave town and go kill Kitava.",
+      "checks": [
+       [
+        "c10-bow",
+        "4-link still good enough"
+       ],
+       [
+        "c10-boots",
+        "Movement-speed boots on"
+       ],
+       [
+        "c10-res",
+        "At or near 75% before Kitava; recapped after the −60% total"
+       ],
+       [
+        "c10-leave",
+        "Left town"
+       ]
+      ]
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a10s1",
+        "text": "Oriath Docks → Cathedral Rooftop → Cathedral Apex: kill Plaguewing (north). Enter the Ravaged Square; set a portal in the plaza.",
+        "n": 1
+       },
+       {
+        "id": "a10s2",
+        "text": "The Control Blocks (south). Waypoint town. Hand in Safe Passage. Take the plaza portal, take the Ravaged Square waypoint (north-east).",
+        "n": 2
+       },
+       {
+        "id": "a10s3",
+        "text": "The Ossuary: complete the Lab trial (switch just before the zig-zag walls). Logout.",
+        "n": 3
+       },
+       {
+        "id": "a10s4",
+        "text": "Waypoint Control Blocks: kill Vilenta. Logout. Hand in Vilenta’s Vengeance (Skill Book).",
+        "n": 4
+       },
+       {
+        "id": "a10s5",
+        "text": "Waypoint Aspirants’ Plaza. Run Merciless Lab (final 3.29 Vault notable: Nature’s Boon). Grab the Lab crafting recipe.",
+        "n": 5
+       },
+       {
+        "id": "a10s6",
+        "text": "Waypoint Ravaged Square → Torched Courts (south-east) → Desecrated Chambers (loop clockwise) → Sanctum of Innocence: kill Avarius, Reassembled, take the Staff of Purity (north-west, counter-clockwise spiral). Logout.",
+        "n": 6
+       },
+       {
+        "id": "a10s7",
+        "text": "Talk to Bannon. Hand in Death and Rebirth.",
+        "n": 7
+       },
+       {
+        "id": "a10s8",
+        "text": "Waypoint Ravaged Square. Talk to Innocence (north-east) → The Canals → Feeding Trough. Talk to Sin.",
+        "n": 8
+       },
+       {
+        "id": "a10s9",
+        "text": "Altar of Hunger: kill Kitava. Talk to Sin → Oriath Docks. Talk to Lilly Roth, set sail from Oriath → Karui Shores.",
+        "n": 9
+       },
+       {
+        "id": "a10s10",
+        "text": "Hand in An End to Hunger (Skill Book). Type /passives to confirm 23 quest passives (Alira path; 24 if you killed all bandits instead).",
+        "n": 10
+       },
+       {
+        "id": "a10s11",
+        "text": "Recap elemental resists for the new −60% total penalty. PathofEvening: level in Blood Aqueducts or The Quarry until around 68, then start the Atlas — don’t farm endlessly.",
+        "n": 11
+       }
+      ]
+     },
+     {
+      "type": "setup",
+      "kicker": "early maps (PoB Early Endgame)",
+      "cards": [
+       {
+        "slot": "Bow (Toxic Rain)",
+        "nlink": "5-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Toxic Rain",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Void Manipulation",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Vicious Projectiles",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Mirage Archer",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Efficacy",
+          "color": "b",
+          "new": true
+         }
+        ]
+       },
+       {
+        "slot": "Body (clear)",
+        "nlink": "5-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Vaal Caustic Arrow",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Vicious Projectiles",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Void Manipulation",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Arrow Nova",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Swift Affliction",
+          "color": "g",
+          "new": true
+         }
+        ]
+       },
+       {
+        "slot": "Helmet (auras)",
+        "nlink": "3-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Haste",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Malevolence",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Clarity",
+          "color": "b",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Boots",
+        "nlink": "3-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Withering Step",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Automation",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Immortal Call",
+          "color": "r",
+          "new": true
+         }
+        ]
+       },
+       {
+        "slot": "Curse / leftover",
+        "nlink": "1 socket",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Despair",
+          "color": "b",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Movement",
+        "nlink": "Unlinked",
+        "unlinked": true,
+        "gems": [
+         {
+          "name": "Blink Arrow",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Flame Dash",
+          "color": "b",
+          "new": false
+         }
+        ]
+       }
+      ],
+      "note": "This is a 5-link / mid-budget maps setup, not the full Manaforged endgame 6-link (that’s in Gem links). Immortal Call requires level 34 (Lilly Roth in Act 6). Don’t stall maps to finish this."
+     },
+     {
+      "type": "checkpoint",
+      "id": "cp-maps",
+      "label": "Early maps",
+      "items": [
+       [
+        "Bow",
+        "a 4-link or 5-link is good enough. A +3 Thicket Bow and Empower are later saves, not a reason to stall in town."
+       ],
+       [
+        "Boots",
+        "movement speed."
+       ],
+       [
+        "Resists",
+        "the −60% total penalty is now in effect in all areas. Cap 75% elemental resists. PathofEvening’s endgame note also asks for at least 0% chaos. The 37–43% increased Area of Effect window matters in maps, but start mapping first and fix AoE when it’s convenient."
+       ],
+       [
+        "Vendor-check",
+        "don’t stall maps to perfect rares. Buy a 4-link or 5-link only if you still don’t have one."
+       ]
+      ],
+      "rule": "If resists are capped, the bow is at least 4-linked, and trash maps aren’t killing you, go map.",
+      "checks": [
+       [
+        "cm-bow",
+        "At least a 4-link"
+       ],
+       [
+        "cm-res",
+        "75% elemental resists, chaos at least 0%"
+       ],
+       [
+        "cm-aoe",
+        "AoE window later, once mapping has started"
+       ],
+       [
+        "cm-leave",
+        "Started mapping"
+       ]
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "fastExtra": [],
+ "after": [
+  {
+   "id": "labs",
+   "title": "Labs, tree, bandits, pantheon",
+   "html": "<h3>Ascendancy order</h3>\n<p><span class=\"tag-329\">3.29</span> Vault ascendancy page. Completing each Eternal Labyrinth grants two ascendancy points, up to eight. Recommended notable order: Nature’s Reprisal, then Nature’s Adrenaline, then Master Surgeon, then Nature’s Boon.</p>\n<div class=\"table-wrap\">\n<table>\n<thead><tr><th>Lab</th><th>When the guide says to go</th><th>Tuned for</th></tr></thead>\n<tbody>\n<tr><td>Normal</td><td>Once you reach Act 4 town for the first time (after you can clear Act 3 safely)</td><td>Level 33</td></tr>\n<tr><td>Cruel</td><td>Once you have reached Act 8 town</td><td>Level 55</td></tr>\n<tr><td>Merciless</td><td>Clear Act 10 side quests, then run this lab before The Canals / Kitava (Kitava applies a 30% resistance penalty)</td><td>Level 68</td></tr>\n<tr><td>Uber</td><td>When you are comfortably clearing red maps, about Tier 14</td><td>Red maps</td></tr>\n</tbody>\n</table>\n</div>\n<p>Bandits: help Alira in the campaign (+15% to all elemental resistances). In maps, swap to killing all three for Eramir’s extra skill point (the Vault page says this needs an Onyx Amulet and 20 Orbs of Regret at the vendor). The endgame PoB is set to bandit None (Eramir).</p>\n<p>Pantheon, 3.29 recommendation: Soul of the Brine King (major) and Soul of Ryslatha (minor) as soon as they are available; swap the major to Soul of Lunaris once you are elemental-ailment immune. Upgrade method is the 3.30 Deified / Divine Vessel currency process, not the old Map Device fragment method.</p>\n<h3>Passive tree milestones</h3>\n<p>These are the nine tree specs inside <a href=\"https://pobb.in/NlUa8ZnB3YGK\">the 3.29 PoB</a> (<span class=\"mono\" style=\"border:0;background:none;padding:0\">treeVersion 3_29</span>). Official 3.30.0 notes have no character-tree rework, so this is the working plan until a 3.30 PoB exists. Node counts are the number of allocated node IDs in that spec, not a promise of exact character level. Switch to the matching skill set when you switch trees.</p>\n<div class=\"table-wrap\">\n<table>\n<thead><tr><th>PoB tree spec</th><th>Allocated nodes</th><th>Use with</th></tr></thead>\n<tbody>\n<tr><td>Act 1 {1}</td><td>14</td><td>Skill set Level 1–12</td></tr>\n<tr><td>Act 3 {2}</td><td>44</td><td>Skill set Level 12–33</td></tr>\n<tr><td>Act 5 {3}</td><td>61</td><td>Skill set Level 33–70</td></tr>\n<tr><td>Act 7 {4}</td><td>73</td><td>Skill set Level 33–70</td></tr>\n<tr><td>Act 10 {5}</td><td>96</td><td>Skill set Level 33–70</td></tr>\n<tr><td>Early Maps {6}</td><td>108</td><td>Skill set Early Endgame</td></tr>\n<tr><td>Endgame {7}</td><td>118</td><td>Skill set Endgame — Basic Gems</td></tr>\n<tr><td>1 Cluster {8}</td><td>126</td><td>Same gem set, first cluster jewel</td></tr>\n<tr><td>Ultra Endgame {9}</td><td>132</td><td>Skill set Endgame — Level 21 Gems</td></tr>\n</tbody>\n</table>\n</div>\n<p>Named early priorities in the PoB notes, not a full cluster list: beeline Primal Spirit in Act 1; later Thrill of Battle for mana. In maps, take the Bow Mastery that grants 20% increased Area of Effect — you need a character total of 37–43% increased Area of Effect so all five Toxic Rain pods overlap (the other 17–23% from helmet and glove prefixes, or corrupted jewel/belt implicits). Wrong AoE can cut damage by 20–60%, per the Vault guide. AoE does not matter during the campaign. Anoint, when you can: Potency of Will.</p>"
+  },
+  {
+   "id": "gems",
+   "title": "Gem links by stage",
+   "html": "<p><span class=\"tag-329\">3.29</span> Support order follows the PathofEvening PoB. Campaign gem levels in the PoB are placeholders (often level 1); level gems as you go, except Clarity. After Kitava, the PoB notes say to level in Blood Aqueducts or The Quarry until around level 68, then start the Atlas. The Vault gem page also says increasing gem levels is extremely important.</p>\n<div aria-label=\"Gem stages\" class=\"tabs\" role=\"tablist\">\n<button aria-controls=\"gem-act1\" aria-selected=\"true\" role=\"tab\" type=\"button\">Level 1–12</button>\n<button aria-controls=\"gem-mid\" aria-selected=\"false\" role=\"tab\" type=\"button\">Level 12–33</button>\n<button aria-controls=\"gem-late\" aria-selected=\"false\" role=\"tab\" type=\"button\">Level 33–70</button>\n<button aria-controls=\"gem-maps\" aria-selected=\"false\" role=\"tab\" type=\"button\">Early maps</button>\n<button aria-controls=\"gem-end\" aria-selected=\"false\" role=\"tab\" type=\"button\">Endgame 6-link</button>\n</div>\n<div class=\"gem-panel\" id=\"gem-act1\" role=\"tabpanel\">\n<p class=\"caption\">PoB skill set “Level 1–12 {1}”. Caustic Arrow is the campaign starter until level 12.</p>\n<div class=\"table-wrap\"><table>\n<thead><tr><th>Slot</th><th>Links</th></tr></thead>\n<tbody>\n<tr><td>Weapon</td><td>Caustic Arrow — Pierce — Void Manipulation</td></tr>\n<tr><td>Helmet (or any sockets)</td><td>Puncture (Brutus); Dash; Blink Arrow; Withering Step</td></tr>\n<tr><td>Body / aura</td><td>Clarity (pick up around level 10; do not overlevel it)</td></tr>\n</tbody>\n</table></div>\n</div>\n<div class=\"gem-panel\" hidden=\"\" id=\"gem-mid\" role=\"tabpanel\">\n<p class=\"caption\">PoB skill set “Level 12–33 {2}”. Swap in Toxic Rain at level 12. Caustic Arrow can stay in a second 3–4 link if you have the sockets.</p>\n<div class=\"table-wrap\"><table>\n<thead><tr><th>Slot</th><th>Links</th></tr></thead>\n<tbody>\n<tr><td>Weapon (main)</td><td>Toxic Rain — Mirage Archer — Void Manipulation — Vicious Projectiles</td></tr>\n<tr><td>Body (clear)</td><td>Caustic Arrow — Pierce — Void Manipulation — Arrow Nova</td></tr>\n<tr><td>Gloves (auras)</td><td>Haste — Clarity (keep Clarity around level 5–8)</td></tr>\n<tr><td>Boots</td><td>Withering Step — Automation; Summon Skitterbots (temporary); Despair</td></tr>\n<tr><td>Movement</td><td>Blink Arrow; Dash; add Flame Dash when you can (Siosa in Act 3 Library is an early source)</td></tr>\n</tbody>\n</table></div>\n</div>\n<div class=\"gem-panel\" hidden=\"\" id=\"gem-late\" role=\"tabpanel\">\n<p class=\"caption\">PoB skill set “Level 33–70 {3,4,5}”.</p>\n<div class=\"table-wrap\"><table>\n<thead><tr><th>Slot</th><th>Links</th></tr></thead>\n<tbody>\n<tr><td>Weapon (main)</td><td>Toxic Rain — Mirage Archer — Void Manipulation — Vicious Projectiles</td></tr>\n<tr><td>Body (clear)</td><td>Caustic Arrow — Pierce — Void Manipulation — Arrow Nova</td></tr>\n<tr><td>Gloves (auras)</td><td>Haste — Malevolence — Clarity</td></tr>\n<tr><td>Boots</td><td>Withering Step — Automation; Despair</td></tr>\n<tr><td>Movement</td><td>Blink Arrow; Flame Dash</td></tr>\n</tbody>\n</table></div>\n</div>\n<div class=\"gem-panel\" hidden=\"\" id=\"gem-maps\" role=\"tabpanel\">\n<p class=\"caption\">PoB skill set “Early Endgame {6}”. This is a 5-link / mid-budget maps setup, not yet the full Manaforged endgame.</p>\n<div class=\"table-wrap\"><table>\n<thead><tr><th>Slot</th><th>Links</th></tr></thead>\n<tbody>\n<tr><td>Weapon (Toxic Rain)</td><td>Toxic Rain — Void Manipulation — Vicious Projectiles — Mirage Archer — Efficacy</td></tr>\n<tr><td>Body (clear)</td><td>Vaal Caustic Arrow — Vicious Projectiles — Void Manipulation — Arrow Nova — Swift Affliction</td></tr>\n<tr><td>Helmet (auras)</td><td>Haste — Malevolence — Clarity</td></tr>\n<tr><td>Boots</td><td>Withering Step — Automation — Immortal Call; Despair</td></tr>\n<tr><td>Movement</td><td>Blink Arrow; Flame Dash</td></tr>\n</tbody>\n</table></div>\n</div>\n<div class=\"gem-panel\" hidden=\"\" id=\"gem-end\" role=\"tabpanel\">\n<p class=\"caption\">PoB skill set “Endgame — Basic Gems {7,8}”, which matches the gem list on the PoE Vault gem page. The later “Level 21 Gems {9}” set only upgrades gem levels/quality and uses Vaal Haste.</p>\n<div class=\"table-wrap\"><table>\n<thead><tr><th>Slot</th><th>Links</th></tr></thead>\n<tbody>\n<tr><td>Bow (main 6-link)</td><td>Toxic Rain — Mirage Archer — Void Manipulation — Vicious Projectiles — Efficacy — Empower</td></tr>\n<tr><td>Body (second 6-link)</td><td>Vaal Caustic Arrow — Manaforged Arrows — Void Manipulation — Vicious Projectiles — Arrow Nova — Lifetap</td></tr>\n<tr><td>Gloves (4-link)</td><td>Toxic Rain of Withering — Frenzy — Manaforged Arrows — Culling Strike</td></tr>\n<tr><td>Helmet (auras)</td><td>Vaal Haste — Malevolence — Petrified Blood</td></tr>\n<tr><td>Boots (automated)</td><td>Withering Step — Automation — Immortal Call</td></tr>\n<tr><td>Movement</td><td>Flame Dash; Blink Arrow (any leftover sockets)</td></tr>\n</tbody>\n</table></div>\n</div>"
+  },
+  {
+   "id": "gear",
+   "title": "Gear, flasks, and uniques",
+   "html": "<h3>Priorities while leveling and in early maps</h3>\n<ul>\n<li>Life, elemental resistances (endgame is tuned for at least 75% each, and at least 0% chaos resistance), and attributes. Movement speed on boots.</li>\n<li>First big campaign item goal: a 4-link from about level 25 (4 green, or 3 green 1 blue).</li>\n<li>Once Kitava is dead: fix stats, flasks, and resistances; level gems; then start saving for a +3 Thicket Bow and an Empower Support (PoB notes).</li>\n<li>On entering maps, get 37–43% increased Area of Effect as a high priority, and pick up the Increased Area of Effect crafting recipe when you can. The 3.29 guide does not give a new 3.30 recipe location.</li>\n<li>Rings and amulet, later: craft “Non-Channelling Skills have -7 to Total Mana Cost.” A Searing Exarch helmet implicit for reduced mana cost of attacks is called important at higher gear (PoB notes / Mobalytics).</li>\n</ul>\n<h3>Uniques the 3.29 guide tells you to buy, and when</h3>\n<div class=\"table-wrap\">\n<table>\n<thead><tr><th>Unique</th><th>When</th><th>Why, in the guide’s words</th></tr></thead>\n<tbody>\n<tr><td>Quill Rain, or a 6-link Short Bow from The Porcupine</td><td>Early maps / first currency</td><td>Helps damage a lot. Craft the Short Bow with Shrieking Essence of Dread for +2 bow gems, then attack speed or chaos DoT multi.</td></tr>\n<tr><td>Kintsugi</td><td>As soon as you can in maps</td><td>Substantially improves tankiness and helps cap resistances. Preferred over Lightning Coil early, because Lightning Coil has −60 lightning resistance.</td></tr>\n<tr><td>Lightning Coil</td><td>Later, once resists can eat the penalty</td><td>Still good; 3.29 guide calls it more reliable than Kintsugi at high gear. Vault also mentions converting a Cloak of Flame to a Lightning Coil in Legion to keep physical taken as fire.</td></tr>\n<tr><td>Devouring Diadem (Catarina / Betrayal)</td><td>If you farm Betrayal early</td><td>PoB notes: farming Betrayal for this can be really valuable. Not mandatory.</td></tr>\n<tr><td>The Tides of Time</td><td>When you can afford an Uber Shaper belt; not mandatory</td><td>Best belt in the guide: permanent flask uptime and flask effect, including unique flasks. Pairs with Progenesis. Use a rare life/res/strength belt until then.</td></tr>\n<tr><td>Progenesis</td><td>Expensive unique flask, after Tides of Time is in play</td><td>“Far outperforms the competition, but it is expensive.” Skip it on a limited budget.</td></tr>\n<tr><td>Widowhail</td><td>Very high budget only</td><td>A well-rolled corrupted Widowhail can beat a meta-crafted Thicket Bow, but the price difference is enormous. Not a league-start buy.</td></tr>\n</tbody>\n</table>\n</div>\n<p>The 3.29 gear page’s standard endgame bow is a Thicket Bow with +1 socketed gems, +2 socketed support gems, increased chaos damage over time, attack speed, and chaos DoT multiplier (it also describes a five-to-eight Divine craft cost; treat that as 3.29 economy, not a 3.30 price). A basic Broadhead quiver with attack speed, life, and one damage-over-time multiplier is enough for Tier 16s and pinnacle bosses. Headhunter and Defiance of Destiny are discussed as alternatives; the author prefers Tides of Time and a +2 amulet respectively. Forbidden Flesh/Flame are called a bad investment unless cheap.</p>\n<ul class=\"checklist\" data-group=\"uniques\">\n<li><label><input id=\"u-quill\" type=\"checkbox\"/><span>Quill Rain or Porcupine 6-link Short Bow</span></label></li>\n<li><label><input id=\"u-kintsugi\" type=\"checkbox\"/><span>Kintsugi</span></label></li>\n<li><label><input id=\"u-coil\" type=\"checkbox\"/><span>Lightning Coil (later)</span></label></li>\n<li><label><input id=\"u-diadem\" type=\"checkbox\"/><span>Devouring Diadem (optional, Betrayal)</span></label></li>\n<li><label><input id=\"u-tides\" type=\"checkbox\"/><span>The Tides of Time (when affordable)</span></label></li>\n<li><label><input id=\"u-progenesis\" type=\"checkbox\"/><span>Progenesis (expensive, optional)</span></label></li>\n</ul>\n<h3>Flask setup</h3>\n<p><span class=\"tag-329\">3.29</span> Life flask is required in the recommended setup. Prefix: increased life recovered and reduced recovery rate (called mandatory). Suffix: grants immunity to bleeding / corrupted blood if used while bleeding, so you can drink it at full life. Bind it somewhere easy.</p>\n<p>Utility flasks: Ruby, Sapphire, and Topaz all work (early resists; later, overcapping cold and lightning for blue Eldritch Altars). Silver is called a no-brainer (movement and attack speed). Quicksilver is “not required, but pretty close.” Jade and Quartz are fine in the campaign. Best utility prefix: increased charge recovery (duration and reduced charges used are acceptable). Useful suffixes: stun avoid, reduced effect of curses, shock avoid (if using Stormshroud), increased evasion; rarity can be bench-crafted.</p>\n<p>After The Tides of Time, some flasks can use increased flask effect / reduced duration and still keep uptime, per the PoB notes. Avoid map modifiers “Players have 60% less Recovery Rate of Life and Energy Shield” and “Players gain 50% reduced Flask Charges.” Stash search regex from the Vault guide (watch for extra spaces when pasting), including the quotation marks:</p>\n<div class=\"copy-row\">\n<code>\"!s rec|ask\"</code>\n<button class=\"btn\" data-copy='\"!s rec|ask\"' type=\"button\">Copy regex</button>\n</div>"
+  },
+  {
+   "id": "atlas",
+   "title": "Early Atlas, Threads, and Covens",
+   "html": "<p>This section is for a limited-playtime softcore start. Farm ideas from the 3.29 PoB are labelled as playstyle advice only. Atlas setup must follow official 3.30.0 notes: Scarabs are gone, the Atlas tree is new, and several old wheels were removed.</p>\n<h3>Threads of Creation</h3>\n<blockquote class=\"quote\">\n          Scarabs have been removed from the game. A new item type, Threads, have been added in their place. Threads can be used when entering an Atlas area through the Map Device to apply the associated League mechanic to that Thread to the area. For each Thread expended, up to a maximum of eight, there are also increasingly higher and higher chances to apply powerful randomised transformative effects to the area related to that League mechanic.\n          <cite>Official 3.30.0 notes, Endgame Changes</cite>\n</blockquote>\n<p>The official list of Thread items is: Abyss, Bestiary, Betrayal, Blight, Expedition, Incursion, Legion, Ritual, and Ultimatum, plus Frayed Thread (random, or vendored for a random Thread). Heist, Harvest, Essence, and Delve are not on that Thread list.</p>\n<p>Shaped Regions were reworked. Official notes: there are 10 types, each tied to a Thread; by default the Atlas has a Shaped Region of each type; Shaped Regions grant affected maps free Threads of that type; successfully completing the Shaped Region objective in each map increases the free Thread count by 1 in all other maps in that region. Use those free Threads first. Do not spend a full eight Threads on a fresh character — each added Thread raises the chance of stronger, harder effects. There is no official “sweet spot” number in the 3.30.0 notes body.</p>\n<h3>Atlas tree direction</h3>\n<p><span class=\"tag-330\">3.30</span> Official Atlas Passive Tree Changes: the tree is completely reworked; you begin at the centre and head outwards; you can earn 150 Atlas points (previously 138). All primary-league clusters were reworked (the same ten as the Thread list). Delve and Heist Atlas clusters were removed — do not plan a Heist wheel. Secondary clusters (including Essence and Harvest) were reworked and added to. Scarab clusters became Thread clusters. Generic wheels for magic/rare/unique monsters, divination cards, gold, and maps were added.</p>\n<p>There is no PathofEvening 3.30 Atlas tree. For a limited-time player: path from the centre toward one primary mechanic you will actually run, plus generic map / pack / currency wheels if they sit on the way. Pick Threads that match that path.</p>\n<p><span class=\"tag-329\">3.29 playstyle, not a 3.30 tree</span> PathofEvening’s early-farm notes: the build is very fast, so Heist and lab running feel good; he usually farmed Betrayal and Expedition at league start for gear and “bubblegum” currency; Alva and Bestiary in low-tier white maps were called strong and easy; Essences were liked but more annoying because they wanted Tier 6+ maps to maximize value. Betrayal and Expedition still have Threads and reworked Atlas clusters, so they are reasonable first opt-ins if you enjoy them. Incursion was heavily reworked (Atziri now lives in the Temple). Harvest no longer uses a sub-area; Sacred Flora spawn in the map. Treat those 3.29 routes as optional, and re-read the official League Changes before investing deeply in Incursion or Harvest.</p>\n<h3>Covens and Fates, from campaign day one</h3>\n<p><span class=\"tag-330\">3.30</span> Official league intro: after you disrupt the coven’s magicks, you select a Fate for the area’s boss; each Fate increases both rewards and difficulty. Viscera come from a defeated boss that was empowered by Fates, and you place them on your Wickerman for a scrap of that power. Do the rites and pick Fates before you kill campaign and map bosses if you want a chance at that boss’s Viscera. Official copy points to <a href=\"https://www.pathofexile.com/covens\">pathofexile.com/covens</a>.</p>\n<blockquote class=\"quote\">\n          Until you’ve selected a Fate at the last completed Covens encounter, your next selection of Fates will not be shown to you. You will instead be shown again the previous encounters' fates, and must make a choice if you want to see the next available set of choices.\n          <cite>Official FAQ, Natalia_GGG, 9 November 2026</cite>\n</blockquote>\n<p>Commit as you go; do not try to scout every encounter in the area first. Details such as invoking several Fates on one boss, duplicate-combine rules, and Exceptional Support Gem combos appear in ExileCon coverage and third-party recaps, not in the short official 3.30.0 intro bullets — learn those in-game or from a later official explainer rather than planning around unsourced combo recipes.</p>"
+  },
+  {
+   "id": "session",
+   "title": "First-session checklist",
+   "html": "<p>Reference list written 10 November 2026, evening, America/Toronto. Tick boxes as you go; they are stored in this browser only. Use this as a pre-launch and first-evening script.</p>\n<p><button class=\"btn btn-ghost\" id=\"reset-progress\" type=\"button\">Clear all checked steps</button></p>\n<ul class=\"checklist\" data-group=\"session\">\n<li><label><input id=\"s1\" type=\"checkbox\"/><span>Recheck official launch hour on pathofexile.com/covens (written posts only confirm 13 November 2026, PST).</span></label></li>\n<li><label><input id=\"s2\" type=\"checkbox\"/><span>Open https://pobb.in/NlUa8ZnB3YGK in Path of Building Community Fork, unless PathofEvening has posted a 3.30 PoB — in that case, use the new one.</span></label></li>\n<li><label><input id=\"s3\" type=\"checkbox\"/><span>Create a Ranger. In Lioneye’s Watch, paste the Tarkleigh regex from the PoB notes to highlight 3-links and movement-speed boots.</span></label></li>\n<li><label><input id=\"s4\" type=\"checkbox\"/><span>Start Caustic Arrow; take Clarity around level 10 and stop it around level 5–8; use Puncture on Brutus; Sapphire Ring before Merveil.</span></label></li>\n<li><label><input id=\"s5\" type=\"checkbox\"/><span>Swap to Toxic Rain at level 12 (Cavern of Wrath). Path toward Primal Spirit, then later Thrill of Battle.</span></label></li>\n<li><label><input id=\"s6\" type=\"checkbox\"/><span>In every campaign area: do Coven rites, pick a Fate (commit before the next offer appears), and empower the area boss before killing it.</span></label></li>\n<li><label><input id=\"s7\" type=\"checkbox\"/><span>Normal Lab after reaching Act 4 town: take Nature’s Reprisal first, then Nature’s Adrenaline after Cruel, Master Surgeon after Merciless (before Kitava), Nature’s Boon in Uber Lab.<span class=\"meta-note\">Lab timing is from the 3.29 Vault page</span></span></label></li>\n<li><label><input id=\"s8\" type=\"checkbox\"/><span>Optional: Act 3 Library Siosa quest for early Flame Dash and Malevolence. Help Alira; plan the Eramir swap later.</span></label></li>\n<li><label><input id=\"s9\" type=\"checkbox\"/><span>After Kitava: resist cap, flasks, gems; level to about 68 in Blood Aqueducts or The Quarry; start the Atlas with free Shaped Region Threads only, on one mechanic you will actually run.</span></label></li>\n<li><label><input id=\"s10\" type=\"checkbox\"/><span>In maps, get 37–43% increased Area of Effect and skip maps with 60% less life/ES recovery rate or reduced flask charges.</span></label></li>\n</ul>"
+  },
+  {
+   "id": "backup",
+   "title": "Backup: Righteous Fire Chieftain",
+   "html": "<p>Pick this instead if you want the most comfortable, lowest-APM, tankiest starter, and you are fine being slower on tough bosses.</p>\n<p><span class=\"tag-330\">3.30</span> Righteous Fire and Fire Trap are not mentioned in Skill Gem Changes. Chieftain is not mentioned in the standard Ascendancy Changes section (Tasalio lines in the notes are Ruthless-specific only). For softcore trade, RF Chieftain is unchanged in these notes, and remains the best low-APM backup, with the same single-target limitation as before.</p>\n<p><span class=\"tag-329\">3.29</span> Pohx’s guide is blunt: the build is mainly a mapper; single-target is the weak point; the first two Voidstones are doable on simple life/res rares; Maven is a hurdle; killing Ubers is not advised. Level with melee (Ground Slam / Sunder) until roughly level 31, then swap to Righteous Fire. Class / ascendancy: Marauder → Chieftain. No unique is required to start. Early/mid pieces Pohx commonly lists: Immortal Flesh, Cloak of Flame, later an Elder helmet for Fire Trap and a Shaper shield with life on block. Dawnbreaker or Rise of the Phoenix only if they are cheap early.</p>\n<p>Core links from Pohx’s 3.29 FAQ (“What is your 6 Link RF &amp; Firetrap Setup?”); always prefer a newer PoB if he posts one:</p>\n<ul>\n<li>Righteous Fire (body armour): Burning Damage — Elemental Focus — Increased Area of Effect (Efficacy is an option instead) — Lifetap — Swift Affliction.</li>\n<li>Fire Trap (main single target; later often in an Elder / Archdemon helmet): Lifetap — Swift Affliction — Controlled Destruction, plus further links from the PoB.</li>\n<li>Mobility: Shield Charge and a level 1 Frostblink (to avoid reflect issues).</li>\n<li>Curse on Chieftain: Punishment (not Flammability), because of Ramako, Sun’s Light.</li>\n</ul>\n<p>Lifetap on RF and Fire Trap should be high level; Lifetap on movement skills stays level 1. Pohx has also been testing Scorching Ray of Immolation totems as a higher-investment single-target option; that is optional and not the league-start default.</p>\n<p>Guides (check pohx.net for a 3.30 update before you commit):</p>\n<ul>\n<li>Hub, “RF Chief League Start (Best),” PoB updated 21 Jul 2026: <a href=\"https://pohx.net/\">pohx.net</a></li>\n<li>League-start PoB: <a href=\"https://pobb.in/KMJMGblyFcI7\">https://pobb.in/KMJMGblyFcI7</a></li>\n<li>Written Mobalytics guide (updated 7 Aug 2026): <a href=\"https://mobalytics.gg/poe/builds/pohx-righteous-fire-chieftain\">mobalytics.gg/poe/builds/pohx-righteous-fire-chieftain</a></li>\n<li>FAQ (gem links, gear order, map mods): <a href=\"https://pohx.net/faq/\">pohx.net/faq</a></li>\n</ul>\n<p class=\"copy-row\">\n<span>RF PoB:</span>\n<code>https://pobb.in/KMJMGblyFcI7</code>\n<button class=\"btn\" data-copy=\"https://pobb.in/KMJMGblyFcI7\" type=\"button\">Copy</button>\n</p>"
+  },
+  {
+   "id": "sources",
+   "title": "Sources",
+   "html": "<p>Written 10 November 2026, evening, America/Toronto, from these pages plus the PathofEvening PoB notes and the local 3.30 knowledge-base files. Come back after a 3.30 PoB appears, or if GGG posts a confirmed launch hour.</p>\n<div class=\"sources\">\n<a class=\"source-card\" href=\"https://www.pathofexile.com/forum/view-thread/4013680\" rel=\"noopener\" target=\"_blank\"><strong>Official 3.30.0 patch notes</strong><span>pathofexile.com · 10 Nov 2026</span></a>\n<a class=\"source-card\" href=\"https://www.pathofexile.com/forum/view-thread/4013527\" rel=\"noopener\" target=\"_blank\"><strong>Covens of Umbra FAQ (Fate lock-in)</strong><span>pathofexile.com · 9 Nov 2026</span></a>\n<a class=\"source-card\" href=\"https://www.pathofexile.com/forum/view-thread/4012420\" rel=\"noopener\" target=\"_blank\"><strong>Official launch teaser (date only)</strong><span>pathofexile.com · 1 Nov 2026</span></a>\n<a class=\"source-card\" href=\"https://www.pathofexile.com/covens\" rel=\"noopener\" target=\"_blank\"><strong>Covens landing page</strong><span>pathofexile.com</span></a>\n<a class=\"source-card\" href=\"https://www.poe-vault.com/guides/toxic-rain-pathfinder-build-guide\" rel=\"noopener\" target=\"_blank\"><strong>PathofEvening Toxic Rain Pathfinder (3.29)</strong><span>PoE Vault · 17 Sep 2026</span></a>\n<a class=\"source-card\" href=\"https://pobb.in/NlUa8ZnB3YGK\" rel=\"noopener\" target=\"_blank\"><strong>PoB, tree specs, and gem links</strong><span>pobb.in</span></a>\n<a class=\"source-card\" href=\"https://www.poe-vault.com/guides/toxic-rain-pathfinder-passive-skill-tree-gem-links\" rel=\"noopener\" target=\"_blank\"><strong>Vault gem and tree page</strong><span>PoE Vault</span></a>\n<a class=\"source-card\" href=\"https://www.poe-vault.com/guides/toxic-rain-pathfinder-gear-flasks\" rel=\"noopener\" target=\"_blank\"><strong>Vault gear, jewels, and flasks</strong><span>PoE Vault</span></a>\n<a class=\"source-card\" href=\"https://www.poe-vault.com/guides/toxic-rain-pathfinder-pantheon-ascendancies-bandits\" rel=\"noopener\" target=\"_blank\"><strong>Vault ascendancy, pantheon, bandits</strong><span>PoE Vault</span></a>\n<a class=\"source-card\" href=\"https://mobalytics.gg/poe/builds/toxic-rain-pathfinder\" rel=\"noopener\" target=\"_blank\"><strong>PathofEvening Mobalytics (3.29)</strong><span>mobalytics.gg · updated 20 Aug 2026</span></a>\n<a class=\"source-card\" href=\"https://www.youtube.com/watch?v=HwsaAGY8HdQ\" rel=\"noopener\" target=\"_blank\"><strong>PathofEvening video guide</strong><span>YouTube</span></a>\n<a class=\"source-card\" href=\"https://www.poe-vault.com/guides/covens-of-umbra-league-starters\" rel=\"noopener\" target=\"_blank\"><strong>PoE Vault 3.30 starters (not yet updated)</strong><span>PoE Vault · 7 Nov 2026</span></a>\n<a class=\"source-card\" href=\"https://github.com/HeartofPhos/exile-leveling\" rel=\"noopener\" target=\"_blank\"><strong>Exile Leveling route data (3.29)</strong><span>GitHub · last commit 2 Aug 2026</span></a>\n<a class=\"source-card\" href=\"https://heartofphos.github.io/exile-leveling/\" rel=\"noopener\" target=\"_blank\"><strong>Exile Leveling overlay</strong><span>heartofphos.github.io</span></a>\n<a class=\"source-card\" href=\"https://www.poewiki.net/wiki/Resistance\" rel=\"noopener\" target=\"_blank\"><strong>poewiki Resistance (penalties)</strong><span>Archived 25 June 2026 wording</span></a>\n<a class=\"source-card\" href=\"https://www.poewiki.net/wiki/Item_socket\" rel=\"noopener\" target=\"_blank\"><strong>poewiki Item socket (colours)</strong><span>Red / green / blue / white</span></a>\n<a class=\"source-card\" href=\"https://poe.re/vendor\" rel=\"noopener\" target=\"_blank\"><strong>poe.re vendor regex</strong><span>OutputString.ts</span></a>\n<a class=\"source-card\" href=\"https://pohx.net/\" rel=\"noopener\" target=\"_blank\"><strong>Pohx RF Chieftain hub</strong><span>pohx.net · 3.29 PoB 21 Jul 2026</span></a>\n<a class=\"source-card\" href=\"https://pobb.in/KMJMGblyFcI7\" rel=\"noopener\" target=\"_blank\"><strong>Pohx RF league-start PoB</strong><span>pobb.in</span></a>\n</div>"
+  }
+ ],
+ "fastOverride": "<li><label><input id=\"f1\" type=\"checkbox\"/><span>Use the act walkthrough on this page (or a leveling overlay). <a href=\"https://heartofphos.github.io/exile-leveling/\" rel=\"noopener\" target=\"_blank\">Exile Leveling</a> is the source of the route if you want a second display.</span></label></li>\n<li><label><input id=\"f2\" type=\"checkbox\"/><span>Buy cheap twink uniques at league start if they are listed: Tabula Rasa (a 6-link from level 1), Goldrim (resists), Wanderlust (movement speed).</span></label></li>\n<li><label><input id=\"f3\" type=\"checkbox\"/><span>Move faster early: a Quicksilver Flask, a movement skill (Dash or Blink Arrow), and movement-speed boots as soon as you can.</span></label></li>\n<li><label><input id=\"f4\" type=\"checkbox\"/><span>Generate vendor regex at <a href=\"https://poe.re/\" rel=\"noopener\" target=\"_blank\">poe.re</a> for 3-link bows and movement-speed boots. The strings in the act walkthrough also work in Lioneye’s Watch.</span></label></li>\n<li><label><input id=\"f5\" type=\"checkbox\"/><span>Only do quests that give rewards. Follow the act route; skip the rest.</span></label></li>\n<li><label><input id=\"f6\" type=\"checkbox\"/><span>Re-cap elemental resistances after you complete Act 5 and again after you complete Act 10 (wiki: −30% each, including chaos). The Act 10 Kitava fight still only has the Act 5 penalty — go in already capped, then recap after the act.</span></label></li>\n<li><label><input id=\"f7\" type=\"checkbox\"/><span>Run Normal Lab around level 33–38, once Izaro feels easy. The act route places it after Crystal Veins in Act 4.</span></label></li>"
+}

@@ -1,0 +1,2122 @@
+{
+ "slug": "boneshatter-juggernaut",
+ "name": "Boneshatter Juggernaut",
+ "class": "Marauder",
+ "ascendancy": "Juggernaut",
+ "status": "Backup 3.30",
+ "statusNote": "Backup to Earthshatter Berserker (12 Nov 2026 head-to-head, about 60% confidence for Earthshatter). Tankiest and cheapest option, shares the Sunder campaign. Needs a transfigured gem from the lab Divine Font. 3.30 audit: green, about 80%.",
+ "featured": false,
+ "order": 2,
+ "storageKey": "poe-bs-jugg-330",
+ "pob": "https://pobb.in/qRFk_VlQJyRx",
+ "summary": "Zizaran’s 3.29 Maxroll starter and PoB (3.30 notes). Sunder to Act 10, then Boneshatter of Complex Trauma: Trauma stacks, Endurance Charges and Untiring. Very tanky and cheap; weaker 3.30 community ranking and a transfigured-gem lottery.",
+ "guideCredit": "Zizaran (Maxroll, 3.29, updated 3 Nov 2026) and his PoB",
+ "hero": {
+  "eyebrow": "Path of Exile 1 · League start reference · Backup build",
+  "title": "Boneshatter Juggernaut: 3.30 launch guide (backup)",
+  "lede": "The backup for GreySky, whose main is Earthshatter Berserker. Zizaran’s Boneshatter of Complex Trauma Juggernaut for softcore trade: the tanky, cheap option. It shares the Marauder route and Sunder with Earthshatter until the first lab. The Maxroll guide is 3.29 (updated 3 November 2026); the PoB carries Ziz’s own 3.30 notes. Audit: green, about 80% confidence."
+ },
+ "callouts": [
+  {
+   "kind": "warn",
+   "title": "The guide is 3.29, the PoB is 3.30-aware",
+   "html": "Maxroll’s page says “3.29, Updated November 3, 2026”, and its last changelog line reads “Updated to 3.29: No changes required.” Ziz’s PoB adds a “3.30 CHANGES” note (recombinators, Soul Cores, Apothecary’s Gloves, Kaom’s Sign tips, Wickerman). We checked everything against the <a href=\"https://www.pathofexile.com/forum/view-thread/4013680\">official 3.30.0 notes</a>."
+  },
+  {
+   "kind": "info",
+   "title": "The one risk to plan around",
+   "html": "Boneshatter of Complex Trauma is a transfigured gem, and the Divine Font at the end of a lab is the only source: three random options, one craft per Normal, Cruel and Merciless lab. Plan to buy it if the labs don’t give it to you. See the gap list for the unknown price."
+  }
+ ],
+ "before": [
+  {
+   "id": "start",
+   "title": "How to use this guide",
+   "html": "\n<p>This is the <strong>backup</strong> page for league start. Your main is <a href=\"/builds/earthshatter-berserker\">Earthshatter Berserker</a>. Both builds are Marauder and use <strong>Sunder through Act 10</strong>, so you don’t have to choose before the first Labyrinth (Act 4, Normal Lab, where you take your first ascendancy node). Switch to this page if Earthshatter feels weak or squishy in the first hours, or if you’d rather have the tanky option. See “Why Boneshatter Juggernaut” for the head-to-head.</p>\n<p>Build data comes from <a href=\"https://pobb.in/qRFk_VlQJyRx\" target=\"_blank\" rel=\"noopener\">Zizaran’s PoB</a> (pobb.in; header bandit “None”, 12 tree loadouts, 8 skill sets, 3 item sets, a “3.30 CHANGES” note) and the <a href=\"https://maxroll.gg/poe/build-guides/boneshatter-juggernaut-league-starter\" target=\"_blank\" rel=\"noopener\">Maxroll guide</a>. <strong>The Maxroll guide itself is still a 3.29 guide:</strong> its header says “3.29, Updated November 3, 2026”, and its newest changelog line (21 July 2026) reads “Updated to 3.29: No changes required.” The 3.30 awareness is in the PoB notes and Ziz’s video, not in the Maxroll text. Maxroll’s passive tree widgets are labelled “3.28 Passive Skill Tree”, and the PoB’s tree data is 3.29. 3.30 tree data isn’t published, so every node was read against the official notes by name.</p>\n<p><span class=\"tag-329\">3.29</span> marks guide or PoB material. <span class=\"tag-330\">3.30</span> marks lines quoted from the <a href=\"https://www.pathofexile.com/forum/view-thread/4013680\" target=\"_blank\" rel=\"noopener\">official 3.30.0 notes</a>. “Our suggestion” means no source says it. Gem sources and levels come from Exile Leveling’s Marauder quest and vendor tables (3.29).</p>\n<p class=\"copy-row\"><span>Zizaran’s PoB:</span><code>https://pobb.in/qRFk_VlQJyRx</code><button class=\"btn btn-gold\" type=\"button\" data-copy=\"https://pobb.in/qRFk_VlQJyRx\">Copy link</button><a class=\"btn\" href=\"https://pobb.in/qRFk_VlQJyRx\" target=\"_blank\" rel=\"noopener\">Open</a></p>\n<p class=\"note\">Path of Building tabs: loadouts are named in the Tree tab (“Level 12” to “Endgame {3}”), the Skills tab (“Level 1 - 4” to “Level 38 - Maps”, then “Early Game {1}” and “Endgame”), and the Items tab (“Early Game”, “Midgame”, “Endgame”). Switch all three together.</p>"
+  },
+  {
+   "id": "why",
+   "title": "Why Boneshatter Juggernaut (as the backup)",
+   "html": "\n<div class=\"verdict\"><span class=\"verdict-dot\"></span><div><p class=\"verdict-title\">Head-to-head result, 12 November 2026: Earthshatter Berserker stays the main (about 60% confidence). Boneshatter Juggernaut is the backup.</p><p>It lost on the 3.30 community signal (Tyty #13 vs #1), on a gem you can’t buy at a vendor, and on self-damage that fails quietly. It wins on defence, cost and a PoB that already carries 3.30 notes.</p></div></div>\n<p>You asked for the best build for a smooth launch night and the first days. The case for the backup is real: Ziz’s build is built around not dying, and 3.30 doesn’t touch it. The case against it is one gem you can’t simply buy from a vendor, a damage engine that needs you to hit yourself on purpose, and weaker 3.30 community backing.</p>\n<div class=\"table-wrap\"><table><thead><tr><th></th><th>Boneshatter Juggernaut (this page)</th><th>Earthshatter Berserker (main)</th><th>Verdict</th></tr></thead><tbody><tr><td>Campaign speed</td><td>Same Marauder route and the same skills to Act 10: Ground Slam (1–4), Spectral Throw or Ground Slam (4–12), Sunder from 12. Ziz: “We level with the tried-and-tested Sunder all the way to Merciless lab” (PoB notes).</td><td>Ground Slam, then Sunder at 12: “will absolutely demolish the campaign” (Reddit guide). Earthshatter takes over after Act 10.</td><td><strong>Tie.</strong> They only diverge at the first lab and again at Act 10.</td></tr><tr><td>Launch-night mapping</td><td>Maxroll tags: “Average clear speed”, “Fast to 4 watchstones”. Needs the transfigured gem (a random lab roll or a purchase). Ziz in the video: “it really gets the job done” and “it comes online so fast”.</td><td>Earthshatter from Act 10, wait for 20% quality (Maxroll’s Scion page). Maxroll’s Earthshatter guide is for a different build.</td><td><strong>Slight edge Earthshatter</strong> on clear, <strong>edge Boneshatter</strong> on not dying. No clear-speed numbers exist for either.</td></tr><tr><td>Defence</td><td>Stored in the PoB: Endgame {3} has 90% physical reduction, 10 Endurance Charges, 33.7K armour, 71K effective hit pool (our recalculation matches its stored stats). At level 81 (Early Game): 77% reduction, 21K. Maxroll: “one of the tankiest league starters.”</td><td>Guide text 64K EHP and 4k+ recovery per second, PoB God Tier 53.6K; armour-based. Different PoB configs, so not like-for-like.</td><td><strong>Edge Boneshatter.</strong> The PoB configs aren’t comparable, but Maxroll (“one of the tankiest league starters”) and Tyty (“unkillable”) both call it tanky.</td></tr><tr><td>Single target</td><td>Maxroll tag “Uber boss viable”, with “Less late game scaling”. PoB Endgame combined (hit + bleed) 9.65M.</td><td>Guide: Uber Sirus and Uber Uber Elder were farmed. PoB God Tier 31.2M/66.0M vs 123M/339M in the text (unreconciled).</td><td><strong>Unknown.</strong> The DPS figures come from different PoB configs and shouldn’t be compared.</td></tr><tr><td>Budget and weapon dependence</td><td>Maxroll: “cheap”, no uniques required; Kaom’s Sign helps; Ryslatha’s Coil (“about 40% more damage, number 1 priority”) “could be hard to get”. Needs a good Sundering Axe (≥16% attack speed, high average physical damage). Recombinator rules changed in 3.30.</td><td>The author’s own con is an investment ceiling at Mageblood and GG gear. Needs a good axe too. poe.ninja 3.29: 19% of Earthshatter Berserkers wore Mageblood.</td><td><strong>Edge Boneshatter</strong> for a cheap start (poe.ninja 3.29: only 6% had Mageblood). Both are weapon-dependent.</td></tr><tr><td>Guide quality</td><td>Zizaran/Maxroll plus a 12-loadout PoB with leveling skill sets, a 3.30 notes box, and a video. But the Maxroll text is 3.29, not 3.30.</td><td>Reddit 3.29 guide (31 Aug) with no act plan and no 3.30 PoB; we filled the campaign from ImExile (3.28) and Exile Leveling.</td><td><strong>Edge Boneshatter</strong> for completeness and 3.30 awareness.</td></tr><tr><td>Ceiling</td><td>Maxroll: “Uber boss viable” but “Less late game scaling”.</td><td>Author expects an investment ceiling; no Uber-kill data for either build was found.</td><td><strong>Unknown.</strong> Maxroll’s own con for Boneshatter is “Less late game scaling”; Earthshatter’s author concedes an investment ceiling.</td></tr><tr><td>Ease of play (buttons)</td><td>Boneshatter; Leap Slam + Frostblink; Forbidden Rite before pinnacles; warcries via Autoexertion; Cast when Damage Taken triggers Vaal Molten Shell. You must watch Trauma stacks and Endurance Charges, and avoid the map mods in the regex.</td><td>Earthshatter, two manual warcries, two movement skills (guide).</td><td><strong>Roughly even</strong>; Boneshatter has more things that can silently go wrong (self-damage, stun immunity).</td></tr><tr><td>Community signal</td><td>Tyty’s 3.30 list (<a href=\"https://x.com/Tytykiller_/status/2120307205190869499\" target=\"_blank\" rel=\"noopener\">X, 10 Nov</a>): #13, “Boneshatter Jugg or Glad (Jugg if you want to be unkillable, otherwise glad)”. poe.ninja 3.29 softcore trade: Boneshatter of Complex Trauma / Juggernaut 561 characters late (987 in week 1).</td><td>Tyty: #1, “Zerker slams or Bleed Slayer Slams or Slams -> Bannerman”. poe.ninja 3.29: Earthshatter / Berserker 483 late (1,102 week 1).</td><td><strong>Edge Earthshatter</strong> on the 3.30 list. Equal on 3.29 popularity.</td></tr></tbody></table></div>\n<h3>The stats we could actually check</h3>\n<p><span class=\"tag-329\">3.29</span> Our headless recalculation of Ziz’s PoB reproduced its stored stats exactly when each loadout’s tree, skill set and item set are loaded together. The sheet values are under the PoB’s own config (Fortification, Lifetap, moving and maimed enemy, recent hits), so treat them as that PoB’s view, not a measured result.</p>\n<div class=\"table-wrap\"><table><thead><tr><th>PoB loadout</th><th>PoB level</th><th>Life</th><th>Armour</th><th>Phys reduction</th><th>Eff. hit pool</th><th>Endurance Charges</th><th>Fire/Cold/Light/Chaos res</th><th>Combined DPS</th><th>ES</th></tr></thead><tbody><tr><td>Early Game {1}</td><td>81</td><td>4,527</td><td>8,141</td><td>77%</td><td>21,046</td><td>7</td><td>79/78/79/−41</td><td>2.46M</td><td>0</td></tr><tr><td>Midgame {2}</td><td>92</td><td>5,458</td><td>25,400</td><td>90%</td><td>55,520</td><td>8</td><td>83/81/82/68</td><td>3.26M</td><td>154</td></tr><tr><td>Endgame {3}</td><td>99</td><td>5,890</td><td>33,724</td><td>90%</td><td>71,294</td><td>10</td><td>84/82/83/76</td><td>9.65M</td><td>0</td></tr></tbody></table></div>\n<p class=\"note\">Combined DPS is hit plus bleed. Early Game is a rares-only set with a regular Kaom’s Sign. Midgame adds Apothecary’s Gloves and a Crystal Belt for Divine Shield. Endgame has a corrupted +2 Endurance Kaom’s Sign, a second corrupted ring and Ryslatha’s Coil. Neither PoB’s DPS figure should be compared with the Earthshatter page.</p>\n<h3>Why it isn’t the main</h3>\n<ul>\n<li><strong>The key gem is a lottery.</strong> Boneshatter of Complex Trauma exists only as a transfigured gem, and the only source is the Divine Font at the end of a Labyrinth. The Font offers random same-colour transfigured gems (3 options) and sometimes the gem’s own transfigured form. You get one craft per Normal, Cruel and Merciless lab. We found no price for the finished gem; trading is the fallback.</li>\n<li><strong>The self-hit can fail quietly.</strong> The build lives on Endurance Charges and recovery. One wrong altar or map mod (−% physical damage reduction, monsters that steal charges, cannot be stunned) breaks it; Maxroll and Ziz both give a map regex for this.</li>\n<li><strong>Community list.</strong> Tyty ranks it #13 with “Jugg if you want to be unkillable, otherwise glad”; Earthshatter slams are #1.</li>\n<li><strong>Weapon.</strong> Ziz’s PoB note says 3.30 “changed recombinating, but we don’t have exact numbers. This might make creating a good weapon more difficult.”</li>\n</ul>\n<h3>When to switch to this page</h3>\n<ul>\n<li>You reach the Normal Lab (Act 4) and want the tankier route. The ascendancy choice is made there; before that the two builds share their gems.</li>\n<li>You get Boneshatter of Complex Trauma from the Font, or see it for cheap on trade.</li>\n<li>You’d rather not manage two warcries, or Earthshatter goes red (a Fate, a changed Fate pool, or a missed nerf).</li>\n<li>You take deaths in the early red maps. Ziz’s pitch is “immovable object and unstoppable force.”</li>\n</ul>"
+  },
+  {
+   "id": "audit",
+   "title": "Everything in Ziz’s PoB, checked against 3.30",
+   "html": "\n<p><span class=\"tag-329\">3.29</span> Every gem, unique, keystone, notable and ascendancy node in the PoB was searched by name against the <a href=\"https://www.pathofexile.com/forum/view-thread/4013680\" target=\"_blank\" rel=\"noopener\">3.30.0 notes</a> and the <a href=\"https://www.pathofexile.com/forum/view-thread/4013898\" target=\"_blank\" rel=\"noopener\">new and changed gems post</a>. Result: <strong>green, about 80% confidence.</strong> Nothing in the build is directly changed except three item bases (all already reflected in the PoB). The confidence is lower than for Earthshatter because the Maxroll text is 3.29, the tree is 3.29 data, and the lab Font behaviour is unverified for 3.30.</p>\n<h3>Gems</h3><div class=\"table-wrap\"><table><thead><tr><th>Item</th><th>What the PoB uses</th><th>3.30 status</th></tr></thead><tbody><tr><td>Boneshatter of Complex Trauma (transfigured)</td><td>Main skill, level 20 / 20% quality, 6-link on body armour</td><td>No line in the notes or gems post. The gem’s source is unchanged in the sources I found; level 28–33 gems now cost an Orb of Alteration (regular Boneshatter is level 28).</td></tr><tr><td>Volatility, Melee Physical Damage, Brutality, Ruthless, Lifetap, Endurance Charge on Melee Stun</td><td>Body armour supports</td><td>No changes found.</td></tr><tr><td>Autoexertion, Battlemage’s Cry, Vulnerability, Ancestral Cry, Pride</td><td>Weapon groups (Autoexertion disabled in the Early set)</td><td>No changes found.</td></tr><tr><td>Leap Slam, Faster Attacks, Momentum, Blood Rage</td><td>Boots</td><td>No changes found.</td></tr><tr><td>Cast when Damage Taken, Vaal Molten Shell, Lifetap, More Duration</td><td>Helmet</td><td>No changes found. Vaal Orb vendor recipe is cheaper (5 Vaal gems).</td></tr><tr><td>Frostblink, Forbidden Rite</td><td>Gloves</td><td>No changes found. Soul Cores (renamed Coins) can imbue a “bad” support onto a gem: Ziz says it “might be worth using” on Boneshatter.</td></tr><tr><td>Sunder, Ground Slam, Spectral Throw, Chance to Bleed, Fist of War, Intimidating Cry, Seismic Cry, Herald of Ash, Vitality, Decoy Totem, Steelskin, Blood and Sand</td><td>Leveling sets</td><td>No changes found.</td></tr></tbody></table></div>\n<h3>Passive tree and ascendancy</h3><div class=\"table-wrap\"><table><thead><tr><th>Item</th><th>What the PoB uses</th><th>3.30 status</th></tr></thead><tbody><tr><td>Juggernaut: Unstoppable, Unflinching, Untiring, Unrelenting + 4 minors</td><td>Normal, Cruel, Merciless, Eternal Labs</td><td>No Juggernaut line in the Ascendancy changes. Node text read from 3.29 tree data.</td></tr><tr><td>Resolute Technique, Divine Shield (Midgame), Eternal Youth (Corrupted Soul variant)</td><td>Keystones</td><td>No changes found.</td></tr><tr><td>Steadfast, Bloodletting, Savage Wounds, Spirit of War, Wrecking Ball, Slaughter, Cleaving, Hard Knocks, Bloodless, Versatility, Barbarism, Butchery, Warrior’s Blood, Born to Fight, Heart of the Warrior, Brinkmanship, Cloth and Chain, Wicked Blade, Golem’s Blood, Hatchet Master, Master of the Arena, Bravery, Art of the Gladiator, Cannibalistic Rite, Vigour, Nomadic Teachings, Vanquisher, Stamina, Disciple of the Unyielding, Endurance, Devotion, Soul of Steel, Prismatic Skin, Destroyer, Dirty Techniques</td><td>Notables across the 12 loadouts</td><td>No changes found by name against the notes.</td></tr></tbody></table></div>\n<h3>Items</h3><div class=\"table-wrap\"><table><thead><tr><th>Item</th><th>What the PoB uses</th><th>3.30 status</th></tr></thead><tbody><tr><td>Kaom’s Sign, +2 Endurance variant (Coral Ring)</td><td>Ring 1 in all three sets</td><td>Not in the notes. Corruption now: “The Corruption outcome to add a Corrupted Implicit Modifier will replace an existing Corrupted Implicit Modifier if the item already has 2 Vaal Implicit Modifiers.”</td></tr><tr><td>Ryslatha’s Coil (Studded Belt)</td><td>Endgame belt</td><td>Not in the notes. Studded Belt isn’t in the new Item Tier list; Stygian Vise needs Item Tier 5.</td></tr><tr><td>Amethyst Ring</td><td>Early and Midgame ring</td><td>Direct hit: “+13-19% to Chaos Resistance (previously +17-23%)”. Already shown in the PoB.</td></tr><tr><td>Crystal Belt</td><td>Midgame belt</td><td>Direct hit: now “+60-100 to maximum Energy Shield (previously +60-80)”, and it needs a certain Item Tier to drop. The PoB shows 80–100.</td></tr><tr><td>Apothecary’s Gloves</td><td>Midgame gloves</td><td>Direct hit: “+14-18% to Damage Over Time Multiplier (previously 14-18% increased Damage over Time)”, and Item Tier gated. The PoB shows the new line, and Ziz says they’re “useful if you happen to get a pair early on now.”</td></tr><tr><td>Sundering Axe, Astral Plate, Conqueror’s and Giantslayer Helmet, Royal Plate, Leviathan gear</td><td>Weapon and armour bases</td><td>No base changes. Rares are crafted with Exarch/Eater implicits (unchanged).</td></tr><tr><td>Blood Sap Tincture, Divine Life Flask of Alleviation, Flagellant’s flasks, The Light of Meaning, Glorious Vanity</td><td>Flasks, tincture, jewels</td><td>No changes found.</td></tr></tbody></table></div>\n<div class=\"callout info\"><p class=\"lead\">Indirect hits, not named in the PoB</p><p>The 3.30 changes that touch this build’s crafting are in the next section: recombinator rules, Item Tier, Vaal/corruption, and veiled items. None of them make it unplayable; the one that costs you most is weaker weapon crafting.</p></div>"
+  },
+  {
+   "id": "changes",
+   "title": "What 3.30 changed around this build",
+   "html": "\n<p><span class=\"tag-330\">3.30</span> Quotes are from the <a href=\"https://www.pathofexile.com/forum/view-thread/4013680\" target=\"_blank\" rel=\"noopener\">official 3.30.0 notes</a>. Each one is paired with what it means for this build.</p>\n<h3>Weapon crafting (Ziz’s recombine-and-multimod route)</h3>\n<blockquote class=\"quote\">When using the Recombinator, the resultant item always has the item level of the selected input base type, rather than averaging the item level of the input base types.<cite>Official 3.30.0 notes</cite></blockquote>\n<blockquote class=\"quote\">When determining the total number of Prefixes or Suffixes on the resultant item for Unpredictable Recombination, having 1-3 total Prefixes or Suffixes now results in on average fewer Prefixes or Suffixes on the resultant item.<cite>Official 3.30.0 notes</cite></blockquote>\n<p>Maxroll’s early axe route is “Recombine a Sundering Axe with high Hybrid % Physical Damage and another one with the Flaring roll of flat added Physical Damage”, then multimod, at a cost of “2x Divine Orb”. Ziz’s PoB says exact 3.30 numbers are unknown. Check the trade price of a finished axe before you recombine. The Recombinator also “cannot be used on Corrupted items.”</p>\n<h3>Item Tier and drop pools</h3>\n<blockquote class=\"quote\">In Act 6 onwards, Rare and Magic Items now have a change to generate with an Item Tier, ranging from 2 to 5.<cite>Official 3.30.0 notes</cite></blockquote>\n<blockquote class=\"quote\">The following core drop pool item base types can now only drop on Magic and Rare items with a certain Item Tier or higher: Apothecary's Gloves, … Crystal Belt, …<cite>Official 3.30.0 notes</cite></blockquote>\n<p>That makes Ziz’s early Apothecary’s Gloves and Crystal Belt (for Divine Shield’s Energy Shield) rarer drops. The Midgame loadout is the one that needs them. Plan B in the PoB notes: eldritch gloves, or a Glorious Vanity on the Corrupted Soul tree.</p>\n<h3>Corruption and Vaal Orbs (Kaom’s Sign plan)</h3>\n<blockquote class=\"quote\">The Vendor Recipe for a Vaal Orb now requires 5 Vaal Skill Gems (previously 7 Vaal Skill Gems and a Sacrifice Fragment).<cite>Official 3.30.0 notes</cite></blockquote>\n<blockquote class=\"quote\">Beyond Monsters now have an increased chance to drop Tainted Currency.<cite>Official 3.30.0 notes</cite></blockquote>\n<p>Ziz’s ring plan (pick up every Coral Ring of item level 75+, Vaal it, then use a Tainted Mythic Orb on a +1 Endurance result) still works as written as far as the notes show; Tainted Currency from Beyond monsters may make the Tainted Mythic Orb easier. I couldn’t verify the Tainted Mythic Orb’s 3.30 behaviour.</p>\n<h3>Gems and vendors</h3>\n<blockquote class=\"quote\">Skill Gems with a starting level requirement between level 28 and level 33 now sell for an Orb of Alteration (previously an Orb of Chance).<cite>Official 3.30.0 notes</cite></blockquote>\n<blockquote class=\"quote\">Skill Gems with a starting level requirement between level 34 and level 37 now sell for an Orb of Alchemy (previously an Orb of Chance).<cite>Official 3.30.0 notes</cite></blockquote>\n<p>Boneshatter (level 28), Autoexertion (24) and Vulnerability (24) fall at or below the Alteration tier; Fist of War, Brutality and Cast when Damage Taken (level 38) aren’t covered. Keep Alterations and Alchemy from the early campaign.</p>\n<h3>Veiled items</h3>\n<blockquote class=\"quote\">Veiled Items have been removed as reward outcomes from non-Betrayal content.<cite>Official 3.30.0 notes</cite></blockquote>\n<p>Ziz’s weapon uses an unveiled prefix (“+(95–105)% increased physical damage and 18–20% chance to bleed” in the Midgame set; “(120–139)% increased physical damage” at endgame). That means Betrayal (Syndicate) or trade. Betrayal Threads also come from Searing Exarch altars.</p>\n<h3>Drops and currency</h3>\n<blockquote class=\"quote\">Currency item Drop Pools have been split into a Magic Currency … and Rare Currency … What this amounts to is the more Item Rarity a monster has, the better the Currency items it drops.<cite>Official 3.30.0 notes</cite></blockquote>\n<p>Kill rare monsters and boss packs; Maxroll’s tag list doesn’t cover this. For this build it also means your gear drops improve with Item Rarity and Item Tier, and you’ll find more bases for crafting.</p>"
+  },
+  {
+   "id": "stages",
+   "title": "Progression stages and PoB loadouts",
+   "html": "\n<p><span class=\"tag-329\">3.29</span> The PoB has 12 tree loadouts, 8 skill sets and 3 item sets. Node lists are computed from the PoB’s tree data by name: for each loadout, what the passive tree adds over the previous one. <strong>Ziz gives no price for any stage.</strong></p>\n<div class=\"table-wrap\"><table><thead><tr><th>Tree loadout</th><th>Nodes</th><th>What it adds over the previous loadout</th></tr></thead><tbody><tr><td>Level 12</td><td>15</td><td>Notables: Butchery, Warrior's Blood, Born to Fight, Heart of the Warrior</td></tr><tr><td>Level 22</td><td>26</td><td>Keystone: Resolute Technique; Notables: Versatility, Barbarism</td></tr><tr><td>Level 32 - Normal Lab</td><td>41</td><td>Ascendancy: Unstoppable (+ Armour, Movement Speed); Notables: Cleaving, Slaughter, Juggernaut</td></tr><tr><td>Level 44</td><td>56</td><td>Notables: Bloodless, Steadfast, Wrecking Ball</td></tr><tr><td>Level 54 - Cruel Lab</td><td>72</td><td>Ascendancy: Unflinching (+ Armour, Endurance Charge Duration); Notables: Golem's Blood, Hatchet Master</td></tr><tr><td>Level 60</td><td>84</td><td>Notables: Master of the Arena, Bravery, Art of the Gladiator, Cannibalistic Rite</td></tr><tr><td>Level 67 - Merc Lab &amp; Respec</td><td>96</td><td>Ascendancy: Untiring (+ Armour, Life Regeneration); Notables: Wicked Blade, Hard Knocks, Brinkmanship, Cloth and Chain, Savage Wounds, Bloodletting, Spirit of War</td></tr><tr><td>Early Game {1}</td><td>114</td><td>Ascendancy: Unrelenting (+ Armour, Endurance Charge Duration); Notables: Vigour, Nomadic Teachings, Vanquisher, Stamina, Disciple of the Unyielding</td></tr><tr><td>Midgame {2}</td><td>125</td><td>Keystone: Divine Shield; Notables: Endurance, Devotion, Soul of Steel, Art of the Gladiator, Prismatic Skin</td></tr><tr><td>Endgame {3}</td><td>132</td><td>Notables: Destroyer, Cannibalistic Rite</td></tr><tr><td>Endgame - Corrupted Soul {4}</td><td>132</td><td>Keystone: Eternal Youth, Divine Shield</td></tr><tr><td>Endgame - Delirious Bloodline {5}</td><td>132</td><td>Ascendancy: That didn't happen! (+ Delirious, Life Recovery rate); Notables: Dirty Techniques</td></tr></tbody></table></div>\n<p class=\"note\">Notes from the PoB: “Level 12” is the first loadout (Heart of the Warrior, Born to Fight, Butchery, Warrior’s Blood). “Endgame – Corrupted Soul” needs a Glorious Vanity with “Sacrificed in the name of Doryani” (seed unknown). “Endgame – Delirious Bloodline” drops Unrelenting for “That didn’t happen!” — Maxroll: “only worth it if you don’t have good jewels yet or if you’re in a Hardcore league.”</p>\n<h3>Gear and spend by stage</h3>\n<div class=\"table-wrap\"><table><thead><tr><th>Stage</th><th>Gear (from the PoB item sets)</th><th>Budget words</th></tr></thead><tbody><tr><td>Campaign (Acts 1–10)</td><td>Iron Rings, Rustic Sash, a good axe (Woodsplitter at level 13), life and resists everywhere (Maxroll).</td><td>“Cheap” (Maxroll tag). Use drops and vendors.</td></tr><tr><td>Early Game {1} (PoB level 81)</td><td>Rare Sundering Axe (adds 31–64 physical, 15% attack speed, craft +80–99% physical), Astral Plate, Eternal Burgonet, Titan gauntlets/greaves, Turquoise Amulet, Amethyst Ring, Leather Belt, regular Kaom’s Sign.</td><td>No price given. Items are all rares; the axe is the cost.</td></tr><tr><td>Midgame {2} (level 92)</td><td>Sundering Axe 39–76 physical, 19% attack speed, unveiled 95–105% physical + 18–20% bleed chance; Legion Plate, Conqueror’s Helmet (Exarch), Apothecary’s Gloves, Leviathan Greaves, Crystal Belt, rings with chaos res, Kaom’s Sign.</td><td>No price given. Gloves and belt are now Item-Tier gated.</td></tr><tr><td>Endgame {3} (level 99)</td><td>Axe with 49% increased physical, 42–79 physical, unveiled 120–139% increased physical; Giantslayer Helmet, Royal Plate, Leviathan Gauntlets/Greaves (all Exarch + Eater implicits); a +2 Endurance Kaom’s Sign; a corrupted +1 Endurance rare ring; Ryslatha’s Coil.</td><td>No price given. Maxroll: Ryslatha’s Coil “could be hard to get”.</td></tr></tbody></table></div>"
+  }
+ ],
+ "leveling": {
+  "introHtml": "<p id=\"checkpoints\"><span class=\"tag-329\">3.29</span> Play this act by act on a second monitor. Tick a line when you finish it; ticks are saved in this browser under this build only. Use <strong>I’m in Act</strong> to jump to your current act. Completed acts collapse. Gear checkpoints sit inside Acts 3, 5, 8 and 10, and the early-maps card is at the end of Act 10.</p>\n<p><strong>What the guide gives.</strong> Ziz’s PoB has six leveling skill sets (Level 1 - 4, 4 - 12, 12 - 16, 16 - 24, 24 - 38, 38 - Maps) and seven early tree loadouts (Level 12 to Level 67). Maxroll adds the skill-progression text and early gear tips. The route (zones, quest hand-ins) is Exile Leveling’s, shared with the other two builds, and each gem’s source is checked against its Marauder tables.</p>\n<p><span class=\"tag-330\">3.30</span> The notes don’t rewrite the campaign zone order, but they add Covens and Fates (rites, a Fate, and an empowered area boss). Gem vendor prices changed (see “What 3.30 changed”).</p>",
+  "regex": {
+   "note": "These strings come from the same open-source <a href=\"https://poe.re/vendor\" target=\"_blank\" rel=\"noopener\">poe.re</a> generator code used on the Earthshatter page, run locally. Weapon-type strings aren’t tested in game. Ziz and Maxroll give no vendor regex. Sunder is red, so red-heavy links are the ones to look for.",
+   "rows": [
+    [
+     "3-link with 2 reds + MS boots (poe.re)",
+     "r-r-|-r-r|r-.-r|Runn|rint"
+    ],
+    [
+     "4-link, 3 red 1 green (Ground Slam / Sunder + Momentum)",
+     "ts:.+(?=(\\S*r){3})(\\S*g){1}"
+    ],
+    [
+     "4-link, all red",
+     "ts:.+(\\S*r){4}"
+    ],
+    [
+     "5-link, 4 red 1 green",
+     "ts:.+(?=(\\S*r){4})(\\S*g){1}"
+    ],
+    [
+     "5-link, all red",
+     "ts:.+(\\S*r){5}"
+    ],
+    [
+     "Any 4-link",
+     "-\\w-.-"
+    ],
+    [
+     "Any 5-link",
+     "(-\\w){4}"
+    ],
+    [
+     "MS boots 10% or 15%",
+     "Runn|rint"
+    ],
+    [
+     "Axes (poe.re weapon base)",
+     "s:.+ax"
+    ],
+    [
+     "Axes or maces (poe.re weapon base)",
+     "s:.+(mac|ax)"
+    ]
+   ]
+  },
+  "acts": [
+   {
+    "n": 1,
+    "title": "Lioneye’s Watch",
+    "meta": "Ground Slam · Sunder at 12 · Leap Slam",
+    "intro": "Marauder start. Use the leveling vendor strings below. Weapon: a two-handed axe if you can; a mace is fine for a while. Zizaran’s PoB leveling loadouts (Level 1–4, Level 4–12, Level 12–16) are the source for every link on this page. Check your item filter for axes and sockets.",
+    "blocks": [
+     {
+      "type": "html",
+      "html": "<div class=\"callout info\"><p class=\"lead\">PoB loadout to follow</p><p>Ziz’s PoB loadouts <strong>“Level 1 - 4”</strong> (Ground Slam – Ruthless) and <strong>“Level 4 - 12”</strong> (Ground Slam, or Spectral Throw if you like it; Leap Slam at level 10). The first tree loadout is <strong>“Level 12”</strong> (15 nodes, see the Tree section).</p></div>"
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a1s1",
+        "n": 1,
+        "text": "Twilight Strand: kill Hillock. Enter Lioneye’s Watch."
+       },
+       {
+        "id": "a1s2",
+        "n": 2,
+        "text": "Hand in Enemy at the Gate to Tarkleigh — take <strong>Ground Slam</strong>. Buy <strong>Ruthless Support</strong> from Nessa (both are level 1 and on her list after this quest). Maxroll (written by Zizaran): “From level 1 to 4 you use Ground Slam, simply walk up the the monsters and slam.”"
+       }
+      ]
+     },
+     {
+      "type": "setup",
+      "kicker": "after Enemy at the Gate (PoB “Level 1 - 4”)",
+      "cards": [
+       {
+        "slot": "Main links (your best-linked item)",
+        "nlink": "2 sockets",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Ground Slam",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Ruthless",
+          "color": "r",
+          "new": false
+         }
+        ]
+       }
+      ],
+      "note": "Ziz’s PoB “Level 1 - 4” set: Ground Slam – Ruthless. Ground Slam deals more damage to enemies up close (Maxroll)."
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a1s3",
+        "n": 3,
+        "text": "The Coast (take waypoint) → Mud Flats (3 Glyphs; rhoa nests usually form a triangle) → Submerged Passage."
+       },
+       {
+        "id": "a1s4",
+        "n": 4,
+        "text": "Waypoint back to The Coast → Tidal Island: kill Hailrake, take the Medicine Chest (Exile Leveling recommended level: 4). Logout."
+       },
+       {
+        "id": "a1s5",
+        "n": 5,
+        "text": "Hand in Breaking Some Eggs to Tarkleigh. The Marauder reward list is Decoy Totem, Shield Charge or Steelskin. Ziz’s PoB uses <strong>Decoy Totem</strong> and <strong>Steelskin</strong> (and not Shield Charge), and Nessa sells both, so take either as the reward and buy the other. From Nessa also buy <strong>Blood and Sand</strong> and <strong>Frostblink</strong>. Hand in Mercy Mission to Nessa: take <strong>Chance to Bleed</strong> (or Momentum) and buy the other. <strong>Volley Support</strong> (level 4, green) is on Nessa’s list too if you want Spectral Throw."
+       }
+      ]
+     },
+     {
+      "type": "setup",
+      "kicker": "level 4–12 (PoB “Level 4 - 12”)",
+      "cards": [
+       {
+        "slot": "Main links — Ground Slam (our pick)",
+        "nlink": "3-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Ground Slam",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Ruthless",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Chance to Bleed",
+          "color": "r",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Main links — Spectral Throw (Ziz’s “most efficient”)",
+        "nlink": "3-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Spectral Throw",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Volley",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Chance to Bleed",
+          "color": "r",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Frostblink (any socket)",
+        "nlink": "1 socket",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Frostblink",
+          "color": "b",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Utility",
+        "nlink": "Unlinked",
+        "unlinked": true,
+        "gems": [
+         {
+          "name": "Decoy Totem",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Steelskin",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Blood and Sand",
+          "color": "r",
+          "new": false
+         }
+        ]
+       }
+      ],
+      "note": "Maxroll: “The most efficient way to play is using Spectral Throw, try to keep enemies at just under the maximum range…”; “you’re completely free to keep using Ground Slam. This costs you a couple of minutes at most.” Ziz’s PoB labels Blood and Sand “(if Ground Slam)”, at gem level 6. Frostblink needs Dexterity or Intelligence on gear: “Don’t level much if no int on gear” (PoB)."
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a1s6",
+        "n": 6,
+        "text": "Waypoint Submerged Passage → Flooded Depths (right of the bridge): kill the Dweller of the Deep. Take the boat back."
+       },
+       {
+        "id": "a1s7",
+        "n": 7,
+        "text": "The Ledge → The Climb → Lower Prison. Waypoint to Lioneye’s Watch."
+       },
+       {
+        "id": "a1s8",
+        "n": 8,
+        "text": "Hand in The Dweller of the Deep (Skill Book). Hand in The Caged Brute to Nessa (support rewards): take <strong>Faster Attacks</strong> (level 8; she also sells it). Lifetap is on the same list and also on her vendor list."
+       }
+      ]
+     },
+     {
+      "type": "setup",
+      "kicker": "before Brutus",
+      "cards": [
+       {
+        "slot": "Main links",
+        "nlink": "3-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Ground Slam",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Ruthless",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Chance to Bleed",
+          "color": "r",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Leap Slam (any 2-link)",
+        "nlink": "2-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Leap Slam",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Faster Attacks",
+          "color": "g",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Utility",
+        "nlink": "Unlinked",
+        "unlinked": true,
+        "gems": [
+         {
+          "name": "Decoy Totem",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Steelskin",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Blood and Sand",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Frostblink",
+          "color": "b",
+          "new": false
+         }
+        ]
+       }
+      ],
+      "note": "Faster Attacks comes from The Caged Brute (Nessa) before Brutus; Leap Slam comes after Brutus from Tarkleigh (next step)."
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a1s9",
+        "n": 9,
+        "text": "Waypoint Lower Prison. Complete the Lab trial (usually north-east). Enter Upper Prison."
+       },
+       {
+        "id": "a1o1",
+        "text": "Optional: Chemist’s Strongbox (often a Quicksilver). Vendor recipe: Quicksilver + Orb of Augmentation + boots for movement-speed boots.",
+        "optional": true
+       },
+       {
+        "id": "a1s10",
+        "n": 10,
+        "text": "Kill Brutus (Exile Leveling recommended level: 8). Logout."
+       },
+       {
+        "id": "a1s11",
+        "n": 11,
+        "text": "Hand in The Caged Brute to Tarkleigh. Take <strong>Leap Slam</strong> (level 10) and buy <strong>Intimidating Cry</strong> and <strong>Vitality</strong> (also level 10) from Nessa. Ziz’s PoB puts Leap Slam – Faster Attacks together “@ lvl 10”."
+       }
+      ]
+     },
+     {
+      "type": "setup",
+      "kicker": "after The Caged Brute (Tarkleigh)",
+      "cards": [
+       {
+        "slot": "Leap Slam (any 2-link)",
+        "nlink": "2-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Leap Slam",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Faster Attacks",
+          "color": "g",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Warcry",
+        "nlink": "1 socket",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Intimidating Cry",
+          "color": "r",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Spare",
+        "nlink": "Unlinked",
+        "unlinked": true,
+        "gems": [
+         {
+          "name": "Vitality",
+          "color": "r",
+          "new": false
+         }
+        ]
+       }
+      ],
+      "note": "Maxroll: Intimidating Cry “doubles your single target damage for two attacks, use it whenever it’s off-cooldown during boss fights.” Ziz’s PoB first runs Intimidating Cry and Vitality in the Level 12–16 set."
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a1s12",
+        "n": 12,
+        "text": "Prisoner’s Gate → Ship Graveyard (down the ledge next to the road): kill Captain Fairgraves → Cavern of Wrath."
+       },
+       {
+        "id": "a1s13",
+        "n": 13,
+        "text": "Waypoint to town. Hand in The Marooned Mariner (Skill Book). Hand in The Siren’s Cadence to Nessa: take <strong>Sunder</strong> (level 12). Sunder replaces Ground Slam or Spectral Throw at level 12. Maxroll: “From level 12 all the way through the campaign you use Sunder. A powerful slam with a lot of range.”"
+       },
+       {
+        "id": "a1s14",
+        "n": 14,
+        "text": "Cavern of Wrath → Cavern of Anger (follow the water). Kill Merveil (Exile Leveling recommended level: 12)."
+       }
+      ]
+     },
+     {
+      "type": "setup",
+      "kicker": "level 12: Sunder replaces Ground Slam (PoB “Level 12 - 16”)",
+      "cards": [
+       {
+        "slot": "Main links (your best-linked item)",
+        "nlink": "3-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Sunder",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Chance to Bleed",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Ruthless",
+          "color": "r",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Leap Slam",
+        "nlink": "2-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Leap Slam",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Faster Attacks",
+          "color": "g",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Spare",
+        "nlink": "Unlinked",
+        "unlinked": true,
+        "gems": [
+         {
+          "name": "Frostblink",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Decoy Totem",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Blood and Sand",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Intimidating Cry",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Vitality",
+          "color": "r",
+          "new": false
+         }
+        ]
+       }
+      ],
+      "note": "PoB “Level 12 - 16”: Sunder – Chance to Bleed – Ruthless; Frostblink; Decoy Totem; Leap Slam – Faster Attacks; Blood and Sand; Intimidating Cry; Vitality. “Keep Blood and Sand in ‘blood’ stance, swapping stances is not worth it” (Maxroll)."
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "title": "The Forest Encampment",
+    "meta": "Herald of Ash · Blood Rage · Melee Physical Damage",
+    "intro": "Sunder is the main skill. Herald of Ash and Blood Rage arrive at level 16, Melee Physical Damage after the Weaver. <strong>Bandit:</strong> Ziz’s PoB header says bandit “None” (PoB’s kill-all setting). Maxroll’s Pantheon and Bandits tab is client-rendered and isn’t in the page text I could read, so no bandit advice is confirmed. This route kills Kraityn and Oak and helps Alira (the Earthshatter page’s choice, from ImExile). Change it if you know better.",
+    "blocks": [
+     {
+      "type": "html",
+      "html": "<div class=\"callout info\"><p class=\"lead\">PoB loadout to follow</p><p>Ziz’s PoB loadouts <strong>“Level 22”</strong> (26 nodes; Resolute Technique, Barbarism, Versatility) and the <strong>“Level 16 - 24”</strong> skill set. Maxroll: “Getting Resolute Technique early makes sure accuracy is never an issue.”</p></div>"
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a2s1",
+        "n": 1,
+        "text": "Southern Forest → Forest Encampment → Old Fields (north-east). Find The Den and set a portal, then continue to The Crossroads (follow the road)."
+       },
+       {
+        "id": "a2s2",
+        "n": 2,
+        "text": "Waypoint town, take the portal into The Den: kill the Great White Beast. Logout. Hand in The Great White Beast."
+       },
+       {
+        "id": "a2s3",
+        "n": 3,
+        "text": "Waypoint Crossroads → Chamber of Sins Level 1 (north-west) → Level 2 (same direction as the waypoint). Complete the Lab trial. Kill Fidelitas, take the Baleful Gem (Exile Leveling recommended level: 14–15). Logout."
+       },
+       {
+        "id": "a2s4",
+        "n": 4,
+        "text": "Hand in Intruders in Black. Take <strong>Herald of Ash</strong> as the quest reward (level 16; Ziz’s PoB links it with Vitality). From Yeena buy <strong>Blood Rage</strong> (level 16). <strong>Seismic Cry</strong>, Ancestral Cry and Molten Shell (all 16) are on the same list for later."
+       }
+      ]
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a2s5",
+        "n": 5,
+        "text": "Waypoint Crossroads → Fellshrine Ruins (south-east) → Crypt Level 1 (follow the road). Complete the Lab trial. Crypt Level 2: take the Golden Hand from the Altar. Logout."
+       },
+       {
+        "id": "a2s6",
+        "n": 6,
+        "text": "Hand in Through Sacred Ground (Skill Book)."
+       },
+       {
+        "id": "a2s7",
+        "n": 7,
+        "text": "Riverways (south-west of town; take waypoint, follow the road) → Western Forest (follow the road, take waypoint) → Weaver’s Chambers (side of the road opposite the waypoint)."
+       },
+       {
+        "id": "a2s8",
+        "n": 8,
+        "text": "Kill the Weaver, take Maligaro’s Spike (Exile Leveling recommended level: 16). Logout."
+       },
+       {
+        "id": "a2s9",
+        "n": 9,
+        "text": "Hand in Sharp and Cruel to Silk. Take <strong>Melee Physical Damage</strong> (level 18). It joins Sunder – Chance to Bleed – Ruthless as the 4th link in Ziz’s “Level 24 - 38” set. <strong>Volatility</strong> and <strong>Endurance Charge on Melee Stun</strong> (both level 18) are on the same list and Yeena sells them; you need them for Boneshatter later."
+       }
+      ]
+     },
+     {
+      "type": "setup",
+      "kicker": "level 16–24 (PoB “Level 16 - 24”)",
+      "cards": [
+       {
+        "slot": "Main links",
+        "nlink": "3–4 link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Sunder",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Chance to Bleed",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Ruthless",
+          "color": "r",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Aura + buff",
+        "nlink": "1–2 sockets each",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Herald of Ash",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Vitality",
+          "color": "r",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Blood Rage",
+        "nlink": "1 socket",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Blood Rage",
+          "color": "g",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Warcry",
+        "nlink": "1 socket",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Intimidating Cry",
+          "color": "r",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Leap Slam",
+        "nlink": "2-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Leap Slam",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Faster Attacks",
+          "color": "g",
+          "new": false
+         }
+        ]
+       }
+      ],
+      "note": "PoB “Level 16 - 24”: Sunder – Chance to Bleed – Ruthless; Frostblink; Decoy Totem; Leap Slam – Faster Attacks; Blood and Sand; Intimidating Cry; Herald of Ash – Vitality; Blood Rage."
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a2s10",
+        "n": 10,
+        "text": "Waypoint Crossroads → Broken Bridge (north-east, follow the road): kill Kraityn, take Kraityn’s Amulet. Logout."
+       },
+       {
+        "id": "a2s11",
+        "n": 11,
+        "text": "Waypoint Riverways → Wetlands (two pillars near the waypoint, follow the trail): kill Oak, take Oak’s Amulet."
+       },
+       {
+        "id": "a2s12",
+        "n": 12,
+        "text": "Waypoint Western Forest (search opposite the encampment entrance): help Alira (torch touching the road, follow the trail), take The Apex."
+       },
+       {
+        "id": "a2s13",
+        "n": 13,
+        "text": "In Western Forest, follow the road south-west: kill Captain Arteri, take the Thaumetic Emblem, activate the Thaumetic Seal. Logout."
+       },
+       {
+        "id": "a2s14",
+        "n": 14,
+        "text": "Waypoint Lioneye’s Watch. Hand in The Way Forward (Skill Book)."
+       },
+       {
+        "id": "a2s15",
+        "n": 15,
+        "text": "Waypoint Wetlands: poison the Tree Roots → Vaal Ruins → Northern Forest → The Caverns → Ancient Pyramid."
+       },
+       {
+        "id": "a2s16",
+        "n": 16,
+        "text": "Kill the Vaal Oversoul (Exile Leveling recommended level: 20–22)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "title": "The Sarn Encampment",
+    "meta": "Autoexertion · Boneshatter gem · gear checkpoint",
+    "intro": "Level 24 gems: Autoexertion and Vulnerability. The regular <strong>Boneshatter</strong> gem (level 28) is on Clarissa’s list after Sever the Right Hand, and on Siosa’s list if you do the Library. Bring it into every Labyrinth from the Normal Lab on (see Act 4).",
+    "blocks": [
+     {
+      "type": "html",
+      "html": "<div class=\"callout info\"><p class=\"lead\">PoB loadout to follow</p><p>Ziz’s PoB loadouts <strong>“Level 32 - Normal Lab”</strong> (41 nodes, adds Juggernaut, Slaughter, Cleaving) and the skill set <strong>“Level 24 - 38”</strong>. The Normal Lab itself is in Act 4 on this route.</p></div>"
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a3s1",
+        "n": 1,
+        "text": "City of Sarn: help and talk to Clarissa → Sarn Encampment."
+       },
+       {
+        "id": "a3s2",
+        "n": 2,
+        "text": "The Slums (north) → Crematorium (follow stairs). Complete the Lab trial. Kill Piety, take Tolman’s Bracelet. Logout."
+       },
+       {
+        "id": "a3s3",
+        "n": 3,
+        "text": "Talk to Clarissa, take the Sewer Keys. Hand in Lost in Love to Maramoa: Marauder rewards (level 24) include <strong>Vulnerability</strong> (in Ziz’s PoB), Pride and Determination. Take <strong>Vulnerability</strong> and buy <strong>Autoexertion</strong> and <strong>Battlemage’s Cry</strong> from Clarissa at level 24. Pride and Determination are Maramoa rewards too: Ziz’s PoB runs Pride, and his notes say you “likely want to run Determination as well” if you swap to Boneshatter early, to offset the self-damage."
+       }
+      ]
+     },
+     {
+      "type": "setup",
+      "kicker": "level 24–38 (PoB “Level 24 - 38”)",
+      "cards": [
+       {
+        "slot": "Main links (your best-linked item)",
+        "nlink": "4-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Sunder",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Chance to Bleed",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Melee Physical Damage",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Ruthless",
+          "color": "r",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Warcries (auto-exert)",
+        "nlink": "2-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Intimidating Cry",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Autoexertion",
+          "color": "r",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Aura + buff",
+        "nlink": "2-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Herald of Ash",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Vitality",
+          "color": "r",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Blood Rage / Vulnerability",
+        "nlink": "1 socket each",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Blood Rage",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Vulnerability",
+          "color": "r",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Spare",
+        "nlink": "Unlinked",
+        "unlinked": true,
+        "gems": [
+         {
+          "name": "Frostblink",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Decoy Totem",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Blood and Sand",
+          "color": "r",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Leap Slam",
+        "nlink": "2-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Leap Slam",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Faster Attacks",
+          "color": "g",
+          "new": false
+         }
+        ]
+       }
+      ],
+      "note": "PoB “Level 24 - 38”. Maxroll: “At level 24 you get Autoexertion, this means you don’t have to press your warcry anymore.” “Use Frostblink right after using Leap Slam to considerably speed up movement.”"
+     },
+     {
+      "type": "checkpoint",
+      "id": "cp-act3",
+      "label": "Act 3",
+      "items": [
+       [
+        "Weapon",
+        "A two-handed axe. Maxroll: “the Woodsplitter at level 13 is a real powerhouse for the level you get it at”; upgrade each time damage falls off. Vendor recipe (Maxroll): a Rare Rustic Sash + a Blacksmith’s Whetstone + a 2-handed axe of any rarity returns that axe base with 50–64% increased Physical Damage. Use useless low-level essences to make the Rare Rustic Sash."
+       ],
+       [
+        "Belt and rings",
+        "Two <strong>Iron Rings</strong> and a <strong>Rustic Sash</strong> as soon as possible: Maxroll says they raise your damage even at Normal rarity. From Act 3 look for decent Two-Stone Rings, since the Iron Ring bonus stops mattering."
+       ],
+       [
+        "Other slots",
+        "Life and resistances on every non-weapon item, but prioritise gem links. Crafting bench resists cost 1 Orb of Transmutation and work on Normal items (Maxroll). Jade or Lapis Amulet for the attributes you need."
+       ],
+       [
+        "Links",
+        "A 3-link for Sunder – Chance to Bleed – Ruthless (4th link Melee Physical Damage from level 18)."
+       ]
+      ],
+      "rule": "If you have a 3–4 link on the main skill, movement-speed boots, and you’re not dying to resists, leave town.",
+      "checks": [
+       [
+        "c3-link",
+        "3–4 link on the main skill"
+       ],
+       [
+        "c3-gear",
+        "Iron Rings, Rustic Sash or better on"
+       ],
+       [
+        "c3-res",
+        "Resists good enough (not dying)"
+       ],
+       [
+        "c3-leave",
+        "Left town"
+       ]
+      ]
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a3s4",
+        "n": 4,
+        "text": "The Slums → The Sewers: find 3 Platinum Busts (take the waypoint when you see it) → Marketplace (take waypoint)."
+       },
+       {
+        "id": "a3s5",
+        "n": 5,
+        "text": "Optional but on this league-start route: nearby Catacombs Lab trial, then logout."
+       },
+       {
+        "id": "a3s6",
+        "n": 6,
+        "text": "Hand in Victario’s Secrets (Skill Book)."
+       },
+       {
+        "id": "a3s7",
+        "n": 7,
+        "text": "Waypoint Marketplace → Battlefront (search north, take waypoint): take the Ribbon Spool (north-west, then south-west)."
+       },
+       {
+        "id": "a3s8",
+        "n": 8,
+        "text": "Solaris Temple Level 1 (north-east) → Level 2. Waypoint Battlefront → The Docks (north-west): take the Thaumetic Sulphite. Logout. (The route’s <em>Added Fire Damage to Spells</em> sceptre recipe in the Dialla room is a caster craft; skip it.)"
+       },
+       {
+        "id": "a3s9",
+        "n": 9,
+        "text": "Waypoint Solaris Temple Level 2. Talk to Lady Dialla. Hand in The Ribbon Spool and Fiery Dust — take Infernal Talc."
+       },
+       {
+        "id": "a3s10",
+        "n": 10,
+        "text": "Waypoint The Sewers: burn the Undying Blockage → Ebony Barracks (take waypoint). Kill General Gravicius (north-west)."
+       },
+       {
+        "id": "a3s11",
+        "n": 11,
+        "text": "Lunaris Temple Level 1 → Level 2: kill Piety, take the Tower Key (follow stairs going up; at the wagon fork take the 1-wagon path). Logout."
+       },
+       {
+        "id": "a3s12",
+        "n": 12,
+        "text": "Hand in Piety’s Pets (Skill Book). Hand in <strong>Sever the Right Hand</strong> to Clarissa’s list: the regular <strong>Boneshatter</strong> gem (level 28) is now on her vendor list. Since 3.30, level 28–33 gems sell for an Orb of Alteration (see Changes)."
+       }
+      ]
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a3s13",
+        "n": 13,
+        "text": "Waypoint Ebony Barracks → Imperial Gardens (north-east, take waypoint, follow the road). Complete the Lab trial (north), then logout and waypoint back."
+       },
+       {
+        "id": "a3o1",
+        "text": "Optional Library (north-west of Imperial Gardens): Loose Candle in a narrow corridor → Archives: find 4 Golden Pages. Hand in A Fixture of Fate to Siosa. Her rewards (level 31) include <strong>More Duration</strong>, Pulverise, Fortify, and her vendor sells almost every gem, including Boneshatter (28), Forbidden Rite (16), Volatility (18), Lifetap and Endurance Charge on Melee Stun. Lilly Roth sells the same in Act 6, so this is optional. Since 3.30, level 28–33 gems cost an Orb of Alteration each.",
+        "optional": true
+       },
+       {
+        "id": "a3s14",
+        "n": 14,
+        "text": "Sceptre of God → Upper Sceptre of God (stairs in a corner). Kill Dominus (look for barricades)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "title": "Highgate",
+    "meta": "Normal Lab · Unstoppable · level-38 supports",
+    "intro": "Run the Normal Lab after Crystal Veins. Zizaran’s PoB labels this tree <strong>“Level 32 - Normal Lab”</strong> (character level 32), but the route here runs it later in Act 4; do it when Izaro feels easy. Bring the regular Boneshatter gem to the Divine Font (see below).",
+    "blocks": [
+     {
+      "type": "html",
+      "html": "<div class=\"callout info\"><p class=\"lead\">PoB loadout to follow</p><p>Ziz’s PoB loadout <strong>“Level 44”</strong> (56 nodes; Bloodless, Steadfast with the “Melee hits Fortify” mastery, Wrecking Ball) and the skill set <strong>“Level 38 - Maps”</strong>. Maxroll: Steadfast with that mastery “means you don’t need to use Fortify Support, allowing for a higher damage support gem.”</p></div>"
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a4s1",
+        "n": 1,
+        "text": "The Aqueduct → Highgate → Dried Lake: kill Voll, take Deshret’s Banner. Logout."
+       },
+       {
+        "id": "a4s2",
+        "n": 2,
+        "text": "Break Deshret’s Seal. Hand in Breaking the Seal to Oyun. No gem from this reward is in Ziz’s PoB."
+       },
+       {
+        "id": "a4s3",
+        "n": 3,
+        "text": "Mines Level 1 → Level 2: free Deshret → Crystal Veins. Waypoint Highgate. Hand in An Indomitable Spirit (Skill Book)."
+       },
+       {
+        "id": "a4s4",
+        "n": 4,
+        "text": "Waypoint Sarn Encampment → Aspirants’ Plaza (take waypoint). Run Normal Lab. Take <strong>Unstoppable</strong> (Ziz’s first notable: 10% increased Movement Speed, cannot be Stunned, Action Speed and Movement Speed can’t be modified below base, i.e. no slows) and the “Armour, Movement Speed” minor. <strong>Divine Font:</strong> after Izaro the Divine Font is the only way to get a transfigured gem (PoE Wiki). Offer your Boneshatter (level and quality carry over, so quality it first) and it always offers a transform into 3 random red transfigured gems; sometimes it instead offers the gem’s own transfigured form directly. Normal Lab = 1 craft, 2 options; Cruel = 1 craft, 3 options; Merciless = 1 craft, 4 options; Eternal = 2 crafts. So Complex Trauma is a lottery you may not win by Act 10; the fallback is to buy it. I haven’t verified that this is unchanged in 3.30 or what it costs. Grab the Lab crafting recipe."
+       }
+      ]
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a4s6",
+        "n": 6,
+        "text": "Waypoint Crystal Veins → Daresso’s Dream → Grand Arena. Waypoint Crystal Veins → Kaom’s Dream → Kaom’s Stronghold (north-east, follow bridges)."
+       },
+       {
+        "id": "a4s7",
+        "n": 7,
+        "text": "Caldera of the King: kill King Kaom, take the Eye of Fury. Use a portal. Waypoint Grand Arena → Ring of Blades: kill Daresso, take the Eye of Desire (follow exits westward). Logout."
+       },
+       {
+        "id": "a4s8",
+        "n": 8,
+        "text": "Waypoint Crystal Veins. Talk to Lady Dialla → Belly of the Beast Level 1 → Level 2 → Bowels of the Beast: kill Piety. Talk to Piety."
+       },
+       {
+        "id": "a4s9",
+        "n": 9,
+        "text": "The Harvest: kill Doedre (Malachai’s Lungs), Maligaro (Malachai’s Heart), and Shavronne (Malachai’s Entrails). Hand in Corpus Malachus."
+       },
+       {
+        "id": "a4s10",
+        "n": 10,
+        "text": "The Black Core: kill Malachai. Logout."
+       },
+       {
+        "id": "a4s11",
+        "n": 11,
+        "text": "Hand in The Eternal Nightmare (Dialla). <strong>Fist of War</strong>, <strong>Brutality</strong> and <strong>Cast when Damage Taken</strong> (each level 38) are now on Petarus and Vanja’s vendor list. Buy Fist of War now (it’s in Ziz’s “Level 38 - Maps” set) and the others by Act 6. <strong>The 3.30 gem-price change covers only level 28–33 gems; I found no price for level-38 gems.</strong> The Ascent: activate The Resonator, use the Oriath Portal."
+       }
+      ]
+     },
+     {
+      "type": "setup",
+      "kicker": "level 38 – maps (PoB “Level 38 - Maps”)",
+      "cards": [
+       {
+        "slot": "Main links (your best-linked item)",
+        "nlink": "4–5 link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Sunder",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Fist of War",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Melee Physical Damage",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Endurance Charge on Melee Stun",
+          "color": "r",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Warcries (auto-exert)",
+        "nlink": "3-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Intimidating Cry",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Autoexertion",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Seismic Cry",
+          "color": "r",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Aura / buffs",
+        "nlink": "1 socket each",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Herald of Ash",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Blood Rage",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Vulnerability",
+          "color": "r",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Leap Slam",
+        "nlink": "2-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Leap Slam",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Faster Attacks",
+          "color": "g",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Spare",
+        "nlink": "Unlinked",
+        "unlinked": true,
+        "gems": [
+         {
+          "name": "Frostblink",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Decoy Totem",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Blood and Sand",
+          "color": "r",
+          "new": false
+         }
+        ]
+       }
+      ],
+      "note": "PoB “Level 38 - Maps”: Sunder – Fist of War – Melee Physical Damage – Endurance Charge on Melee Stun; Intimidating Cry – Autoexertion – Seismic Cry. Endurance Charge on Melee Stun is level 18 (Yeena, Act 2) and stays in the Boneshatter link later."
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "title": "Overseer’s Tower",
+    "meta": "Gear checkpoint · −30% after the act",
+    "intro": "No story resist penalty during the Kitava fight. The −30% to all resistances (including chaos) applies when you complete Act 5. Recap after the act.",
+    "blocks": [
+     {
+      "type": "checkpoint",
+      "id": "cp-act5",
+      "label": "Act 5",
+      "items": [
+       [
+        "Weapon",
+        "Upgrade the axe if it’s two or more bases behind. The Rustic Sash + Blacksmith’s Whetstone vendor recipe works at any level (Maxroll)."
+       ],
+       [
+        "Links",
+        "A 4-link: Sunder – Fist of War (or Chance to Bleed) – Melee Physical Damage – Ruthless."
+       ],
+       [
+        "Defence",
+        "Life on every piece and capped resistances. Resolute Technique (arrives in the Level 22 loadout) and Steadfast with the Melee-hits-Fortify mastery (Level 44 loadout) are the guide’s two campaign picks; Maxroll says Steadfast replaces Fortify Support."
+       ],
+       [
+        "Penalty",
+        "The −30% to all resistances applies when you complete this act, not during the Kitava fight. Recap afterwards."
+       ]
+      ],
+      "rule": "Go into Kitava with resists capped and a 4-link if you can; don’t grind for a perfect item.",
+      "checks": [
+       [
+        "c5-weapon",
+        "Axe upgraded or a decent base"
+       ],
+       [
+        "c5-link",
+        "4-link on the main skill"
+       ],
+       [
+        "c5-res",
+        "Resists capped before Kitava"
+       ],
+       [
+        "c5-leave",
+        "Left town"
+       ]
+      ]
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a5s1",
+        "n": 1,
+        "text": "Slave Pens: kill Overseer Krow (south to the hanged Karui, then loop west). Enter Overseer’s Tower. Hand in Return to Oriath."
+       },
+       {
+        "id": "a5s2",
+        "n": 2,
+        "text": "Control Blocks: take the Miasmeter (go west as much as possible). Kill Justicar Casticus, take Eyes of Zeal (north-east from the Miasmeter)."
+       },
+       {
+        "id": "a5s3",
+        "n": 3,
+        "text": "Oriath Square → Templar Courts (north-east) → Chamber of Innocence (loop clockwise)."
+       },
+       {
+        "id": "a5s4",
+        "n": 4,
+        "text": "Sanctum of Innocence: kill High Templar Avarius (north-west, counter-clockwise spiral). Logout."
+       },
+       {
+        "id": "a5s5",
+        "n": 5,
+        "text": "Hand in The Key to Freedom, In Service to Science (Skill Book), and Death to Purity."
+       },
+       {
+        "id": "a5s6",
+        "n": 6,
+        "text": "Waypoint Chamber of Innocence → Torched Courts → Ruined Square (loop counter-clockwise, take waypoint, then north-west)."
+       },
+       {
+        "id": "a5s7",
+        "n": 7,
+        "text": "The Ossuary: take the Sign of Purity. Logout."
+       },
+       {
+        "id": "a5s8",
+        "n": 8,
+        "text": "Waypoint Ruined Square → The Reliquary (south-west to the plaza, then south): find 3 Kitava’s Torments in the corners. Logout."
+       },
+       {
+        "id": "a5s9",
+        "n": 9,
+        "text": "Hand in Kitava’s Torments (Skill Book)."
+       },
+       {
+        "id": "a5s10",
+        "n": 10,
+        "text": "Waypoint Ruined Square → Cathedral Rooftop (south-west) → Cathedral Apex: kill Kitava. Talk to Lilly Roth, sail to Wraeclast."
+       },
+       {
+        "id": "a5s11",
+        "n": 11,
+        "text": "After the act completes: recap elemental resists toward 75% for the −30% penalty."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "title": "Lioneye’s Watch",
+    "meta": "Lilly Roth gems · Boneshatter kit",
+    "intro": "Buy what you skipped from Lilly Roth. Everything in Ziz’s PoB is on her list: Boneshatter, Volatility, Brutality, Endurance Charge on Melee Stun, Lifetap, More Duration, Cast when Damage Taken, Forbidden Rite, Battlemage’s Cry, Ancestral Cry, Pride, Determination.",
+    "blocks": [
+     {
+      "type": "html",
+      "html": "<div class=\"callout info\"><p class=\"lead\">PoB loadout to follow</p><p>Ziz’s PoB loadouts <strong>“Level 54 - Cruel Lab”</strong> (72 nodes; adds Unflinching) and <strong>“Level 60”</strong> (84 nodes). The Cruel Lab is in Act 7 on this route.</p></div>"
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a6s1",
+        "n": 1,
+        "text": "Lioneye’s Watch → Twilight Strand: kill everything. Logout. Hand in Fallen from Grace (Skill Book). Lilly Roth sells every gem. Buy what you skipped: <strong>Boneshatter</strong> (28), Volatility (18), Endurance Charge on Melee Stun (18), Brutality and Cast when Damage Taken (38), Lifetap (8), More Duration (31), <strong>Forbidden Rite</strong> (16), Battlemage’s Cry, Pride and Determination (24), Ancestral Cry (16)."
+       }
+      ]
+     },
+     {
+      "type": "setup",
+      "kicker": "Act 6 (Lilly Roth) — the Boneshatter kit",
+      "cards": [
+       {
+        "slot": "Buy now (main 6-link)",
+        "nlink": "Vendor",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Boneshatter",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Volatility",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Brutality",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Endurance Charge on Melee Stun",
+          "color": "r",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Buy now (helmet group)",
+        "nlink": "Vendor",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Cast when Damage Taken",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "More Duration",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Lifetap",
+          "color": "r",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Buy now (utility)",
+        "nlink": "Vendor",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Forbidden Rite",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Battlemage's Cry",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Ancestral Cry",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Pride",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Determination",
+          "color": "r",
+          "new": false
+         }
+        ]
+       }
+      ],
+      "note": "These are the gems Ziz’s PoB uses from Early Game {1} to Endgame. Vaal Molten Shell (the helmet group’s other gem) isn’t on any vendor list: it’s a Vaal gem from drops or a Vaal Orb outcome, so skip it until you have one. The PoB has Cast when Damage Taken at level 1 and Vaal Molten Shell at level 7."
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a6s2",
+        "n": 2,
+        "text": "The Coast → Mud Flats: kill the Dishonoured Queen, take the Eye of Conquest (north-east, often by a house)."
+       },
+       {
+        "id": "a6s3",
+        "n": 3,
+        "text": "Karui Fortress → Tukohama’s Keep: kill Tukohama (north-east)."
+       },
+       {
+        "id": "a6s4",
+        "n": 4,
+        "text": "The Ridge (north) → Lower Prison. Complete the Lab trial. → Shavronne’s Tower → Prison Rooftop: kill Shavronne the Returned and Reassembled Brutus."
+       },
+       {
+        "id": "a6s5",
+        "n": 5,
+        "text": "Prisoner’s Gate → Valley of the Fire Drinker (down the ledge next to the road): kill Abberath. Use a portal. Hand in The Cloven One (Skill Book)."
+       },
+       {
+        "id": "a6s6",
+        "n": 6,
+        "text": "Waypoint Prisoner’s Gate → Western Forest (follow the road). At the torch that touches the road, follow that trail → Riverways (follow the road, take waypoint) → Wetlands (two pillars near the waypoint)."
+       },
+       {
+        "id": "a6s7",
+        "n": 7,
+        "text": "The Spawning Ground: kill Ryslatha (north-west). Logout."
+       },
+       {
+        "id": "a6s8",
+        "n": 8,
+        "text": "Hand in The Father of War (Skill Book), Essence of Umbra, and The Puppet Mistress (Skill Book)."
+       },
+       {
+        "id": "a6s9",
+        "n": 9,
+        "text": "Waypoint Riverways → Southern Forest (follow the road to the end, then south-east) → Cavern of Anger: take The Black Flag → The Beacon (follow the shore)."
+       },
+       {
+        "id": "a6s10",
+        "n": 10,
+        "text": "Complete Pillar Push. Light the Beacon, throw in The Black Flag. Talk to Weylam Roth, sail to the Brine King’s Reef."
+       },
+       {
+        "id": "a6s11",
+        "n": 11,
+        "text": "Kill Tsoagoth, the Brine King. Logout. Select Pantheons. Ziz’s PoB has <strong>Soul of Lunaris</strong> (major, Act 8) and <strong>Soul of Garukhan</strong> (minor, Act 9); neither exists yet. No source gives an interim choice. Our suggestion, which Ziz doesn’t make: leave it empty or take the Brine King soul as a stopgap."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "title": "The Bridge Encampment",
+    "meta": "Cruel Lab · Unflinching",
+    "intro": "Run the Cruel Lab after the Vaal City hand-ins. Ziz’s PoB labels this tree “Level 54 - Cruel Lab”. <strong>Unflinching</strong> (your endurance-charge engine) comes from this lab, and Ziz says not to swap to Boneshatter before you have it.",
+    "blocks": [
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a7s1",
+        "n": 1,
+        "text": "Bridge Encampment → Broken Bridge: take the Silver Locket (follow the road; look for the broken waypoint)."
+       },
+       {
+        "id": "a7s2",
+        "n": 2,
+        "text": "The Crossroads (follow the road, take waypoint) → Fellshrine Ruins (south-east) → The Crypt (follow the road). Complete the Lab trial. Open the sarcophagus; take Maligaro’s Map. Logout."
+       },
+       {
+        "id": "a7s3",
+        "n": 3,
+        "text": "Waypoint Crossroads → Chamber of Sins Level 1 (north-west, take waypoint). Activate the Map Device with Maligaro’s Map → Maligaro’s Sanctum."
+       },
+       {
+        "id": "a7s4",
+        "n": 4,
+        "text": "Maligaro’s Workshop: kill Maligaro, take Black Venom (follow edges and corner bridges). Logout."
+       },
+       {
+        "id": "a7s5",
+        "n": 5,
+        "text": "Hand in Essence of the Artist and The Silver Locket."
+       },
+       {
+        "id": "a7s6",
+        "n": 6,
+        "text": "Waypoint Chamber of Sins Level 1. Hand in Web of Secrets — take the Obsidian Key. Enter Chamber of Sins Level 2 (same direction as the waypoint)."
+       },
+       {
+        "id": "a7s7",
+        "n": 7,
+        "text": "Complete the Lab trial (switch hidden behind the Trial plaque; optional hidden quality gem). Open the Secret Passage → The Den → Ashen Fields."
+       },
+       {
+        "id": "a7s8",
+        "n": 8,
+        "text": "The Forest Encampment: kill Greust (south-west)."
+       },
+       {
+        "id": "a7s9",
+        "n": 9,
+        "text": "Northern Forest (take waypoint) → The Causeway: take Kishara’s Star → Vaal City (find the waypoint)."
+       },
+       {
+        "id": "a7s10",
+        "n": 10,
+        "text": "Waypoint Northern Forest → Dread Thicket: find 7 Fireflies. Den of Despair: kill Gruthkul. Use a portal."
+       },
+       {
+        "id": "a7s11",
+        "n": 11,
+        "text": "Hand in The Master of a Million Faces (Skill Book), Queen of Despair (Skill Book), and Kishara’s Star (Skill Book)."
+       },
+       {
+        "id": "a7s12",
+        "n": 12,
+        "text": "Waypoint Aspirants’ Plaza. Run Cruel Lab. Take <strong>Unflinching</strong> (30% chance to gain an Endurance Charge when Hit; 25% chance a gained charge instead fills you to maximum; 1 charge every second if Hit recently; +1 maximum Endurance Charges; 3.29 tree data) and the “Armour, Endurance Charge Duration” minor. Use the Divine Font with Boneshatter again if you didn’t get Complex Trauma at Normal. Grab the Lab crafting recipe."
+       },
+       {
+        "id": "a7s13",
+        "n": 13,
+        "text": "Waypoint Vaal City. Hand in Lighting the Way. Temple of Decay Level 1 → Level 2."
+       },
+       {
+        "id": "a7s14",
+        "n": 14,
+        "text": "Arakaali’s Web: kill Arakaali."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "title": "The Sarn Encampment",
+    "meta": "Gear checkpoint · sisters, then Yugul",
+    "intro": "The Act 5 −30% resist penalty is already on the sheet. Stay at or near 75%.",
+    "blocks": [
+     {
+      "type": "checkpoint",
+      "id": "cp-act8",
+      "label": "Act 8",
+      "items": [
+       [
+        "Weapon",
+        "The best axe you’ve found or bought. Ziz’s Early Game axe is a Sundering Axe with flat physical, 15% attack speed and a % physical craft (80–99%). Until then upgrade bases."
+       ],
+       [
+        "Links",
+        "A 5-link main skill, still Sunder. Bring the regular Boneshatter and any transfigured result along."
+       ],
+       [
+        "Resists",
+        "The Act 5 −30% is already on. Stay at or near 75% elemental. Chaos matters later: Ziz’s Early Game set shows −41% chaos on the sheet; the Midgame set shows 68%."
+       ],
+       [
+        "Pantheon",
+        "Soul of Lunaris after Lunaris and Solaris die (Ziz’s PoB)."
+       ]
+      ],
+      "rule": "If your resists are close to 75% and you have a 4–5 link, keep moving.",
+      "checks": [
+       [
+        "c8-link",
+        "4–5 link on the main skill"
+       ],
+       [
+        "c8-res",
+        "Elemental resists near 75%"
+       ],
+       [
+        "c8-pan",
+        "Soul of Lunaris (major) taken"
+       ],
+       [
+        "c8-leave",
+        "Left town"
+       ]
+      ]
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a8s1",
+        "n": 1,
+        "text": "Sarn Ramparts → Sarn Encampment → Toxic Conduits (west) → Doedre’s Cesspool (follow black paint). The Cauldron: kill Doedre the Vile."
+       },
+       {
+        "id": "a8s2",
+        "n": 2,
+        "text": "The Quay (north-east): take the Ankh of Eternity (follow the west wall). Resurrection Site (south-east): talk to Clarissa, kill Tolman."
+       },
+       {
+        "id": "a8s3",
+        "n": 3,
+        "text": "Grain Gate: kill the Gemling Legionnaires (follow dead guards by doorways; look for a book icon) → Imperial Fields (follow dead guards) → Solaris Temple Level 1 (follow the road to the waypoint, then north-west)."
+       },
+       {
+        "id": "a8s4",
+        "n": 4,
+        "text": "Solaris Temple Level 2: kill Dawn, take the Sun Orb. Logout."
+       },
+       {
+        "id": "a8s5",
+        "n": 5,
+        "text": "Hand in Essence of the Hag, The Gemling Legion (Skill Book), and Love is Dead (Skill Book)."
+       },
+       {
+        "id": "a8s6",
+        "n": 6,
+        "text": "Waypoint Solaris Temple Level 1 → Solaris Concourse → Harbour Bridge (south-west) → Lunaris Concourse (take waypoint, then north-west)."
+       },
+       {
+        "id": "a8s7",
+        "n": 7,
+        "text": "Lunaris Temple Level 1 → Level 2: kill Dusk, take the Moon Orb. Logout."
+       },
+       {
+        "id": "a8s8",
+        "n": 8,
+        "text": "Waypoint Lunaris Concourse → Harbour Bridge (south-east) → Sky Shrine: activate the Statue of the Sisters. Kill Lunaris and Solaris. Then take <strong>Soul of Lunaris</strong> as your major god (Ziz’s PoB)."
+       },
+       {
+        "id": "a8s9",
+        "n": 9,
+        "text": "Blood Aqueduct → Highgate."
+       },
+       {
+        "id": "a8s10",
+        "n": 10,
+        "text": "Waypoint Lunaris Concourse → Bath House (south). Complete the Lab trial (search the west side)."
+       },
+       {
+        "id": "a8s11",
+        "n": 11,
+        "text": "The High Gardens (west side) → Pools of Terror: kill Yugul. Use a portal. Hand in Reflection of Terror (Skill Book)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "title": "Highgate",
+    "meta": "Shakari, Garukhan, Trinity",
+    "intro": "No gem changes on Ziz’s list for this act. Killing Garukhan gives you his pantheon soul, which Ziz’s PoB uses as the minor god.",
+    "blocks": [
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a9s1",
+        "n": 1,
+        "text": "Highgate → The Descent → Vastiri Desert (take waypoint, go east): take The Storm Blade."
+       },
+       {
+        "id": "a9s2",
+        "n": 2,
+        "text": "The Foothills (north-west, take waypoint; north-east to the cliff, then north-west) → Boiling Lake: kill the Basilisk, take Basilisk Acid (north-east, look for petrified soldiers). Logout."
+       },
+       {
+        "id": "a9s3",
+        "n": 3,
+        "text": "Talk to Sin. Hand in the Storm Blade / Bottled Storm quest steps — take the Bottled Storm."
+       },
+       {
+        "id": "a9s4",
+        "n": 4,
+        "text": "Waypoint Vastiri Desert → The Oasis (north-east) → Sand Pit: kill Shakari. Logout. Hand in Queen of the Sands (Skill Book)."
+       },
+       {
+        "id": "a9s5",
+        "n": 5,
+        "text": "Waypoint Foothills → The Tunnel (north-west). Before the waypoint, complete the Lab trial (hidden switch halfway to the Trial plaque, opposite the entrance). → The Quarry (take waypoint)."
+       },
+       {
+        "id": "a9s6",
+        "n": 6,
+        "text": "Shrine of the Winds: kill Garukhan, take the Sekhema Feather (north-east or south-west). Logout. Hand in The Ruler of Highgate (Skill Book). Take <strong>Soul of Garukhan</strong> as your minor god (Ziz’s PoB)."
+       },
+       {
+        "id": "a9s7",
+        "n": 7,
+        "text": "Waypoint The Quarry → The Refinery (north-west or north-east): kill General Adus, take Trarthan Powder (north-east, follow cart tracks). Logout."
+       },
+       {
+        "id": "a9s8",
+        "n": 8,
+        "text": "Waypoint The Quarry. Talk to Sin → Belly of the Beast → Rotting Core → Black Core. Talk to Sin."
+       },
+       {
+        "id": "a9s9",
+        "n": 9,
+        "text": "Kill Doedre, Maligaro, and Shavronne in their arenas. Talk to Sin → Black Heart: kill the Depraved Trinity. Use a portal."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "title": "Oriath Docks",
+    "meta": "Merciless Lab · Untiring · Boneshatter swap · Kitava",
+    "intro": "Run the Merciless Lab before the Canals and Kitava (Ziz’s PoB: “Level 67 - Merc Lab & Respec”). During the Kitava fight you still have only the Act 5 −30%. After you complete Act 10, a second −30% applies (−60% total). Recap before maps.",
+    "blocks": [
+     {
+      "type": "html",
+      "html": "<div class=\"callout info\"><p class=\"lead\">PoB loadout to follow</p><p>Ziz’s PoB loadout <strong>“Level 67 - Merc Lab & Respec”</strong> (96 nodes; adds Untiring, Bloodletting, Savage Wounds, Spirit of War, Hard Knocks) then <strong>“Early Game {1}”</strong> (114 nodes, level 81 in the PoB). Ziz’s PoB notes: “We level with the tried-and-tested Sunder all the way to Merciless lab.” Faustus can respec if a new gem or item leaves you short on attributes (Maxroll).</p></div>"
+     },
+     {
+      "type": "checkpoint",
+      "id": "cp-act10",
+      "label": "Act 10",
+      "items": [
+       [
+        "Gem",
+        "<strong>Boneshatter of Complex Trauma</strong> (from the Divine Font) in a 5–6 link: Boneshatter – Volatility – Melee Physical Damage – Brutality – Ruthless – Lifetap. A 4-link is workable. Keep Sunder in a spare group until it works."
+       ],
+       [
+        "Defence",
+        "Unflinching and Untiring allocated; Endurance Charge uptime of 7+; Kaom’s Sign if you have one (Grants Enduring Cry; +1 maximum Endurance Charge); an armour body armour. Maxroll FAQ: “You should be taking some damage when attacking (that’s how the build works), but you should be regenerating the health almost immediately.” If you aren’t, check charges or get more armour."
+       ],
+       [
+        "Mana",
+        "Ziz’s PoB notes: the “10% of damage taken recouped as mana” mastery, Spirit of War and Lifetap as the 6th link cover most mana problems. Mana-cost mods on rings and amulet help."
+       ],
+       [
+        "Resists",
+        "During Kitava you still have only the Act 5 −30%. Be at or near 75% before the fight. The second −30% applies after Act 10, for −60% total."
+       ],
+       [
+        "Flask",
+        "Divine Life Flask of Alleviation (bleed and corrupted-blood immunity) and the other three Flagellant’s flasks from the PoB."
+       ]
+      ],
+      "rule": "If Boneshatter works, your resists are near 75% and your Endurance Charges stay up, you can map.",
+      "checks": [
+       [
+        "c10-link",
+        "Boneshatter linked, charges staying up"
+       ],
+       [
+        "c10-def",
+        "Unflinching + Untiring, armour chest"
+       ],
+       [
+        "c10-res",
+        "Resists near 75% (recap for −60%)"
+       ],
+       [
+        "c10-mana",
+        "Mana is fine while attacking"
+       ]
+      ]
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a10s1",
+        "n": 1,
+        "text": "Oriath Docks → Cathedral Rooftop → Cathedral Apex: kill Plaguewing (north). Enter the Ravaged Square; set a portal in the plaza."
+       },
+       {
+        "id": "a10s2",
+        "n": 2,
+        "text": "The Control Blocks (south). Waypoint town. Hand in Safe Passage. Take the plaza portal, take the Ravaged Square waypoint (north-east)."
+       },
+       {
+        "id": "a10s3",
+        "n": 3,
+        "text": "The Ossuary: complete the Lab trial (switch just before the zig-zag walls). Logout."
+       },
+       {
+        "id": "a10s4",
+        "n": 4,
+        "text": "Waypoint Control Blocks: kill Vilenta. Logout. Hand in Vilenta’s Vengeance (Skill Book)."
+       },
+       {
+        "id": "a10s5",
+        "n": 5,
+        "text": "Waypoint Aspirants’ Plaza. Run Merciless Lab. Take <strong>Untiring</strong> (40% increased Life Regeneration rate; 1.5% of Physical Damage prevented from Hits in the past 10 seconds is Regenerated as Life per second) and the “Armour, Life Regeneration” minor. This is how you out-heal Boneshatter’s self-hit (Maxroll). <strong>Unrelenting</strong> (1% additional physical and elemental damage reduction per Endurance Charge) is the fourth notable; in Ziz’s PoB it appears first in “Early Game {1}” (character level 81), so it needs the Eternal Lab (area level 75+). Divine Font: go for Boneshatter of Complex Trauma here if you still don’t have it. Grab the Lab crafting recipe."
+       },
+       {
+        "id": "a10s6",
+        "n": 6,
+        "text": "Check you’re ready for the swap: <strong>Unflinching</strong> allocated (Cruel Lab), at least 7 Endurance Charges when you fight (Maxroll FAQ), a decent armour body armour (Ziz, video: “you really got to make sure you have a decent armor chest”), no −% physical damage reduction Eater altars, and Determination or Pride linked. Ziz’s PoB note: “don’t do so before picking up either ‘Unflinching’ on your ascendancy or ‘Inexorable’ on the tree. You likely want to run Determination as well to mitigate the self-damage.”"
+       }
+      ]
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a10s7",
+        "n": 7,
+        "text": "Waypoint Ravaged Square → Torched Courts (south-east) → Desecrated Chambers (loop clockwise) → Sanctum of Innocence: kill Avarius, Reassembled, take the Staff of Purity (north-west, counter-clockwise spiral). Logout."
+       },
+       {
+        "id": "a10s8",
+        "n": 8,
+        "text": "Talk to Bannon. Hand in Death and Rebirth."
+       },
+       {
+        "id": "a10s9",
+        "n": 9,
+        "text": "Waypoint Ravaged Square. Talk to Innocence (north-east) → The Canals → Feeding Trough. Talk to Sin."
+       },
+       {
+        "id": "a10s10",
+        "n": 10,
+        "text": "Altar of Hunger: kill Kitava. Talk to Sin → Oriath Docks. Talk to Lilly Roth, set sail from Oriath → Karui Shores."
+       },
+       {
+        "id": "a10s11",
+        "n": 11,
+        "text": "Hand in An End to Hunger (Skill Book). Type /passives to see how many quest passives you have; the number depends on your bandit choice."
+       },
+       {
+        "id": "a10s12",
+        "n": 12,
+        "text": "Recap elemental resists for the new −60% total penalty."
+       },
+       {
+        "id": "a10s13",
+        "n": 13,
+        "text": "After Kitava (or whenever you have the gem and the checks above): swap the main skill to <strong>Boneshatter of Complex Trauma</strong> (setup below) and apply Ziz’s “Early Game {1}” loadout. If you don’t have the transfigured gem yet, keep Sunder: it’s a strong skill and Ziz’s PoB levels with it to the Merciless Lab. Ziz’s PoB has Forbidden Rite and Cast when Damage Taken both at gem level 1."
+       }
+      ]
+     },
+     {
+      "type": "setup",
+      "kicker": "Boneshatter swap (PoB “Early Game {1}”)",
+      "cards": [
+       {
+        "slot": "Main links — body armour (6-link)",
+        "nlink": "6-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Boneshatter of Complex Trauma",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Volatility",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Melee Physical Damage",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Brutality",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Ruthless",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Lifetap",
+          "color": "r",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Warcries — weapon (PoB: “Autoexertion setup”)",
+        "nlink": "4-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Autoexertion",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Battlemage’s Cry",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Vulnerability",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Ancestral Cry",
+          "color": "r",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Pride (weapon)",
+        "nlink": "1 socket",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Pride",
+          "color": "r",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Boots",
+        "nlink": "4-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Leap Slam",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Faster Attacks",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Momentum",
+          "color": "g",
+          "new": false
+         },
+         {
+          "name": "Blood Rage",
+          "color": "g",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Helmet",
+        "nlink": "4-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Cast when Damage Taken",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Vaal Molten Shell",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Lifetap",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "More Duration",
+          "color": "r",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Gloves",
+        "nlink": "2 sockets",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Frostblink",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Forbidden Rite",
+          "color": "b",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Kaom’s Sign (ring)",
+        "nlink": "Granted skill",
+        "unlinked": true,
+        "gems": [
+         {
+          "name": "Enduring Cry",
+          "color": "r",
+          "new": false
+         }
+        ]
+       }
+      ],
+      "note": "Slot names are the PoB’s. Early Game {1} has Lifetap as the 6th link, “so you don’t have to rush mana nodes”; the Endgame set swaps it for Endurance Charge on Melee Stun. Autoexertion is disabled in the Early Game set. Frostblink and Forbidden Rite are blue (Intelligence) gems and Faster Attacks, Momentum and Blood Rage are green, so plan socket colours (the PoB doesn’t show them) before you buy or craft items."
+     },
+     {
+      "type": "checkpoint",
+      "id": "cp-maps",
+      "label": "Early maps",
+      "items": [
+       [
+        "PoB Early Game {1} gear (PoB level 81)",
+        "Six-socket Sundering Axe (Adds 31–64 physical, 15% attack speed, 80–99% increased physical from the craft, +20% bleed multiplier implicit); Astral Plate (938 armour, +141 life, +8–12% all res, two crafted res); Eternal Burgonet; Titan Gauntlets and Greaves (30% movement speed); Turquoise Amulet; Kaom’s Sign + an Amethyst Ring; Leather Belt. All rares except Kaom’s Sign. Normal Iron Rings and a Rustic Sash are fine earlier (Maxroll)."
+       ],
+       [
+        "What the PoB shows",
+        "Our headless recalculation of Ziz’s Early Game set (see Stages): about 4,500 life, 8,100 armour, 77% physical reduction, 7 maximum Endurance Charges, a 21K effective hit pool and 2.5M combined hit-plus-bleed DPS under the PoB’s own config. Chaos resistance is −41% on that sheet."
+       ],
+       [
+        "Tincture",
+        "Keep a <strong>Blood Sap Tincture</strong> up: Maxroll calls it “~30% more damage, equivalent to an additional Support Gem.” Ziz’s is Persevering Blood Sap Tincture of Dissolution (no increased effect roll, so the mana-recoup mastery sustains it)."
+       ],
+       [
+        "Map mods to reroll",
+        "Regex <code>!er,|tun|f ph|on,</code> in the stash highlights maps to reroll: monsters avoid bleed, monsters cannot be stunned (“destroys your clear”), monsters steal charges, extra monster life; never click an Eater altar with −% physical damage reduction (PoB notes and Maxroll)."
+       ],
+       [
+        "Skills",
+        "Boneshatter of Complex Trauma at 20% quality; check the character sheet shows 100% chance to bleed; Leap Slam then Frostblink to move; Forbidden Rite before packs or bosses to prime Endurance Charges."
+       ]
+      ],
+      "rule": "When Boneshatter, your Endurance Charges and the tincture all work, you’re capped on resists and the map isn’t on the reroll list, start low-tier maps.",
+      "checks": [
+       [
+        "cm-link",
+        "Boneshatter linked, 100% bleed chance"
+       ],
+       [
+        "cm-res",
+        "Resists capped (−60% applied)"
+       ],
+       [
+        "cm-tinct",
+        "Blood Sap Tincture active"
+       ],
+       [
+        "cm-regex",
+        "Map-mod regex saved in the stash"
+       ]
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "fastExtra": [
+  [
+   "bf1",
+   "Ground Slam (1–4), then Spectral Throw or Ground Slam (4–12), then <strong>Sunder</strong> at 12 and all the way to the Merciless Lab (Maxroll, PoB notes). Intimidating Cry doubles single-target damage for two attacks: use it on bosses."
+  ],
+  [
+   "bf2",
+   "Movement: Leap Slam then Frostblink “to considerably speed up movement” (Maxroll). Keep Blood and Sand in blood stance."
+  ],
+  [
+   "bf3",
+   "Weapon: a two-handed axe. Woodsplitter at level 13 is a “real powerhouse”. Vendor recipe: Rare Rustic Sash + Blacksmith’s Whetstone + any 2H axe returns that axe with 50–64% increased Physical Damage."
+  ],
+  [
+   "bf4",
+   "Belt and rings: two Iron Rings and a Rustic Sash early (even at Normal rarity); Two-Stone Rings from Act 3."
+  ],
+  [
+   "bf5",
+   "Pick up Resolute Technique early so accuracy is never an issue, and Steadfast with the “Melee hits Fortify” mastery to avoid Fortify Support."
+  ],
+  [
+   "bf6",
+   "Don’t level Forbidden Rite or Cast when Damage Taken past level 1 (the PoB runs them at level 1). Take Unflinching (Cruel Lab) before swapping to Boneshatter."
+  ],
+  [
+   "bf7",
+   "Never click an Eater of Worlds altar with −% physical damage reduction. “The self-damage from Boneshatter will kill you if you do that.”"
+  ]
+ ],
+ "after": [
+  {
+   "id": "labs",
+   "title": "Ascendancy, labs, bandit, pantheon, tree",
+   "html": "\n<h3>Ascendancy order (Ziz’s PoB)</h3>\n<div class=\"table-wrap\"><table><thead><tr><th>Lab</th><th>Notable</th><th>Minor</th><th>Effect (3.29 tree data)</th></tr></thead><tbody><tr><td>Normal (Act 4)</td><td>Unstoppable</td><td>Armour, Movement Speed</td><td>10% increased Movement Speed; cannot be Stunned; Action and Movement Speed can’t be modified below base.</td></tr><tr><td>Cruel (Act 7)</td><td>Unflinching</td><td>Armour, Endurance Charge Duration</td><td>30% chance to gain an Endurance Charge when Hit; 25% chance a gained charge fills you to maximum; 1 charge per second if Hit recently; +1 maximum Endurance Charges.</td></tr><tr><td>Merciless (Act 10)</td><td>Untiring</td><td>Armour, Life Regeneration</td><td>40% increased Life Regeneration rate; 1.5% of physical damage prevented from Hits in the past 10 seconds regenerated as Life per second.</td></tr><tr><td>Eternal (level 75+, early maps)</td><td>Unrelenting</td><td>Armour, Endurance Charge Duration</td><td>1% additional physical and elemental damage reduction per Endurance Charge.</td></tr></tbody></table></div>\n<p>Maxroll: “Unflinching combined with the self-hit of Boneshatter of Complex Trauma ensures your Endurance Charges are always up.” “Untiring is how you sustain the self-hit damage… your physical damage mitigation is 90% this node means you heal more life than you take in damage.” Unrelenting is dropped for “That didn’t happen!” on the Delirious Bloodline tree. <span class=\"tag-330\">3.30</span> No Juggernaut line appears in the notes’ Ascendancy changes.</p>\n<h3>Bandit and pantheon</h3>\n<ul>\n<li><strong>Bandit:</strong> the PoB header says “None”. Maxroll has a Pantheon and Bandits tab, but it isn’t in the page text I could read, so I can’t quote its advice. The Earthshatter page helps Alira (a choice from another source); do the same unless you know better. Check /passives after Kitava, since the count depends on it (Exile Leveling).</li>\n<li><strong>Pantheon:</strong> Soul of Lunaris (major) and Soul of Garukhan (minor), from Ziz’s PoB. Lunaris comes in Act 8 and Garukhan in Act 9. No source gives interim gods.</li>\n</ul>\n<h3>Tree notes</h3>\n<ul>\n<li>Maxroll: look to solve Intelligence, Dexterity and Strength requirements on gear; Proficiency or Hard Knocks are temporary fixes; use Faustus to respec if a gem or gear upgrade leaves you short.</li>\n<li>Maxroll: “Avoid bleed-based nodes until you get to maps, they don’t benefit you as much as hit-based nodes do early on.” Campaign Sunder is hit-based and benefits from Slaughter and Wrecking Ball.</li>\n<li>Maps tree: “Your focus for this tree is getting 100% chance to bleed”, and Spirit of War early for mana. Extra bleed sources: a veiled axe prefix, a jewel suffix (5%), or the Eater glove implicit (PoB notes).</li>\n<li>Jewels: The Light of Meaning (increased physical damage preferred) and a crafted Crimson Jewel (damage over time, faster ailments, life). Watcher’s Eye only for “increased Physical Damage while using Pride”.</li>\n<li>Talismans: Ziz says use a good one early and mid-game, with the cost that they can’t be anointed.</li>\n<li><strong>Delirious Bloodline:</strong> the tankier option. It costs your jewel sockets, so it’s for hardcore or while you lack jewels (Maxroll).</li>\n</ul>"
+  },
+  {
+   "id": "gems",
+   "title": "Gem links by stage (from the PoB)",
+   "html": "\n<p><span class=\"tag-329\">3.29</span> Slot names are the PoB’s. “Level” in the PoB is 20 with 20% quality for almost everything, except Enduring Cry on Kaom’s Sign (10, from the item), Blood Rage on boots (10), Faster Attacks (19), Frostblink (8), Vaal Molten Shell (7), Cast when Damage Taken and Forbidden Rite (both 1). Sources for the endgame gems are in the Act 6 and Act 10 cards.</p>\n<h3>Early Game {1}</h3>\n<div class=\"table-wrap\"><table><thead><tr><th>Slot (as named in the PoB)</th><th>Links</th></tr></thead><tbody><tr><td>Body Armour</td><td>Boneshatter of Complex Trauma – Volatility – Melee Physical Damage – Brutality – Ruthless – Lifetap</td></tr><tr><td>Weapon</td><td>Autoexertion (off) – Battlemage’s Cry – Vulnerability – Ancestral Cry</td></tr><tr><td>Weapon</td><td>Pride</td></tr><tr><td>Boots</td><td>Leap Slam – Faster Attacks – Momentum – Blood Rage</td></tr><tr><td>Helmet</td><td>Cast when Damage Taken – Vaal Molten Shell – Lifetap – More Duration</td></tr><tr><td>Gloves</td><td>Frostblink – Forbidden Rite</td></tr><tr><td>Ring (Kaom’s Sign)</td><td>Enduring Cry (granted, level 10)</td></tr></tbody></table></div>\n<h3>Endgame</h3>\n<div class=\"table-wrap\"><table><thead><tr><th>Slot (as named in the PoB)</th><th>Links</th></tr></thead><tbody><tr><td>Body Armour</td><td>Boneshatter of Complex Trauma – Volatility – Melee Physical Damage – Brutality – Ruthless – Endurance Charge on Melee Stun</td></tr><tr><td>Weapon</td><td>Autoexertion – Battlemage’s Cry – Vulnerability – Ancestral Cry</td></tr><tr><td>Weapon</td><td>Pride</td></tr><tr><td>Boots</td><td>Leap Slam – Faster Attacks – Momentum – Blood Rage</td></tr><tr><td>Helmet</td><td>Cast when Damage Taken – Vaal Molten Shell – Lifetap – More Duration</td></tr><tr><td>Gloves</td><td>Frostblink – Forbidden Rite</td></tr><tr><td>Ring (Kaom’s Sign)</td><td>Enduring Cry</td></tr></tbody></table></div>\n<p class=\"note\">Ziz’s PoB notes: Soul Cores “can imbue a ‘bad’ support onto Boneshatter”, “depending on which supports are available this might be worth using”. The Early Game set also has a Spellslinger – Fireball – Firestorm group that isn’t explained in the notes.</p>\n<h3>Gem sources (Marauder, from Exile Leveling)</h3>\n<div class=\"table-wrap\"><table><thead><tr><th>Gem</th><th>Level</th><th>Source</th></tr></thead><tbody><tr><td>Ground Slam / Ruthless</td><td>1</td><td>Enemy at the Gate (Tarkleigh gives Ground Slam; Nessa sells both)</td></tr><tr><td>Spectral Throw / Chance to Bleed / Volley</td><td>1 / 1 / 4</td><td>Nessa (Enemy at the Gate, Mercy Mission)</td></tr><tr><td>Decoy Totem / Steelskin / Blood and Sand / Frostblink</td><td>4</td><td>Breaking Some Eggs (Nessa sells all four)</td></tr><tr><td>Faster Attacks</td><td>8</td><td>The Caged Brute (Nessa)</td></tr><tr><td>Leap Slam / Intimidating Cry / Vitality / Enduring Cry</td><td>10</td><td>The Caged Brute (Tarkleigh); Nessa sells all four</td></tr><tr><td>Sunder</td><td>12</td><td>The Siren’s Cadence (Nessa)</td></tr><tr><td>Herald of Ash / Seismic Cry / Ancestral Cry</td><td>16</td><td>Intruders in Black (Greust, Act 2); Yeena sells them</td></tr><tr><td>Blood Rage / Forbidden Rite</td><td>16</td><td>Yeena (Blood Rage); Siosa or Lilly Roth (Forbidden Rite)</td></tr><tr><td>Melee Physical Damage / Volatility</td><td>18</td><td>Sharp and Cruel (Silk, Act 2); Yeena sells both</td></tr><tr><td>Endurance Charge on Melee Stun</td><td>18</td><td>Yeena (Act 2 vendor)</td></tr><tr><td>Vulnerability / Pride / Determination</td><td>24</td><td>Lost in Love (Maramoa, Act 3); Clarissa sells them</td></tr><tr><td>Autoexertion / Battlemage’s Cry</td><td>24</td><td>Clarissa (Act 3 vendor)</td></tr><tr><td>Boneshatter</td><td>28</td><td>Clarissa after Sever the Right Hand (Act 3); Siosa; Lilly Roth</td></tr><tr><td>More Duration</td><td>31</td><td>A Fixture of Fate (Siosa, Act 3 Library); Lilly Roth</td></tr><tr><td>Fist of War / Brutality</td><td>38</td><td>The Eternal Nightmare (Dialla, Act 4); Petarus and Vanja</td></tr><tr><td>Cast when Damage Taken</td><td>38</td><td>Petarus and Vanja (Act 4); Lilly Roth</td></tr><tr><td>Lifetap</td><td>8</td><td>The Caged Brute (Nessa)</td></tr><tr><td>Momentum</td><td>1</td><td>Mercy Mission (Nessa)</td></tr><tr><td>Vaal Molten Shell</td><td>7</td><td>Not on any vendor list in the tables; a drop or Vaal Orb result</td></tr></tbody></table></div>"
+  },
+  {
+   "id": "gear",
+   "title": "Endgame uniques, flasks, jewels",
+   "html": "\n<h3>Uniques</h3>\n<div class=\"table-wrap\"><table><thead><tr><th>Item</th><th>Role</th><th>Source for this build</th><th>Notes</th></tr></thead><tbody><tr><td>Kaom’s Sign (Coral Ring)</td><td>Grants Enduring Cry (level 10); +1 maximum Endurance Charge; life and Strength</td><td>Common unique (Maxroll)</td><td>Corrupt every one. Jackpot is “+1 Maximum Endurance Charge” (new in 3.29, per Maxroll’s changelog).</td></tr><tr><td>+2 Endurance Kaom’s Sign</td><td>Endgame ring 1</td><td>Coral Ring ilvl 75+ → Vaal Orb; on a +1 Endurance result use a Tainted Mythic Orb for a chance at +2</td><td>PoB notes: “pick up every Coral Ring of itemlevel 75 and above”; also Kalandra’s Touch “if this is relatively available”.</td></tr><tr><td>Ryslatha’s Coil (Studded Belt)</td><td>Endgame belt: about 40% more damage (Maxroll)</td><td>Drop or trade</td><td>“Your number 1 priority unique.” “Could be hard to get.” Before it, Maxroll suggests a Crystal Belt for Divine Shield’s energy shield.</td></tr><tr><td>Glorious Vanity (Doryani)</td><td>Corrupted Soul tree</td><td>Trade; seed search in PoB</td><td>Optional; look for Bloody Savagery, Ritual of Flesh, Automation Studies.</td></tr><tr><td>The Light of Meaning</td><td>Tree jewel</td><td>Trade</td><td>Increased physical damage or chaos resistance; physical preferred.</td></tr></tbody></table></div>\n<p>Ziz’s PoB notes on corrupted rings, weakest to strongest: regular Kaom’s Sign, Kaom’s Sign with non-endurance corruption, rare ring with bad mods and an endurance corruption, rare ring with good mods and endurance corruption, Kaom’s Sign with endurance corruption, a GG ring with endurance corruption. Corrupt every Kaom’s Sign, even below item level 75.</p>\n<h3>Flasks and tincture (same four in all three sets)</h3>\n<ul>\n<li>Seething Divine Life Flask of Alleviation (instant recovery; immunity to bleeding and Corrupted Blood for 11 seconds)</li>\n<li>Flagellant’s Quicksilver Flask of the Owl (reduced curse effect)</li>\n<li>Flagellant’s Granite Flask of the Armadillo (58% increased Armour)</li>\n<li>Flagellant’s Quartz Flask of the Heron (reduced shock effect). All three Flagellant’s flasks gain 3 charges when you’re Hit.</li>\n<li><strong>Persevering Blood Sap Tincture of Dissolution</strong>: 20% chance to cause Bleeding with melee, 60–90% increased bleed damage, +30% DoT multiplier with melee. “Your Tincture is very important for your damage.” Maxroll: “~30% more damage which is equivalent to an additional Support Gem.”</li>\n</ul>\n<h3>Weapon</h3>\n<p>Maxroll: look for as much average physical damage as possible with at least 16% attack speed: “Your bleed dps doesn’t scale with your attack speed, just your trauma stacks do.” With ~20% attack speed on the Sundering Axe, 7–9 Trauma stacks should come naturally; too much attack speed makes you drop to 1.</p>"
+  },
+  {
+   "id": "endgame",
+   "title": "Bossing, atlas and early money",
+   "html": "\n<h3>Bossing notes</h3>\n<ul>\n<li><span class=\"tag-329\">3.29</span> Maxroll tags “Uber boss viable” and gives no boss-by-boss plan. The guide points to its Atlas and Boss pages.</li>\n<li><strong>Forbidden Rite before a pinnacle or instanced boss</strong> (Maven is Maxroll’s example): it hits you, which triggers Unflinching, so you start with full Endurance Charges. Ziz’s PoB note says the same about Shaper.</li>\n<li><strong>Intimidating Cry</strong> “doubles your single target damage for two attacks” (Maxroll, campaign advice). Autoexertion keeps your warcry going afterwards.</li>\n<li>Don’t stand still on a boss: Maxroll says Trauma “mostly manages itself assuming you’re not literally standing still hitting a boss”. Aim for 7–9 stacks and note it resets at 10.</li>\n<li>Check your sheet: 100% chance to bleed on Boneshatter of Complex Trauma, and 7+ Endurance Charges. “If your charges are up and you didn’t click any altar, try to get some more Armour.”</li>\n<li>Map-mod regex (copy into the stash search after rolling maps): <code>!er,|tun|f ph|on,</code> — highlights maps with 50% avoid bleed, extra monster life, monsters cannot be stunned, charge stealing, and −% physical reduction altars. “Monsters cannot be stunned (EASY TO MISS, DESTROYS YOUR CLEAR).”</li>\n<li>Divine Shield (keystone): “when you have ANY energy shield.” Otherwise don’t take it.</li>\n<li>Wickerman mods are not fully known (PoB notes); strike range and explosions are teased and “should be great for Boneshatter”.</li>\n</ul>\n<h3>Atlas and early currency</h3>\n<p><span class=\"tag-330\">3.30</span> Ziz and Maxroll give <strong>no 3.30 Atlas or money plan</strong>; Maxroll sends you to its general Atlas guide. Everything below is from the notes, applied by us.</p>\n<ul>\n<li><strong>Atlas tree:</strong> <blockquote class=\"quote\">The Atlas Passive Tree has been completely reworked. You now begin at the centre of the tree, and head outwards.<cite>Official 3.30.0 notes</cite></blockquote><span class=\"note\">Total points now 150 (was 138). Many new generic clusters (Magic, Rare and Unique Monsters, Divination Cards, Gold, Maps). There’s no guide build for it yet; check poe.ninja or Maxroll’s Atlas guide after launch.</span></li>\n<li><strong>Threads replace Scarabs.</strong> Shaped Regions give maps free Threads; Beyond monsters “now have an increased chance to drop Tainted Currency”. Delirium Orbs and Beyond are other currency sources the notes improve.</li>\n<li><strong>Kill rares and bosses.</strong> The new currency drop pools make the more Item Rarity, the better the currency. Eldritch Altars are weaker but still give rarity: “10-20% increased Rarity of Items found in this Area.” Never click the −% physical damage reduction altar for this build.</li>\n<li><strong>Early money for this build (our suggestion, no source ranks these):</strong> pick up every Coral Ring ilvl 75+ for Kaom’s Sign; check the market before multimodding an axe (Maxroll prices the multimod at 2 Divine Orbs); keep Alterations and Alchemy for gems.</li>\n<li><strong>Atlas passives:</strong> our suggestion only is to look first at the generic Rare Monster and Maps clusters the notes say were added. No source gives exact nodes.</li>\n</ul>\n<h3>Farming (the 3.30 caveat)</h3>\n<p>This guide has no farming strategy of its own. The changes that hurt Nightmare-map fragment farms (Sacrifice and Mortal Fragments removed or non-functional, no Item Quantity from Shaper, Elder and Conqueror Fragments, Nightmare rarity −40–50%) are quoted on the Earthshatter page’s Endgame section.</p>"
+  },
+  {
+   "id": "switch",
+   "title": "Switching from Earthshatter (or back)",
+   "html": "\n<p>This is the same-class switch, so no respec to a new class. The campaign route, vendors and Sunder gems are shared (the Earthshatter page is the template for the act-by-act route on this page). <strong>The two builds diverge at the Normal Lab in Act 4</strong>, where you pick Unstoppable here and your first Berserker node there.</p>\n<ul>\n<li><strong>Before the Normal Lab:</strong> free to switch. Ziz’s Level 12 and Level 22 trees need only Marauder points plus Resolute Technique.</li>\n<li><strong>After the Normal Lab:</strong> you’d need to refund the ascendancy points. I couldn’t verify a cheap way to do that in 3.30; check the Lab’s respec cost before you commit.</li>\n<li><strong>Leveling gems carry over:</strong> Sunder, Intimidating Cry, Leap Slam, Faster Attacks, Frostblink, Blood Rage, Herald of Ash, Autoexertion. Boneshatter itself, Volatility, Brutality, Lifetap, Endurance Charge on Melee Stun, Forbidden Rite and Cast when Damage Taken are the new buys.</li>\n<li><strong>If you start here and don’t find the transfigured gem:</strong> stay on Sunder, buy the gem, and keep the tank-first tree. Ziz’s build is playable through Sunder to the Merciless Lab by design.</li>\n</ul>"
+  },
+  {
+   "id": "launchday",
+   "title": "Check on launch day",
+   "html": "\n<p>Written 12 November 2026, America/Toronto. Ticks are saved in this browser only.</p>\n<p><button class=\"btn btn-ghost\" type=\"button\" id=\"reset-progress\">Clear this build’s checked steps</button></p>\n<ul class=\"checklist\" data-group=\"launch\">\n<li><label><input type=\"checkbox\" id=\"bl1\"><span>Fates and Grim Fates list: read the full pool (pathofexile.com/covens, poewiki, poedb). Any armour, physical reduction, charge or stun penalty on a boss, or extra self-damage rule, could hurt this build more than Earthshatter.</span></label></li>\n<li><label><input type=\"checkbox\" id=\"bl2\"><span>Maxroll page: is there a real 3.30 version? The current text says “3.29, Updated November 3, 2026”. Also open Ziz’s PoB and video description for a newer note.</span></label></li>\n<li><label><input type=\"checkbox\" id=\"bl3\"><span>A 3.30 PoB: once Path of Building Community ships 3.30 data, re-open Ziz’s PoB and compare the Endgame stats with the numbers on this page.</span></label></li>\n<li><label><input type=\"checkbox\" id=\"bl4\"><span>Launch hour: Friday 13 November 2026, 2:00 PM ET (11:00 AM PT), per the official X post. Check pathofexile.com/covens for delays.</span></label></li>\n<li><label><input type=\"checkbox\" id=\"bl5\"><span>Labs: do the Normal Lab in Act 4 with your Boneshatter in a socket (quality it first). Read the Divine Font options. If you don’t see Complex Trauma, keep the gem and try again at Cruel and Merciless.</span></label></li>\n<li><label><input type=\"checkbox\" id=\"bl6\"><span>Price check Boneshatter of Complex Trauma on trade at about Act 6. If it’s cheap, buy it and skip the lottery.</span></label></li>\n<li><label><input type=\"checkbox\" id=\"bl7\"><span>Gem prices: at Petarus and Vanja check what Fist of War, Brutality and Cast when Damage Taken (level 38) cost. The notes only state level 28–37.</span></label></li>\n<li><label><input type=\"checkbox\" id=\"bl8\"><span>Soul Cores: check whether any “bad” support you can imbue onto Boneshatter is worth using.</span></label></li>\n<li><label><input type=\"checkbox\" id=\"bl9\"><span>Bandit and Pantheon: see the Ascendancy section. Take Soul of Lunaris after the Act 8 sisters and Soul of Garukhan in Act 9.</span></label></li>\n<li><label><input type=\"checkbox\" id=\"bl10\"><span>After Kitava: swap to Boneshatter only with Unflinching (Cruel Lab) or Inexorable on the tree. Link Determination or Pride. Recap resists for −60%. Save the map regex.</span></label></li>\n<li><label><input type=\"checkbox\" id=\"bl11\"><span>Weapon: look at the trade price of a finished Sundering Axe before you recombine one.</span></label></li>\n<li><label><input type=\"checkbox\" id=\"bl12\"><span>Kaom’s Sign: pick up every Coral Ring ilvl 75+ and every Kaom’s Sign; corrupt them. Keep the Tainted Mythic Orb for a +1 Endurance result.</span></label></li>\n</ul>"
+  },
+  {
+   "id": "gaps",
+   "title": "Gaps: what this page can’t tell you",
+   "html": "\n<ul>\n<li><strong>No 3.30 text for the guide.</strong> The Maxroll guide is 3.29 (updated 3 November 2026; newest changelog 21 July says “No changes required”). Maxroll’s tree widgets are labelled 3.28, and the PoB’s tree data is 3.29.</li>\n<li><strong>Lab Font behaviour in 3.30.</strong> The PoE Wiki’s Divine Font numbers are the best source I found; I could not confirm they are unchanged for 3.30.</li>\n<li><strong>Price of Boneshatter of Complex Trauma</strong> and of Ryslatha’s Coil at league start: unknown. Maxroll says the Coil “could be hard to get”.</li>\n<li><strong>Bandit:</strong> the PoB says “None”; Maxroll’s Pantheon and Bandits tab wasn’t readable.</li>\n<li><strong>Vaal Molten Shell source:</strong> not on a vendor list in Exile Leveling’s tables.</li>\n<li><strong>No 3.30 Atlas plan</strong> from Ziz or Maxroll.</li>\n<li><strong>Recombinator numbers</strong> in 3.30 (Ziz also says they’re unknown).</li>\n<li><strong>Tainted Mythic Orb</strong> 3.30 behaviour and price.</li>\n<li><strong>Fates pool:</strong> not public yet.</li>\n<li><strong>No head-to-head DPS number.</strong> The two PoBs were built under different configs and the Earthshatter PoB’s stored DPS isn’t reconciled with its guide text.</li>\n<li><strong>Tyty list</strong> is one creator’s opinion, 10 November.</li>\n</ul>"
+  },
+  {
+   "id": "sources",
+   "title": "Sources",
+   "html": "<div class=\"sources\"><a class=\"source-card\" href=\"https://maxroll.gg/poe/build-guides/boneshatter-juggernaut-league-starter\" target=\"_blank\" rel=\"noopener\"><strong>Maxroll — Boneshatter Juggernaut League Starter</strong><span>Zizaran · 3.29 · updated 3 Nov 2026</span></a><a class=\"source-card\" href=\"https://pobb.in/qRFk_VlQJyRx\" target=\"_blank\" rel=\"noopener\"><strong>Zizaran’s PoB (12 tree loadouts, 3 item sets, 3.30 notes)</strong><span>pobb.in</span></a><a class=\"source-card\" href=\"https://www.pathofexile.com/forum/view-thread/4013680\" target=\"_blank\" rel=\"noopener\"><strong>Official 3.30.0 patch notes</strong><span>pathofexile.com · 10 Nov 2026</span></a><a class=\"source-card\" href=\"https://www.pathofexile.com/forum/view-thread/4013898\" target=\"_blank\" rel=\"noopener\"><strong>New and Changed Gems in 3.30</strong><span>pathofexile.com · 10 Nov 2026</span></a><a class=\"source-card\" href=\"https://www.poewiki.net/index.php?title=Divine_Font\" target=\"_blank\" rel=\"noopener\"><strong>PoE Wiki — Divine Font</strong><span>How transfigured gems are obtained; craft counts per lab</span></a><a class=\"source-card\" href=\"https://x.com/Tytykiller_/status/2120307205190869499\" target=\"_blank\" rel=\"noopener\"><strong>Tytykiller — 3.30 tier list</strong><span>X · 10 Nov 2026 · #13 Boneshatter Jugg or Glad</span></a><a class=\"source-card\" href=\"https://poe.ninja/poe1/builds/allflame\" target=\"_blank\" rel=\"noopener\"><strong>poe.ninja Allflame builds</strong><span>3.29 snapshot, 10 Nov 2026</span></a><a class=\"source-card\" href=\"https://github.com/HeartofPhos/exile-leveling\" target=\"_blank\" rel=\"noopener\"><strong>Exile Leveling route + gem tables (3.29)</strong><span>GitHub</span></a><a class=\"source-card\" href=\"https://poe.re/vendor\" target=\"_blank\" rel=\"noopener\"><strong>poe.re vendor regex</strong><span>OutputString.ts</span></a><a class=\"source-card\" href=\"/builds/earthshatter-berserker\" target=\"_blank\" rel=\"noopener\"><strong>Earthshatter Berserker page (main)</strong><span>Campaign route template</span></a></div>"
+  }
+ ]
+}

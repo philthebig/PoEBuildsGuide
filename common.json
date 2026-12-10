@@ -1,0 +1,40 @@
+{
+ "site": {
+  "title": "GreySky’s PoE 3.30 build guides",
+  "kicker": "GreySky · Covens of Umbra"
+ },
+ "launch": {
+  "id": "launch",
+  "title": "Launch timing",
+  "html": "<div class=\"callout info launch-confirmed\"><p class=\"lead\">Confirmed: Fri Nov 13, 2026, 2:00 PM ET (11:00 AM PT)</p><p>Official source: the verified <a href=\"https://x.com/pathofexile/status/2117006675354009627\" target=\"_blank\" rel=\"noopener\">@pathofexile post on X (1 Nov 2026)</a>, “🩸 Play on PC and consoles - November 13 11:00 AM PST.” 11:00 a.m. PST is 2:00 p.m. EST (America/Toronto) and 19:00 UTC.</p></div>\n<dl class=\"props\">\n<dt>Launch</dt>\n<dd>Friday, 13 November 2026, <strong>2:00 PM ET</strong> (11:00 AM PT), free on PC and consoles</dd>\n<dt>Source</dt>\n<dd><a href=\"https://x.com/pathofexile/status/2117006675354009627\" target=\"_blank\" rel=\"noopener\">x.com/pathofexile/status/2117006675354009627</a> (official GGG account)</dd>\n<dt>Also check</dt>\n<dd><a href=\"https://www.pathofexile.com/covens\" target=\"_blank\" rel=\"noopener\">pathofexile.com/covens</a> countdown and the news forum on the day, in case of a delay</dd>\n</dl>\n<p class=\"note\">The forum news posts (timeline, teaser, ExileCon recap, FAQ) give only “November 13 (PST).” The hour comes from GGG’s own X post. It also matches the countdown on the official Covens page, as reported by Output Lag on 8 November 2026. Checked 11 November 2026, about 8:45 a.m. America/Toronto.</p>"
+ },
+ "resist": {
+  "html": "<p class=\"lead\">Story resist penalties</p><p>Completing Act 5 applies −30% to all resistances, chaos included. Completing Act 10 applies another −30%, for −60% total in maps (poewiki Resistance). The Kitava fights themselves happen before each penalty, so go in capped and recap afterwards, toward 75% elemental.</p>"
+ },
+ "fast": [
+  [
+   "f1",
+   "Use the act walkthrough on this page (or a leveling overlay). <a href=\"https://heartofphos.github.io/exile-leveling/\" target=\"_blank\" rel=\"noopener\">Exile Leveling</a> is the route source if you want it on a second display."
+  ],
+  [
+   "f2",
+   "Move faster early: a Quicksilver Flask, your build’s movement skill, and movement-speed boots as soon as you can."
+  ],
+  [
+   "f3",
+   "Generate vendor regex at <a href=\"https://poe.re/\" target=\"_blank\" rel=\"noopener\">poe.re</a>, or use the build’s strings in the Leveling section."
+  ],
+  [
+   "f4",
+   "Only do quests that give rewards. Follow the act route; skip the rest."
+  ],
+  [
+   "f5",
+   "Recap elemental resistances after you complete Act 5 and again after Act 10 (−30% each, chaos included). The Kitava fights still have only the earlier penalty."
+  ],
+  [
+   "f6",
+   "Run each lab once Izaro feels easy. The route places Normal in Act 4, Cruel in Act 7, and Merciless in Act 10."
+  ]
+ ]
+}

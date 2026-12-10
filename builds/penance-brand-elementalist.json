@@ -1,0 +1,2210 @@
+{
+ "slug": "penance-brand-elementalist",
+ "name": "Penance Brand Ignite Elementalist",
+ "class": "Witch",
+ "ascendancy": "Elementalist",
+ "status": "Alternative",
+ "statusNote": "Phil’s main since 12 Nov 2026 is Earthshatter Berserker. This is the alternative if he wants a higher Uber ceiling later. 3.30 audit: green, about 85%.",
+ "featured": false,
+ "order": 3,
+ "storageKey": "poe-pb-elem-330",
+ "pob": "https://pobb.in/CIOiseTzGrbX",
+ "summary": "Ignite DoT caster from animeprincess’s guide. Freezing Pulse, then Firestorm, then Penance Brand in Act 10. Budget mapper on Day 1, with a documented path through Headhunter to DoT cap (36M) for Ubers.",
+ "guideCredit": "animeprincess (Mobalytics, 3.29)",
+ "hero": {
+  "eyebrow": "Path of Exile 1 · League start reference · Alternative build",
+  "title": "Penance Brand Ignite Elementalist: 3.30 launch guide",
+  "lede": "The alternative guide for GreySky (your main since 12 November 2026 is Earthshatter Berserker; the backup is Boneshatter Juggernaut): softcore, limited playtime, one character that should go all the way to Ubers, with a higher Uber ceiling than Earthshatter. All build data comes from animeprincess’s 3.29 guide and its 7 PoBs, checked against the official 3.30.0 notes. Audit: green, about 85% confidence; the golem nerf costs about 1.5–2.3% DPS.",
+  "pills": [
+   "Softcore trade",
+   "Witch → Elementalist",
+   "3.29 guide · checked vs 3.30.0",
+   "Launch Fri 13 Nov · 2:00 PM ET"
+  ]
+ },
+ "callouts": [
+  {
+   "kind": "warn",
+   "title": "This is a 3.29 guide checked against the 3.30.0 notes",
+   "html": "The Mobalytics guide is still titled “[3.29]” (last updated 11 November 2026, 5:12 a.m. America/Toronto), and no 3.30 PoB exists yet. Everything build-specific here is the 3.29 guide plus our check against the <a href=\"https://www.pathofexile.com/forum/view-thread/4013680\">official 3.30.0 notes</a> (no 3.30.0a hotfix had been posted as of about 7:50 a.m. America/Toronto, 11 November 2026). If the author posts a 3.30 version, use it over this page."
+  }
+ ],
+ "before": [
+  {
+   "id": "start",
+   "title": "How to use this guide",
+   "html": "\n<p>This is a working reference for league start and the first weeks of mapping. It doesn’t replace the guide or Path of Building. Build data comes from animeprincess’s Mobalytics guide <a href=\"https://mobalytics.gg/poe/builds/penance-brand-ignite-elementalist-league-starter\" target=\"_blank\" rel=\"noopener\">[3.29] Penance Brand Ignite Elementalist Leaguestarter and Endgame</a>. That page was last updated 11 November 2026 at 5:12 a.m. America/Toronto and is still titled 3.29. Its 7 linked PoBs were decoded and checked against the <a href=\"https://www.pathofexile.com/forum/view-thread/4013680\" target=\"_blank\" rel=\"noopener\">official 3.30.0 patch notes</a>.</p>\n<p><span class=\"tag-329\">3.29</span> marks guide or PoB material. <span class=\"tag-330\">3.30</span> marks lines quoted from the official notes. If the guide doesn’t say something (slot choice while leveling, exact lab level, prices), this page says so instead of guessing.</p>\n<p>Where the walkthrough says “our suggestion,” the guide doesn’t say it. Gem quest and vendor sources for a Witch come from the <a href=\"https://github.com/HeartofPhos/exile-leveling\" target=\"_blank\" rel=\"noopener\">Exile Leveling</a> quest tables (3.29 data). Checkboxes are saved in this browser only, separately for each build.</p>\n<p class=\"copy-row\"><span>Day-1 PoB:</span><code>https://pobb.in/CIOiseTzGrbX</code><button class=\"btn btn-gold\" type=\"button\" data-copy=\"https://pobb.in/CIOiseTzGrbX\">Copy link</button><a class=\"btn\" href=\"https://pobb.in/CIOiseTzGrbX\" target=\"_blank\" rel=\"noopener\">Open</a></p>"
+  },
+  {
+   "id": "why",
+   "title": "Why Penance Brand Elementalist",
+   "html": "\n<p>Your profile: softcore, limited playtime, about 2k hours. You want one character that is strong “all the way.” It should do most if not all content, Ubers included, not cap out at comfortable 2-stone. You played Winter Orb (Witch) last league and liked it. Toxic Rain Pathfinder was rejected for that reason and is kept as an <a href=\"/builds/toxic-rain-pathfinder\">archived build</a>.</p>\n<div class=\"verdict\"><span class=\"verdict-dot\"></span><div><p class=\"verdict-title\">3.30 audit: GREEN, about 85% confidence</p><p>The build enters 3.30 effectively unchanged. The only notes lines that touch it are the Elementalist golem-aura nerfs. Re-running the guide’s PoBs with those values gives −1.5% to −2.3% DPS, about −3.5% to −4% energy shield, and about −2% armour. Audit finished 11 November 2026, about 7:50 a.m. America/Toronto.</p></div></div>\n<h3>What the guide promises</h3>\n<p><span class=\"tag-329\">3.29</span> In the guide’s words: affordable, durable, smooth campaign progression, great mapping via Ignite Proliferation, easy unique gearing, and strong endgame upgrade paths. It also lists a screenwide explode with Obliteration and Lost Unity, and “Average early boss damage (good enough for 4 stones).” The budget version handles normal endgame. The Uber ceiling comes from the high-budget path: Headhunter, clusters, and Grace of the Goddess (an Uber Maven drop). The guide’s DoT-cap variant shows 36M Penance Brand DPS, with 3,073 life, 2,730 ES, 44,388 armour, 78% block, and 899K simulated EHP.</p>\n<h3>The only 3.30 lines that touch it</h3>\n<blockquote class=\"quote\">Summon Flame Golem: Golems now grant 15% increased Area of Effect (previously 20%), and Golems now grant 15-24% increased Damage at gem levels 1-20 (previously 20-29%). Summon Lightning Golem: Golems now grant 8% increased Attack and Cast Speed (previously 10%). Summon Stone Golem: Golems now grant 16% increased Defences (previously 20%).<cite>Official 3.30.0 notes, Skill Gem Changes</cite></blockquote>\n<p>PoB re-run (headless Path of Building, 3.29 data with only the golem tables patched to these 3.30 values; combined DPS):</p>\n<div class=\"table-wrap\"><table><thead><tr><th>PoB</th><th>3.29</th><th>3.30 golems</th><th>Change</th></tr></thead><tbody><tr><td><a href=\"https://pobb.in/CIOiseTzGrbX\" target=\"_blank\" rel=\"noopener\">Day 1 pre-Hive</a></td><td>2.263M</td><td>2.226M</td><td>−1.6%</td></tr><tr><td><a href=\"https://pobb.in/EJYQ350oaWgQ\" target=\"_blank\" rel=\"noopener\">Day 2 Hive</a></td><td>3.305M</td><td>3.255M</td><td>−1.5%</td></tr><tr><td><a href=\"https://pobb.in/yBPekXqhOUit\" target=\"_blank\" rel=\"noopener\">Day 3 Clusters</a></td><td>12.29M</td><td>12.06M</td><td>−1.8%</td></tr><tr><td><a href=\"https://pobb.in/YVI9BW4DZRoX\" target=\"_blank\" rel=\"noopener\">Day 4 Headhunter</a></td><td>13.55M</td><td>13.32M</td><td>−1.7%</td></tr><tr><td><a href=\"https://pobb.in/8JX9SSSojYXl\" target=\"_blank\" rel=\"noopener\">Day 5 Double clusters</a></td><td>21.77M</td><td>21.33M</td><td>−2.0%</td></tr><tr><td><a href=\"https://pobb.in/7w6PsIVeeguZ\" target=\"_blank\" rel=\"noopener\">DoT cap</a></td><td>38.50M</td><td>38.38M</td><td>−0.3%</td></tr><tr><td><a href=\"https://pobb.in/qTObtBs2iZdo\" target=\"_blank\" rel=\"noopener\">Level 100</a></td><td>36.89M</td><td>36.06M</td><td>−2.3%</td></tr></tbody></table></div>\n<p class=\"note\">These are our recalculations, not official or guide numbers. The Elegant Hubris lookup was missing in the headless run, so expect about 1–2% noise. The campaign isn’t modelled; golems arrive in Act 4.</p>\n<p><strong>No mention anywhere in the notes:</strong> Penance Brand, any brand mechanic, ignite, burning, Burning Damage, Combustion, Ignite Proliferation, Cruelty, Inspiration, Spellblade, Immolate, Flammability, Hex Bloom, any Herald, Chaos Golem, Elemental Overload, Mind Over Matter, Liege of the Primordial, Shaper of Storms, Shaper of Flames (outside Ruthless), Mastermind of Discord, or any unique the guide uses. There is no passive-tree change section, and no monster ignite, regen, or ailment-immunity change.</p>\n<h3>Risks</h3>\n<ul>\n<li><strong>Fates and Grim Fates:</strong> the full modifier pool isn’t public. Nothing found targets DoT, ignite, or brands, or adds regen or ailment immunity, but this can’t be ruled out until launch.</li>\n<li><strong>Explosion bug fix:</strong> <blockquote class=\"quote\">Fixed a bug where some explosion effects could explode the same corpse multiple times.<cite>Official 3.30.0 notes</cite></blockquote> If Obliteration or Lost Unity clear relied on this, clear could be a little worse. It wasn’t verified, and bossing is unaffected.</li>\n<li><strong>Still a 3.29 guide:</strong> the author may change the tree after testing. No 3.30 PoB exists yet.</li>\n<li><strong>Economy:</strong> Headhunter, Grace of the Goddess, and Venarius’ Astrolabe prices are 3.29-era. 3.30 changes Orb of Chance (much rarer, but far better at making uniques), so unique prices may shift.</li>\n</ul>\n<p>Your main is now Earthshatter Berserker (chosen 12 November 2026 for a smoother first night, since most of your playtime is launch night and the days after). This page is the alternative: switch if you keep playing and want the higher Uber ceiling, or if Earthshatter goes red on launch day.</p>"
+  },
+  {
+   "id": "changes",
+   "title": "What 3.30 changed around this build",
+   "html": "\n<p>Everything below is quoted from the official 3.30.0 notes. Ruthless-only lines (for example Shaper of Flames “Hits always Ignite”) do <em>not</em> apply to softcore trade.</p>\n<h3>Gem vendor prices (campaign)</h3>\n<blockquote class=\"quote\">Skill Gems with a starting level requirement between level 28 and level 33 now sell for an Orb of Alteration (previously an Orb of Chance).<cite>Official 3.30.0 notes</cite></blockquote>\n<blockquote class=\"quote\">Skill Gems with a starting level requirement between level 34 and level 37 now sell for an Orb of Alchemy (previously an Orb of Chance).<cite>Official 3.30.0 notes</cite></blockquote>\n<p>That covers Firestorm, Penance Brand, and Raise Spectre (level 28), Inspiration and Swiftbrand (31), and all four golems (34).</p>\n<h3>Gear-adjacent</h3>\n<p>Opal Ring and Stygian Vise rare bases are now item-tier gated drops. Polaric Devastation (an Opal Ring unique) isn’t affected by that line. Apothecary’s Gloves got a damage-over-time multiplier implicit buff to +14–18% (a mild optional upgrade the guide doesn’t mention). The Orb of Binding was removed. Many fractured-item sources were removed.</p>\n<h3>Pantheon upgrades</h3>\n<p>Divine Vessels are now map currency that applies a Deified enchantment. The old Map Device fragment method from 3.29 guides is gone.</p>"
+  },
+  {
+   "id": "stages",
+   "title": "Progression stages",
+   "html": "\n<p><span class=\"tag-329\">3.29</span> These are the guide’s 7 PoBs in order. The DPS column is our 3.30-golem recalculation (see Why). <strong>The guide gives no chaos or divine prices for any stage</strong>, and 3.29 prices won’t carry over to a fresh league. The budget column uses the guide’s own words instead of numbers.</p>\n<div class=\"table-wrap\"><table><thead><tr><th>Stage</th><th>Char level in PoB</th><th>What changes</th><th>DPS (3.30 golems)</th><th>Budget, per the guide</th></tr></thead><tbody><tr><td><a href=\"https://pobb.in/CIOiseTzGrbX\" target=\"_blank\" rel=\"noopener\">Day 1 — Pre-Hive</a></td><td>94</td><td>Obliteration wand (Rebuke of the Vaal on swap for Spellblade), Aegis Aurora, Polaric Devastation, Mark of Submission, Rumi’s Concoction, The Light of Meaning, The Red Nightmare. Penance Brand 6-link in a rare Saint’s Hauberk.</td><td>2.23M</td><td>Budget. The guide calls these its “inexpensive transitional” and budget options.</td></tr><tr><td><a href=\"https://pobb.in/EJYQ350oaWgQ\" target=\"_blank\" rel=\"noopener\">Day 2 — Hive</a></td><td>94</td><td>Lost Unity replaces Mark of Submission and grants Herald of the Hive (level 30).</td><td>3.26M</td><td>Lost Unity is “primarily intended for the high-investment version.”</td></tr><tr><td><a href=\"https://pobb.in/yBPekXqhOUit\" target=\"_blank\" rel=\"noopener\">Day 3 — Clusters + Timeless</a></td><td>94</td><td>Penance Brand moves to the helmet. Large and medium cluster jewels, Elegant Hubris, Grace of the Goddess.</td><td>12.06M</td><td>High. Grace drops from Uber Maven: “you should not expect to obtain one on day one—and potentially not even on day two.”</td></tr><tr><td><a href=\"https://pobb.in/YVI9BW4DZRoX\" target=\"_blank\" rel=\"noopener\">Day 4 — Headhunter</a></td><td>99</td><td>Headhunter, Archdemon Crown helmet, Citrine amulet, Cinderswallow Urn, Oriath’s End, Wine of the Prophet. The weapon in this PoB is Obliteration again.</td><td>13.32M</td><td>High (Headhunter).</td></tr><tr><td><a href=\"https://pobb.in/8JX9SSSojYXl\" target=\"_blank\" rel=\"noopener\">Day 5 — Double clusters</a></td><td>99</td><td>A second cluster setup, Stormshroud, Grace of the Goddess, Headhunter.</td><td>21.33M</td><td>High.</td></tr><tr><td><a href=\"https://pobb.in/7w6PsIVeeguZ\" target=\"_blank\" rel=\"noopener\">DoT cap</a></td><td>99</td><td>Venarius’ Astrolabe, Grace of the Goddess, Headhunter. The guide’s card shows 36M Penance Brand DPS.</td><td>38.38M</td><td>Very high.</td></tr><tr><td><a href=\"https://pobb.in/qTObtBs2iZdo\" target=\"_blank\" rel=\"noopener\">Level 100 (author’s character)</a></td><td>100</td><td>Foulborn Headhunter, Maloney’s Mechanism (swap), spectres.</td><td>36.06M</td><td>Very high.</td></tr></tbody></table></div>\n<p>The guide also has eight Mobalytics variant tabs, each with its own tree and gems: Act 1–3 (up to the Firestorm swap), Normal Lab, Cruel Lab, Merc Lab, Penance Brand Swap, Penance Brand Herald of the Hive, High Budget Endgame, and DoT cap. The leveling trees are only in those tabs (use “Copy Code” on Mobalytics). They couldn’t be extracted for this page.</p>\n<p>The guide’s video updates: league-starter guide, Infinite Explosions, Archdemon Helmet crafting, High Budget with Headhunter, DoT cap 38M+ with Venarius’ Astrolabe, and Explode Body Armour crafting. They’re linked from the Mobalytics page.</p>"
+  }
+ ],
+ "leveling": {
+  "introHtml": "<p id=\"checkpoints\"><span class=\"tag-329\">3.29 guide</span> Play this act by act on a second monitor. Tick a line when you finish it; ticks are saved in this browser under this build only. Use <strong>I’m in Act</strong> to jump to and highlight your current act. Completed acts collapse on their own. Gear checkpoints (buy, leave) sit inside Acts 3, 5, 8, and 10, and the early-maps card is at the end of Act 10.</p>\n<p>Gem progression follows the guide’s “Act 1–3” and “Normal Lab” variants: Freezing Pulse, then Firestorm (Gravicius, Act 3), then golems after Normal Lab, Anger and Steelskin–CwDT in Act 6, and Penance Brand in Act 10. Each gem’s Witch quest or vendor source and level come from Exile Leveling’s quest and gem tables. Zone order and quest hand-ins follow the Exile Leveling league-start route (Alira). <strong>The guide doesn’t say which item each campaign link goes in.</strong> Cards say “Main links (your best-linked item)” until the Day-1 PoB’s endgame slots apply.</p>\n<p><span class=\"tag-330\">3.30</span> The official notes don’t rewrite the campaign zone order, but they add Covens and Fates. Do rites, commit a Fate, and empower the area boss before you kill it. Expect extra bosses in some areas.</p>\n<p>Socket colours: red = strength, green = dexterity, blue = intelligence. Each gem’s attribute comes from Exile Leveling’s gem table.</p>\n<div class=\"callout info\"><p class=\"lead\">Anti over-leveling</p><p>Stay on the route. Don’t farm extra zones for experience or loot. One pass through the campaign.</p></div>",
+  "regex": {
+   "note": "The first string is copied exactly from the guide (“Act 1 Vendor Regex”). The link strings were generated with the open-source <a href=\"https://poe.re/vendor\" target=\"_blank\" rel=\"noopener\">poe.re</a> generator code (<span class=\"mono\" style=\"border:0;background:none;padding:0\">OutputString.ts</span>), run locally with the matching options. Per that code, “me Sh” is a +1 fire spell gem wand, “singe” is +1 cold, and “s:.+sc” is any sceptre. The guide’s extra “Earn” fragment isn’t generated by current poe.re; its meaning is unverified.",
+   "rows": [
+    [
+     "Guide Act 1 (MS boots, +1 fire/cold wands, sceptres)",
+     "\"Runn|rint|me Sh|singe|Earn|s:.+sc\""
+    ],
+    [
+     "3-link B-B-G or B-B-B + MS boots",
+     "b-b-g|b-[bg]-b|g-b-b|Runn|rint"
+    ],
+    [
+     "3-link B-B-R or B-B-B (Firestorm)",
+     "b-b-r|b-[br]-b|r-b-b"
+    ],
+    [
+     "4-link 3 blue 1 green (Freezing Pulse)",
+     "ts:.+(?=(\\S*g){1})(\\S*b){3}"
+    ],
+    [
+     "4-link 3 blue 1 red (Firestorm)",
+     "ts:.+(?=(\\S*r){1})(\\S*b){3}"
+    ],
+    [
+     "5-link 4 blue 1 red (Penance Brand)",
+     "ts:.+(?=(\\S*r){1})(\\S*b){4}"
+    ],
+    [
+     "Any 4-link",
+     "-\\w-.-"
+    ],
+    [
+     "MS boots 10% or 15%",
+     "Runn|rint"
+    ]
+   ]
+  },
+  "acts": [
+   {
+    "n": 1,
+    "title": "Lioneye’s Watch",
+    "meta": "Freezing Pulse · added damage before Brutus",
+    "intro": "Witch start. Pick up the Act 1 vendor regex below. Use the guide’s <a href=\"https://www.pathofexile.com/account/view-profile/xsnowingx-1952/item-filters\" target=\"_blank\" rel=\"noopener\">AP Leveling Spellcaster filter</a>. Wands and sceptres are your weapons; Shield Charge needs a shield.",
+    "blocks": [
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a1s1",
+        "n": 1,
+        "text": "Twilight Strand: kill Hillock. Enter Lioneye’s Watch."
+       },
+       {
+        "id": "a1s2",
+        "n": 2,
+        "text": "Hand in Enemy at the Gate to Tarkleigh — take <strong>Freezing Pulse</strong>. Buy <strong>Arcane Surge</strong> from Nessa (it is on her list for Witch after this quest)."
+       }
+      ]
+     },
+     {
+      "type": "setup",
+      "kicker": "after Enemy at the Gate",
+      "cards": [
+       {
+        "slot": "Main links (your best-linked item)",
+        "nlink": "1–2 socket",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Freezing Pulse",
+          "color": "b",
+          "new": true
+         }
+        ]
+       },
+       {
+        "slot": "Spare socket (for later)",
+        "nlink": "Unlinked",
+        "unlinked": true,
+        "gems": [
+         {
+          "name": "Arcane Surge (keep low level)",
+          "color": "b",
+          "new": true
+         }
+        ]
+       }
+      ],
+      "note": "Arcane Surge pairs with Frostblink after Breaking Some Eggs. The guide says to leave Arcane Surge at a low level: right-click it to disable level-ups. The guide calls Elemental Proliferation “the free support you start with.” If you don’t have it, it’s the Mercy Mission reward a few steps later."
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a1s3",
+        "n": 3,
+        "text": "The Coast (take waypoint) → Mud Flats (3 Glyphs; rhoa nests usually form a triangle) → Submerged Passage."
+       },
+       {
+        "id": "a1s4",
+        "n": 4,
+        "text": "Waypoint back to The Coast → Tidal Island: kill Hailrake, take the Medicine Chest (Exile Leveling recommended level: 4). Logout."
+       },
+       {
+        "id": "a1s5",
+        "n": 5,
+        "text": "Hand in Breaking Some Eggs. Take <strong>Frost Bomb</strong> (Flame Wall is also offered) and the second reward, <strong>Frostblink</strong>. From Nessa, buy <strong>Holy Flame Totem</strong> and <strong>Shield Charge</strong>, plus <strong>Flame Wall</strong> if you want it. Hand in Mercy Mission and take <strong>Elemental Proliferation</strong> if you don’t already have it."
+       }
+      ]
+     },
+     {
+      "type": "setup",
+      "kicker": "after Breaking Some Eggs and Mercy Mission",
+      "cards": [
+       {
+        "slot": "Main links (your best-linked item)",
+        "nlink": "2-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Freezing Pulse",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Elemental Proliferation",
+          "color": "b",
+          "new": true
+         }
+        ]
+       },
+       {
+        "slot": "Frostblink (any 2-link)",
+        "nlink": "2-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Frostblink",
+          "color": "b",
+          "new": true
+         },
+         {
+          "name": "Arcane Surge (keep low level)",
+          "color": "b",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Shield",
+        "nlink": "1 socket",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Shield Charge",
+          "color": "r",
+          "new": true
+         }
+        ]
+       },
+       {
+        "slot": "Any sockets",
+        "nlink": "Unlinked",
+        "unlinked": true,
+        "gems": [
+         {
+          "name": "Holy Flame Totem",
+          "color": "r",
+          "new": true
+         },
+         {
+          "name": "Frost Bomb",
+          "color": "b",
+          "new": true
+         },
+         {
+          "name": "Flame Wall (optional)",
+          "color": "b",
+          "new": true
+         }
+        ]
+       }
+      ],
+      "note": "Guide notes: Holy Flame Totem is “great damage,” it tanks boss hits, and its consecrated ground heals you. Flame Wall: cast it under a pack and shoot Freezing Pulse through it. It’s optional and can be dropped at any time. Frost Bomb is “good boss damage.” Shield Charge needs a shield equipped."
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a1s6",
+        "n": 6,
+        "text": "Waypoint Submerged Passage → Flooded Depths (right of the bridge): kill the Dweller of the Deep. Take the boat back."
+       },
+       {
+        "id": "a1s7",
+        "n": 7,
+        "text": "The Ledge → The Climb → Lower Prison. Waypoint to Lioneye’s Watch."
+       },
+       {
+        "id": "a1s8",
+        "n": 8,
+        "text": "Hand in The Dweller of the Deep (Skill Book). Hand in The Caged Brute to Nessa (support rewards): take <strong>Added Lightning Damage</strong>, then buy <strong>Added Cold Damage</strong> and <strong>Faster Attacks</strong> from her (all level 8). Combustion is on the same list; buy it now or later, because Firestorm needs it in Act 3."
+       }
+      ]
+     },
+     {
+      "type": "setup",
+      "kicker": "before Brutus: the big one",
+      "cards": [
+       {
+        "slot": "Main links (your best-linked item)",
+        "nlink": "4-link (3-link: drop Elemental Proliferation)",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Freezing Pulse",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Elemental Proliferation",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Added Lightning Damage",
+          "color": "b",
+          "new": true
+         },
+         {
+          "name": "Added Cold Damage",
+          "color": "g",
+          "new": true
+         }
+        ]
+       },
+       {
+        "slot": "Shield",
+        "nlink": "2-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Shield Charge",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Faster Attacks",
+          "color": "g",
+          "new": true
+         }
+        ]
+       },
+       {
+        "slot": "Frostblink (any 2-link)",
+        "nlink": "2-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Frostblink",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Arcane Surge (keep low level)",
+          "color": "b",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Any sockets",
+        "nlink": "Unlinked",
+        "unlinked": true,
+        "gems": [
+         {
+          "name": "Holy Flame Totem",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Frost Bomb",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Flame Wall (optional)",
+          "color": "b",
+          "new": false
+         }
+        ]
+       }
+      ],
+      "note": "Guide: “added lightning damage, and added cold damage are ABSOLUTELY MASSIVE power increases. you should be putting these on before the brutus boss fight, if possible. this is the most important thing to do in this act.” The guide’s second variant says to replace Elemental Proliferation with the two added-damage supports if possible. Momentum (Shield Charge – Faster Attacks – Momentum) is optional. The guide gets it by making a level-1 Ranger and killing Hillock. Siosa also sells it in Act 3."
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a1s9",
+        "n": 9,
+        "text": "Waypoint Lower Prison. Complete the Lab trial (usually north-east). Enter Upper Prison."
+       },
+       {
+        "id": "a1o1",
+        "text": "Optional: Chemist’s Strongbox (often a Quicksilver). Vendor recipe: Quicksilver + Orb of Augmentation + boots for movement-speed boots.",
+        "optional": true
+       },
+       {
+        "id": "a1s10",
+        "n": 10,
+        "text": "Kill Brutus (Exile Leveling recommended level: 8). Logout."
+       },
+       {
+        "id": "a1s11",
+        "n": 11,
+        "text": "Hand in The Caged Brute to Tarkleigh. Take <strong>Clarity</strong> (requires level 10)."
+       }
+      ]
+     },
+     {
+      "type": "setup",
+      "kicker": "after The Caged Brute (Tarkleigh)",
+      "cards": [
+       {
+        "slot": "Main links (your best-linked item)",
+        "nlink": "3–4 link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Freezing Pulse",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Elemental Proliferation",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Added Lightning Damage",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Added Cold Damage",
+          "color": "g",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Shield",
+        "nlink": "2-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Shield Charge",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Faster Attacks",
+          "color": "g",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Frostblink (any 2-link)",
+        "nlink": "2-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Frostblink",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Arcane Surge (keep low level)",
+          "color": "b",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Any sockets",
+        "nlink": "Unlinked",
+        "unlinked": true,
+        "gems": [
+         {
+          "name": "Clarity",
+          "color": "b",
+          "new": true
+         },
+         {
+          "name": "Holy Flame Totem",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Frost Bomb",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Flame Wall (optional)",
+          "color": "b",
+          "new": false
+         }
+        ]
+       }
+      ],
+      "note": "Clarity is part of the guide’s Act 1 gem list. It doesn’t say what level to keep it at."
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a1s12",
+        "n": 12,
+        "text": "Prisoner’s Gate → Ship Graveyard (down the ledge next to the road): kill Captain Fairgraves → Cavern of Wrath."
+       },
+       {
+        "id": "a1s13",
+        "n": 13,
+        "text": "Waypoint to town. Hand in The Marooned Mariner (Skill Book). The Siren’s Cadence: the guide’s list needs nothing from this reward."
+       },
+       {
+        "id": "a1s14",
+        "n": 14,
+        "text": "Cavern of Wrath → Cavern of Anger (follow the water). Kill Merveil (Exile Leveling recommended level: 12)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "title": "The Forest Encampment",
+    "meta": "Herald of Thunder · help Alira",
+    "intro": "Freezing Pulse is still the main skill. Pick up Cruelty here for the Act 3 Firestorm swap.",
+    "blocks": [
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a2s1",
+        "n": 1,
+        "text": "Southern Forest → Forest Encampment → Old Fields (north-east). Find The Den and set a portal, then continue to The Crossroads (follow the road)."
+       },
+       {
+        "id": "a2s2",
+        "n": 2,
+        "text": "Waypoint town, take the portal into The Den: kill the Great White Beast. Logout. Hand in The Great White Beast."
+       },
+       {
+        "id": "a2s3",
+        "n": 3,
+        "text": "Waypoint Crossroads → Chamber of Sins Level 1 (north-west) → Level 2 (same direction as the waypoint). Complete the Lab trial. Kill Fidelitas, take the Baleful Gem (Exile Leveling recommended level: 14–15). Logout."
+       },
+       {
+        "id": "a2s4",
+        "n": 4,
+        "text": "Hand in Intruders in Black. Take <strong>Herald of Thunder</strong> (level 16). <strong>Arctic Armour</strong> is optional; it’s on the same list and on Yeena’s vendor."
+       }
+      ]
+     },
+     {
+      "type": "setup",
+      "kicker": "after Intruders in Black",
+      "cards": [
+       {
+        "slot": "Main links (your best-linked item)",
+        "nlink": "3–4 link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Freezing Pulse",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Elemental Proliferation",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Added Lightning Damage",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Added Cold Damage",
+          "color": "g",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Shield",
+        "nlink": "2-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Shield Charge",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Faster Attacks",
+          "color": "g",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Frostblink (any 2-link)",
+        "nlink": "2-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Frostblink",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Arcane Surge (keep low level)",
+          "color": "b",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Any sockets",
+        "nlink": "Unlinked",
+        "unlinked": true,
+        "gems": [
+         {
+          "name": "Herald of Thunder",
+          "color": "b",
+          "new": true
+         },
+         {
+          "name": "Arctic Armour (optional)",
+          "color": "g",
+          "new": true
+         },
+         {
+          "name": "Clarity",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Holy Flame Totem",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Frost Bomb",
+          "color": "b",
+          "new": false
+         }
+        ]
+       }
+      ],
+      "note": "Guide: Herald of Thunder is “great supplementary damage.” Arctic Armour is an “optional defensive aura.”"
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a2s5",
+        "n": 5,
+        "text": "Waypoint Crossroads → Fellshrine Ruins (south-east) → Crypt Level 1 (follow the road). Complete the Lab trial. Crypt Level 2: take the Golden Hand from the Altar. Logout."
+       },
+       {
+        "id": "a2s6",
+        "n": 6,
+        "text": "Hand in Through Sacred Ground (Skill Book)."
+       },
+       {
+        "id": "a2s7",
+        "n": 7,
+        "text": "Riverways (south-west of town; take waypoint, follow the road) → Western Forest (follow the road, take waypoint) → Weaver’s Chambers (side of the road opposite the waypoint)."
+       },
+       {
+        "id": "a2s8",
+        "n": 8,
+        "text": "Kill the Weaver, take Maligaro’s Spike (Exile Leveling recommended level: 16). Logout."
+       },
+       {
+        "id": "a2s9",
+        "n": 9,
+        "text": "Hand in Sharp and Cruel. Take <strong>Cruelty</strong> (level 18) and keep it for the Act 3 Firestorm link. The guide doesn’t say where to get Cruelty; this is the earliest Witch quest source in the Exile Leveling data."
+       },
+       {
+        "id": "a2s10",
+        "n": 10,
+        "text": "Waypoint Crossroads → Broken Bridge (north-east, follow the road): kill Kraityn, take Kraityn’s Amulet. Logout."
+       },
+       {
+        "id": "a2s11",
+        "n": 11,
+        "text": "Waypoint Riverways → Wetlands (two pillars near the waypoint, follow the trail): kill Oak, take Oak’s Amulet."
+       },
+       {
+        "id": "a2s12",
+        "n": 12,
+        "text": "Waypoint Western Forest (search opposite the encampment entrance): <strong>help Alira</strong> (guide: +15% to all elemental resistances; torch touching the road, follow the trail), take The Apex."
+       },
+       {
+        "id": "a2s13",
+        "n": 13,
+        "text": "In Western Forest, follow the road south-west: kill Captain Arteri, take the Thaumetic Emblem, activate the Thaumetic Seal. Logout."
+       },
+       {
+        "id": "a2s14",
+        "n": 14,
+        "text": "Waypoint Lioneye’s Watch. Hand in The Way Forward (Skill Book)."
+       },
+       {
+        "id": "a2s15",
+        "n": 15,
+        "text": "Waypoint Wetlands: poison the Tree Roots → Vaal Ruins → Northern Forest → The Caverns → Ancient Pyramid."
+       },
+       {
+        "id": "a2s16",
+        "n": 16,
+        "text": "Kill the Vaal Oversoul (Exile Leveling recommended level: 20–22)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "title": "The Sarn Encampment",
+    "meta": "Firestorm swap · gear checkpoint",
+    "intro": "Kill Gravicius for Firestorm. Pick up the Added Fire Damage to Spells recipe in Solaris Temple Level 2.",
+    "blocks": [
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a3s1",
+        "n": 1,
+        "text": "City of Sarn: help and talk to Clarissa → Sarn Encampment."
+       },
+       {
+        "id": "a3s2",
+        "n": 2,
+        "text": "The Slums (north) → Crematorium (follow stairs). Complete the Lab trial. Kill Piety, take Tolman’s Bracelet. Logout."
+       },
+       {
+        "id": "a3s3",
+        "n": 3,
+        "text": "Talk to Clarissa, take the Sewer Keys. Hand in Lost in Love to Maramoa — take <strong>Elemental Weakness</strong> (level 24)."
+       }
+      ]
+     },
+     {
+      "type": "setup",
+      "kicker": "after Lost in Love",
+      "cards": [
+       {
+        "slot": "Main links (your best-linked item)",
+        "nlink": "3–4 link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Freezing Pulse",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Elemental Proliferation",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Added Lightning Damage",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Added Cold Damage",
+          "color": "g",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Shield",
+        "nlink": "2-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Shield Charge",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Faster Attacks",
+          "color": "g",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Frostblink (any 2-link)",
+        "nlink": "2-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Frostblink",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Arcane Surge (keep low level)",
+          "color": "b",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Any sockets",
+        "nlink": "Unlinked",
+        "unlinked": true,
+        "gems": [
+         {
+          "name": "Elemental Weakness",
+          "color": "b",
+          "new": true
+         },
+         {
+          "name": "Herald of Thunder",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Clarity",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Holy Flame Totem",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Frost Bomb",
+          "color": "b",
+          "new": false
+         }
+        ]
+       }
+      ],
+      "note": null
+     },
+     {
+      "type": "checkpoint",
+      "id": "cp-act3",
+      "label": "Act 3",
+      "items": [
+       [
+        "Weapon",
+        "A wand or sceptre. The guide’s campaign weapon craft is <em>Added Fire Damage to Spells</em> on the sceptre’s prefix. The recipe is in Solaris Temple Level 2, next to Lady Dialla (step 9 below)."
+       ],
+       [
+        "Links",
+        "A 3-link for Freezing Pulse – Added Lightning – Added Cold (blue-blue-green). A 4-link is a bonus. The Firestorm link later this act wants blue-blue-blue-red."
+       ],
+       [
+        "Boots",
+        "Any movement speed (10% is enough)."
+       ],
+       [
+        "Resists",
+        "No story penalty yet. If elemental hits aren’t killing you, it’s good enough. Don’t craft a perfect rare."
+       ],
+       [
+        "Vendor-check",
+        "Paste the Act 1 vendor string or the caster link strings below. Look for +1 fire or cold spell wands, sceptres, MS boots, and blue-heavy links."
+       ]
+      ],
+      "rule": "If you have a 3-link for Freezing Pulse and MS boots, and you’re not dying to resists, leave town.",
+      "checks": [
+       [
+        "c3-link",
+        "3-link for the main skill"
+       ],
+       [
+        "c3-boots",
+        "Movement-speed boots on"
+       ],
+       [
+        "c3-res",
+        "Resists good enough (not dying)"
+       ],
+       [
+        "c3-leave",
+        "Left town"
+       ]
+      ]
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a3s4",
+        "n": 4,
+        "text": "The Slums → The Sewers: find 3 Platinum Busts (take the waypoint when you see it) → Marketplace (take waypoint)."
+       },
+       {
+        "id": "a3s5",
+        "n": 5,
+        "text": "Optional but on this league-start route: nearby Catacombs Lab trial, then logout."
+       },
+       {
+        "id": "a3s6",
+        "n": 6,
+        "text": "Hand in Victario’s Secrets (Skill Book)."
+       },
+       {
+        "id": "a3s7",
+        "n": 7,
+        "text": "Waypoint Marketplace → Battlefront (search north, take waypoint): take the Ribbon Spool (north-west, then south-west)."
+       },
+       {
+        "id": "a3s8",
+        "n": 8,
+        "text": "Solaris Temple Level 1 (north-east) → Level 2. <strong>Guide craft:</strong> in the room next to Lady Dialla, pick up the <em>Added Fire Damage to Spells</em> crafting recipe and use it on your sceptre’s prefix. Waypoint Battlefront → The Docks (north-west): take the Thaumetic Sulphite. Logout."
+       },
+       {
+        "id": "a3s9",
+        "n": 9,
+        "text": "Waypoint Solaris Temple Level 2. Talk to Lady Dialla. Hand in The Ribbon Spool and Fiery Dust — take Infernal Talc."
+       },
+       {
+        "id": "a3s10",
+        "n": 10,
+        "text": "Waypoint The Sewers: burn the Undying Blockage → Ebony Barracks (take waypoint). <strong>Kill General Gravicius</strong> (north-west). Firestorm is his quest reward."
+       },
+       {
+        "id": "a3s11",
+        "n": 11,
+        "text": "Lunaris Temple Level 1 → Level 2: kill Piety, take the Tower Key (follow stairs going up; at the wagon fork take the 1-wagon path). Logout."
+       },
+       {
+        "id": "a3s12",
+        "n": 12,
+        "text": "Hand in Piety’s Pets (Skill Book). Hand in Sever the Right Hand — take <strong>Firestorm</strong> (level 28). <strong>Penance Brand</strong> (level 28) is on the vendor for this quest too. The guide doesn’t say when to buy it. Buying it now and levelling it in a spare socket is our suggestion, not the guide’s."
+       }
+      ]
+     },
+     {
+      "type": "setup",
+      "kicker": "Firestorm swap (guide: “New Main Skill”)",
+      "cards": [
+       {
+        "slot": "Main links (your best-linked item)",
+        "nlink": "4-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Firestorm",
+          "color": "b",
+          "new": true
+         },
+         {
+          "name": "Elemental Proliferation",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Combustion",
+          "color": "b",
+          "new": true
+         },
+         {
+          "name": "Cruelty",
+          "color": "r",
+          "new": true
+         }
+        ]
+       },
+       {
+        "slot": "Shield",
+        "nlink": "2-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Shield Charge",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Faster Attacks",
+          "color": "g",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Frostblink (any 2-link)",
+        "nlink": "2-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Frostblink",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Arcane Surge (keep low level)",
+          "color": "b",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Any sockets",
+        "nlink": "Unlinked",
+        "unlinked": true,
+        "gems": [
+         {
+          "name": "Elemental Weakness",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Herald of Thunder",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Clarity",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Holy Flame Totem",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Frost Bomb",
+          "color": "b",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Spare socket (optional)",
+        "nlink": "Leveling",
+        "unlinked": true,
+        "gems": [
+         {
+          "name": "Penance Brand",
+          "color": "b",
+          "new": true
+         }
+        ]
+       }
+      ],
+      "note": "Guide: “you need to kill Gravicius in act 3 to get this new skill. it is the quest reward.” Combustion comes from Nessa’s Caged Brute list (Act 1) or Siosa. Cruelty is from Sharp and Cruel (Act 2). <span class=\"tag-330\">3.30</span> “Skill Gems with a starting level requirement between level 28 and level 33 now sell for an Orb of Alteration (previously an Orb of Chance).” That covers Firestorm, Penance Brand, and Inspiration."
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a3s13",
+        "n": 13,
+        "text": "Waypoint Ebony Barracks → Imperial Gardens (north-east, take waypoint, follow the road). Complete the Lab trial (north), then logout and waypoint back."
+       },
+       {
+        "id": "a3o1",
+        "text": "Optional: Library (north-west of Imperial Gardens). Loose Candle in a narrow corridor → Archives: find 4 Golden Pages. Hand in A Fixture of Fate to Siosa. Her vendor sells almost every gem: Combustion, Momentum, or Inspiration (level 31) if you are missing them. Burning Damage is one of her quest rewards; the Day-1 endgame PoB uses it.",
+        "optional": true
+       },
+       {
+        "id": "a3s14",
+        "n": 14,
+        "text": "Sceptre of God → Upper Sceptre of God (stairs in a corner). Kill Dominus (look for barricades)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "title": "Highgate",
+    "meta": "Normal Lab · golems",
+    "intro": "Exile Leveling runs Normal Lab after Crystal Veins. The guide’s second variant is called “Normal Lab” but gives no level.",
+    "blocks": [
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a4s1",
+        "n": 1,
+        "text": "The Aqueduct → Highgate → Dried Lake: kill Voll, take Deshret’s Banner. Logout."
+       },
+       {
+        "id": "a4s2",
+        "n": 2,
+        "text": "Break Deshret’s Seal. Hand in Breaking the Seal. You can take one golem here as the free reward. The guide says to grab the golems after the first ascendancy."
+       },
+       {
+        "id": "a4s3",
+        "n": 3,
+        "text": "Mines Level 1 → Level 2: free Deshret → Crystal Veins. Waypoint Highgate. Hand in An Indomitable Spirit (Skill Book)."
+       },
+       {
+        "id": "a4s4",
+        "n": 4,
+        "text": "Waypoint Sarn Encampment → Aspirants’ Plaza (take waypoint). Run <strong>Normal Lab</strong>. Take <strong>Liege of the Primordial</strong> (guide ascendancy order #1). Grab the Lab crafting recipe."
+       },
+       {
+        "id": "a4s5",
+        "n": 5,
+        "text": "Back in Highgate: buy the remaining golems from Petarus and Vanja: <strong>Summon Chaos, Flame, Stone, and Lightning Golem</strong> (each needs level 34)."
+       }
+      ]
+     },
+     {
+      "type": "setup",
+      "kicker": "after Normal Lab (Liege of the Primordial)",
+      "cards": [
+       {
+        "slot": "Main links (your best-linked item)",
+        "nlink": "4-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Firestorm",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Elemental Proliferation",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Combustion",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Cruelty",
+          "color": "r",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Golems (any sockets)",
+        "nlink": "Unlinked",
+        "unlinked": true,
+        "gems": [
+         {
+          "name": "Summon Chaos Golem",
+          "color": "b",
+          "new": true
+         },
+         {
+          "name": "Summon Flame Golem",
+          "color": "r",
+          "new": true
+         },
+         {
+          "name": "Summon Stone Golem",
+          "color": "r",
+          "new": true
+         },
+         {
+          "name": "Summon Lightning Golem",
+          "color": "b",
+          "new": true
+         }
+        ]
+       },
+       {
+        "slot": "Shield",
+        "nlink": "2-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Shield Charge",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Faster Attacks",
+          "color": "g",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Frostblink (any 2-link)",
+        "nlink": "2-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Frostblink",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Arcane Surge (keep low level)",
+          "color": "b",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Any sockets",
+        "nlink": "Unlinked",
+        "unlinked": true,
+        "gems": [
+         {
+          "name": "Elemental Weakness",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Herald of Thunder",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Clarity",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Holy Flame Totem",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Frost Bomb",
+          "color": "b",
+          "new": false
+         }
+        ]
+       }
+      ],
+      "note": "Guide: “grab these golems after the first ascendancy is finished.” In every endgame PoB, the four golems sit in the gloves. <span class=\"tag-330\">3.30</span> “Skill Gems with a starting level requirement between level 34 and level 37 now sell for an Orb of Alchemy (previously an Orb of Chance).” The Flame, Lightning, and Stone Golem buffs were cut in 3.30; see “What 3.30 changed.”"
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a4s6",
+        "n": 6,
+        "text": "Waypoint Crystal Veins → Daresso’s Dream → Grand Arena. Waypoint Crystal Veins → Kaom’s Dream → Kaom’s Stronghold (north-east, follow bridges)."
+       },
+       {
+        "id": "a4s7",
+        "n": 7,
+        "text": "Caldera of the King: kill King Kaom, take the Eye of Fury. Use a portal. Waypoint Grand Arena → Ring of Blades: kill Daresso, take the Eye of Desire (follow exits westward). Logout."
+       },
+       {
+        "id": "a4s8",
+        "n": 8,
+        "text": "Waypoint Crystal Veins. Talk to Lady Dialla → Belly of the Beast Level 1 → Level 2 → Bowels of the Beast: kill Piety. Talk to Piety."
+       },
+       {
+        "id": "a4s9",
+        "n": 9,
+        "text": "The Harvest: kill Doedre (Malachai’s Lungs), Maligaro (Malachai’s Heart), and Shavronne (Malachai’s Entrails). Hand in Corpus Malachus."
+       },
+       {
+        "id": "a4s10",
+        "n": 10,
+        "text": "The Black Core: kill Malachai. Logout."
+       },
+       {
+        "id": "a4s11",
+        "n": 11,
+        "text": "Hand in The Eternal Nightmare. <strong>Ignite Proliferation</strong>, <strong>Spellblade</strong>, and <strong>Cast when Damage Taken</strong> (each level 38) are now on Petarus and Vanja’s vendor. Buy them now or in Act 6. The Ascent: activate The Resonator, use the Oriath Portal."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "title": "Overseer’s Tower",
+    "meta": "Gear checkpoint · −30% after the act",
+    "intro": "No story resist penalty during the Kitava fight. The −30% to all resistances (including chaos) applies when you <em>complete</em> Act 5. Recap after the act.",
+    "blocks": [
+     {
+      "type": "checkpoint",
+      "id": "cp-act5",
+      "label": "Act 5",
+      "items": [
+       [
+        "Links",
+        "A 4-link for Firestorm – Elemental Proliferation – Combustion – Cruelty (blue-blue-blue-red) if you see one. A 3-link is still fine."
+       ],
+       [
+        "Boots",
+        "Movement speed."
+       ],
+       [
+        "Resists",
+        "The −30% to all resistances (including chaos) applies when you <em>complete</em> Act 5, not during the Kitava fight. Kill Kitava, then recap toward 75% on the sheet. A flask or a bench craft is enough."
+       ],
+       [
+        "Guide’s Act 5 “free 5-link”",
+        "<span class=\"tag-329\">3.29</span> The guide says to “do league mechanic in slave pens for a 5 link” (and again in the Act 6 Twilight Strand). That was the 3.29 league mechanic. Nothing in the 3.30 notes says Covens rites do the same. Don’t count on it."
+       ],
+       [
+        "Vendor-check",
+        "3B1R 4-links, MS boots, and resist gear for the post-Kitava recap."
+       ]
+      ],
+      "rule": "If the main skill has at least a 3-link, boots have MS, and you can recap after Kitava, leave town.",
+      "checks": [
+       [
+        "c5-link",
+        "Main skill at least a 3-link (4-link if cheap)"
+       ],
+       [
+        "c5-boots",
+        "Movement-speed boots on"
+       ],
+       [
+        "c5-res",
+        "Recapped toward 75% after completing Act 5"
+       ],
+       [
+        "c5-leave",
+        "Left town"
+       ]
+      ]
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a5s1",
+        "n": 1,
+        "text": "Slave Pens: kill Overseer Krow (south to the hanged Karui, then loop west). Enter Overseer’s Tower. Hand in Return to Oriath."
+       },
+       {
+        "id": "a5s2",
+        "n": 2,
+        "text": "Control Blocks: take the Miasmeter (go west as much as possible). Kill Justicar Casticus, take Eyes of Zeal (north-east from the Miasmeter)."
+       },
+       {
+        "id": "a5s3",
+        "n": 3,
+        "text": "Oriath Square → Templar Courts (north-east) → Chamber of Innocence (loop clockwise)."
+       },
+       {
+        "id": "a5s4",
+        "n": 4,
+        "text": "Sanctum of Innocence: kill High Templar Avarius (north-west, counter-clockwise spiral). Logout."
+       },
+       {
+        "id": "a5s5",
+        "n": 5,
+        "text": "Hand in The Key to Freedom, In Service to Science (Skill Book), and Death to Purity."
+       },
+       {
+        "id": "a5s6",
+        "n": 6,
+        "text": "Waypoint Chamber of Innocence → Torched Courts → Ruined Square (loop counter-clockwise, take waypoint, then north-west)."
+       },
+       {
+        "id": "a5s7",
+        "n": 7,
+        "text": "The Ossuary: take the Sign of Purity. Logout."
+       },
+       {
+        "id": "a5s8",
+        "n": 8,
+        "text": "Waypoint Ruined Square → The Reliquary (south-west to the plaza, then south): find 3 Kitava’s Torments in the corners. Logout."
+       },
+       {
+        "id": "a5s9",
+        "n": 9,
+        "text": "Hand in Kitava’s Torments (Skill Book)."
+       },
+       {
+        "id": "a5s10",
+        "n": 10,
+        "text": "Waypoint Ruined Square → Cathedral Rooftop (south-west) → Cathedral Apex: kill Kitava. Talk to Lilly Roth, sail to Wraeclast."
+       },
+       {
+        "id": "a5s11",
+        "n": 11,
+        "text": "After the act completes: recap elemental resists toward 75% for the −30% penalty."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "title": "Lioneye’s Watch",
+    "meta": "Lilly gems · Brine King pantheon",
+    "intro": "Buy whatever you skipped from Lilly Roth.",
+    "blocks": [
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a6s1",
+        "n": 1,
+        "text": "Lioneye’s Watch → Twilight Strand: kill everything. Logout. Hand in Fallen from Grace (Skill Book). From Lilly Roth, buy <strong>Anger</strong>, <strong>Steelskin</strong>, and <strong>Cast when Damage Taken</strong>. Also buy <strong>Inspiration</strong> and <strong>Ignite Proliferation</strong> if you don’t have them yet; Penance Brand needs them in Act 10."
+       }
+      ]
+     },
+     {
+      "type": "setup",
+      "kicker": "Act 6 (Lilly Roth)",
+      "cards": [
+       {
+        "slot": "Main links (your best-linked item)",
+        "nlink": "4-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Firestorm",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Elemental Proliferation",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Combustion",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Cruelty",
+          "color": "r",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Any 2-link",
+        "nlink": "2-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Steelskin",
+          "color": "r",
+          "new": true
+         },
+         {
+          "name": "Cast when Damage Taken",
+          "color": "r",
+          "new": true
+         }
+        ]
+       },
+       {
+        "slot": "Golems (any sockets)",
+        "nlink": "Unlinked",
+        "unlinked": true,
+        "gems": [
+         {
+          "name": "Summon Chaos Golem",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Summon Flame Golem",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Summon Stone Golem",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Summon Lightning Golem",
+          "color": "b",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Shield",
+        "nlink": "2-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Shield Charge",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Faster Attacks",
+          "color": "g",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Frostblink (any 2-link)",
+        "nlink": "2-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Frostblink",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Arcane Surge (keep low level)",
+          "color": "b",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Any sockets",
+        "nlink": "Unlinked",
+        "unlinked": true,
+        "gems": [
+         {
+          "name": "Anger",
+          "color": "r",
+          "new": true
+         },
+         {
+          "name": "Elemental Weakness",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Herald of Thunder",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Clarity",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Holy Flame Totem",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Frost Bomb",
+          "color": "b",
+          "new": false
+         }
+        ]
+       }
+      ],
+      "note": "The guide’s Act 6 list is Anger, plus Steelskin – Cast when Damage Taken. In the endgame PoBs, Steelskin – CwDT sits in the helmet. Anger needs level 24; CwDT needs 38. The guide doesn’t say whether to drop Clarity for mana when you add Anger. Watch your mana."
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a6s2",
+        "n": 2,
+        "text": "The Coast → Mud Flats: kill the Dishonoured Queen, take the Eye of Conquest (north-east, often by a house)."
+       },
+       {
+        "id": "a6s3",
+        "n": 3,
+        "text": "Karui Fortress → Tukohama’s Keep: kill Tukohama (north-east)."
+       },
+       {
+        "id": "a6s4",
+        "n": 4,
+        "text": "The Ridge (north) → Lower Prison. Complete the Lab trial. → Shavronne’s Tower → Prison Rooftop: kill Shavronne the Returned and Reassembled Brutus."
+       },
+       {
+        "id": "a6s5",
+        "n": 5,
+        "text": "Prisoner’s Gate → Valley of the Fire Drinker (down the ledge next to the road): kill Abberath. Use a portal. Hand in The Cloven One (Skill Book)."
+       },
+       {
+        "id": "a6s6",
+        "n": 6,
+        "text": "Waypoint Prisoner’s Gate → Western Forest (follow the road). At the torch that touches the road, follow that trail → Riverways (follow the road, take waypoint) → Wetlands (two pillars near the waypoint)."
+       },
+       {
+        "id": "a6s7",
+        "n": 7,
+        "text": "The Spawning Ground: kill Ryslatha (north-west). Logout."
+       },
+       {
+        "id": "a6s8",
+        "n": 8,
+        "text": "Hand in The Father of War (Skill Book), Essence of Umbra, and The Puppet Mistress (Skill Book)."
+       },
+       {
+        "id": "a6s9",
+        "n": 9,
+        "text": "Waypoint Riverways → Southern Forest (follow the road to the end, then south-east) → Cavern of Anger: take The Black Flag → The Beacon (follow the shore)."
+       },
+       {
+        "id": "a6s10",
+        "n": 10,
+        "text": "Complete Pillar Push. Light the Beacon, throw in The Black Flag. Talk to Weylam Roth, sail to the Brine King’s Reef."
+       },
+       {
+        "id": "a6s11",
+        "n": 11,
+        "text": "Kill Tsoagoth, the Brine King. Logout. Select Pantheons. The guide’s PoBs use Soul of the Brine King as the major god."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "title": "The Bridge Encampment",
+    "meta": "Cruel Lab · Shaper of Storms",
+    "intro": "Exile Leveling runs Cruel Lab after the Vaal City hand-ins, before the Temple of Decay. The guide’s third variant is called “Cruel Lab” but gives no level. If Izaro is still punishing, wait.",
+    "blocks": [
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a7s1",
+        "n": 1,
+        "text": "Bridge Encampment → Broken Bridge: take the Silver Locket (follow the road; look for the broken waypoint)."
+       },
+       {
+        "id": "a7s2",
+        "n": 2,
+        "text": "The Crossroads (follow the road, take waypoint) → Fellshrine Ruins (south-east) → The Crypt (follow the road). Complete the Lab trial. Open the sarcophagus; take Maligaro’s Map. Logout."
+       },
+       {
+        "id": "a7s3",
+        "n": 3,
+        "text": "Waypoint Crossroads → Chamber of Sins Level 1 (north-west, take waypoint). Activate the Map Device with Maligaro’s Map → Maligaro’s Sanctum."
+       },
+       {
+        "id": "a7s4",
+        "n": 4,
+        "text": "Maligaro’s Workshop: kill Maligaro, take Black Venom (follow edges and corner bridges). Logout."
+       },
+       {
+        "id": "a7s5",
+        "n": 5,
+        "text": "Hand in Essence of the Artist and The Silver Locket."
+       },
+       {
+        "id": "a7s6",
+        "n": 6,
+        "text": "Waypoint Chamber of Sins Level 1. Hand in Web of Secrets — take the Obsidian Key. Enter Chamber of Sins Level 2 (same direction as the waypoint)."
+       },
+       {
+        "id": "a7s7",
+        "n": 7,
+        "text": "Complete the Lab trial (switch hidden behind the Trial plaque; optional hidden quality gem). Open the Secret Passage → The Den → Ashen Fields."
+       },
+       {
+        "id": "a7s8",
+        "n": 8,
+        "text": "The Forest Encampment: kill Greust (south-west)."
+       },
+       {
+        "id": "a7s9",
+        "n": 9,
+        "text": "Northern Forest (take waypoint) → The Causeway: take Kishara’s Star → Vaal City (find the waypoint)."
+       },
+       {
+        "id": "a7s10",
+        "n": 10,
+        "text": "Waypoint Northern Forest → Dread Thicket: find 7 Fireflies. Den of Despair: kill Gruthkul. Use a portal."
+       },
+       {
+        "id": "a7s11",
+        "n": 11,
+        "text": "Hand in The Master of a Million Faces (Skill Book), Queen of Despair (Skill Book), and Kishara’s Star (Skill Book)."
+       },
+       {
+        "id": "a7s12",
+        "n": 12,
+        "text": "Waypoint Aspirants’ Plaza. Run <strong>Cruel Lab</strong>. Take <strong>Shaper of Storms</strong> (guide ascendancy order #2). Grab the Lab crafting recipe."
+       },
+       {
+        "id": "a7s13",
+        "n": 13,
+        "text": "Waypoint Vaal City. Hand in Lighting the Way. Temple of Decay Level 1 → Level 2."
+       },
+       {
+        "id": "a7s14",
+        "n": 14,
+        "text": "Arakaali’s Web: kill Arakaali."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "title": "The Sarn Encampment",
+    "meta": "Gear checkpoint · sisters, then Yugul",
+    "intro": "The Act 5 −30% resist penalty is already on the sheet. Stay at or near 75%.",
+    "blocks": [
+     {
+      "type": "checkpoint",
+      "id": "cp-act8",
+      "label": "Act 8",
+      "items": [
+       [
+        "Links",
+        "A 4-link for Firestorm is the good-enough bar. Start eyeing a 5-link for the Act 10 Penance Brand link (four blue, one red)."
+       ],
+       [
+        "Boots",
+        "Movement speed."
+       ],
+       [
+        "Resists",
+        "The Act 5 −30% is already on the character sheet. Be at or near 75% elemental resists. Bench-craft if you’re short."
+       ],
+       [
+        "Vendor-check",
+        "A 4-link only if you still lack one. Resist or life gear only if you are uncapped or dying."
+       ]
+      ],
+      "rule": "If you have a 4-link (or are still clearing fine on a 3-link), MS boots, and resists at or near cap, leave town.",
+      "checks": [
+       [
+        "c8-link",
+        "4-link on, or happy on the 3-link"
+       ],
+       [
+        "c8-boots",
+        "Movement-speed boots on"
+       ],
+       [
+        "c8-res",
+        "Elemental resists at or near 75%"
+       ],
+       [
+        "c8-leave",
+        "Left town"
+       ]
+      ]
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a8s1",
+        "n": 1,
+        "text": "Sarn Ramparts → Sarn Encampment → Toxic Conduits (west) → Doedre’s Cesspool (follow black paint). The Cauldron: kill Doedre the Vile."
+       },
+       {
+        "id": "a8s2",
+        "n": 2,
+        "text": "The Quay (north-east): take the Ankh of Eternity (follow the west wall). Resurrection Site (south-east): talk to Clarissa, kill Tolman."
+       },
+       {
+        "id": "a8s3",
+        "n": 3,
+        "text": "Grain Gate: kill the Gemling Legionnaires (follow dead guards by doorways; look for a book icon) → Imperial Fields (follow dead guards) → Solaris Temple Level 1 (follow the road to the waypoint, then north-west)."
+       },
+       {
+        "id": "a8s4",
+        "n": 4,
+        "text": "Solaris Temple Level 2: kill Dawn, take the Sun Orb. Logout."
+       },
+       {
+        "id": "a8s5",
+        "n": 5,
+        "text": "Hand in Essence of the Hag, The Gemling Legion (Skill Book), and Love is Dead (Skill Book)."
+       },
+       {
+        "id": "a8s6",
+        "n": 6,
+        "text": "Waypoint Solaris Temple Level 1 → Solaris Concourse → Harbour Bridge (south-west) → Lunaris Concourse (take waypoint, then north-west)."
+       },
+       {
+        "id": "a8s7",
+        "n": 7,
+        "text": "Lunaris Temple Level 1 → Level 2: kill Dusk, take the Moon Orb. Logout."
+       },
+       {
+        "id": "a8s8",
+        "n": 8,
+        "text": "Waypoint Lunaris Concourse → Harbour Bridge (south-east) → Sky Shrine: activate the Statue of the Sisters. Kill Lunaris and Solaris."
+       },
+       {
+        "id": "a8s9",
+        "n": 9,
+        "text": "Blood Aqueduct → Highgate."
+       },
+       {
+        "id": "a8s10",
+        "n": 10,
+        "text": "Waypoint Lunaris Concourse → Bath House (south). Complete the Lab trial (search the west side)."
+       },
+       {
+        "id": "a8s11",
+        "n": 11,
+        "text": "The High Gardens (west side) → Pools of Terror: kill Yugul. Use a portal. Hand in Reflection of Terror (Skill Book)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "title": "Highgate",
+    "meta": "Shakari, Garukhan, Trinity",
+    "intro": "No gem changes in the guide for this act.",
+    "blocks": [
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a9s1",
+        "n": 1,
+        "text": "Highgate → The Descent → Vastiri Desert (take waypoint, go east): take The Storm Blade."
+       },
+       {
+        "id": "a9s2",
+        "n": 2,
+        "text": "The Foothills (north-west, take waypoint; north-east to the cliff, then north-west) → Boiling Lake: kill the Basilisk, take Basilisk Acid (north-east, look for petrified soldiers). Logout."
+       },
+       {
+        "id": "a9s3",
+        "n": 3,
+        "text": "Talk to Sin. Hand in the Storm Blade / Bottled Storm quest steps — take the Bottled Storm."
+       },
+       {
+        "id": "a9s4",
+        "n": 4,
+        "text": "Waypoint Vastiri Desert → The Oasis (north-east) → Sand Pit: kill Shakari. Logout. Hand in Queen of the Sands (Skill Book)."
+       },
+       {
+        "id": "a9s5",
+        "n": 5,
+        "text": "Waypoint Foothills → The Tunnel (north-west). Before the waypoint, complete the Lab trial (hidden switch halfway to the Trial plaque, opposite the entrance). → The Quarry (take waypoint)."
+       },
+       {
+        "id": "a9s6",
+        "n": 6,
+        "text": "Shrine of the Winds: kill Garukhan, take the Sekhema Feather (north-east or south-west). Logout. Hand in The Ruler of Highgate (Skill Book)."
+       },
+       {
+        "id": "a9s7",
+        "n": 7,
+        "text": "Waypoint The Quarry → The Refinery (north-west or north-east): kill General Adus, take Trarthan Powder (north-east, follow cart tracks). Logout."
+       },
+       {
+        "id": "a9s8",
+        "n": 8,
+        "text": "Waypoint The Quarry. Talk to Sin → Belly of the Beast → Rotting Core → Black Core. Talk to Sin."
+       },
+       {
+        "id": "a9s9",
+        "n": 9,
+        "text": "Kill Doedre, Maligaro, and Shavronne in their arenas. Talk to Sin → Black Heart: kill the Depraved Trinity. Use a portal."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "title": "Oriath Docks",
+    "meta": "Merciless Lab · Penance Brand swap · Kitava",
+    "intro": "Run Merciless Lab before the Canals and Kitava. During the Kitava fight you still have only the Act 5 −30%. After you complete Act 10, a second −30% applies (−60% total). Recap before maps.",
+    "blocks": [
+     {
+      "type": "checkpoint",
+      "id": "cp-act10",
+      "label": "Act 10",
+      "items": [
+       [
+        "Links",
+        "A 5-link (four blue, one red) is ideal for Penance Brand – Ignite Proliferation – Combustion – Inspiration – Spellblade. A 4-link without Spellblade works. The guide only uses Spellblade with a high-DPS weapon."
+       ],
+       [
+        "Weapon",
+        "The guide names Nycta’s Lantern, Rebuke of the Vaal, or Martyr of Innocence as the Spellblade weapons. Without one, skip Spellblade."
+       ],
+       [
+        "Boots",
+        "Movement speed."
+       ],
+       [
+        "Resists",
+        "During the Act 10 Kitava fight you still have only the Act 5 −30%. Be at or near 75% on the sheet before the kill run. After you complete Act 10, another −30% applies (−60% total). Recap in the epilogue before maps."
+       ],
+       [
+        "Vendor-check",
+        "Paste the 5-link 4B1R string below, plus resist gear for the post-Kitava recap."
+       ]
+      ],
+      "rule": "If Penance Brand is linked to at least Ignite Proliferation – Combustion – Inspiration, boots have MS, and resists are capped or a craft away, leave town and kill Kitava.",
+      "checks": [
+       [
+        "c10-link",
+        "Penance Brand 4-link or 5-link"
+       ],
+       [
+        "c10-boots",
+        "Movement-speed boots on"
+       ],
+       [
+        "c10-res",
+        "At or near 75% before Kitava; recapped after the −60% total"
+       ],
+       [
+        "c10-leave",
+        "Left town"
+       ]
+      ]
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a10s1",
+        "n": 1,
+        "text": "Oriath Docks → Cathedral Rooftop → Cathedral Apex: kill Plaguewing (north). Enter the Ravaged Square; set a portal in the plaza."
+       },
+       {
+        "id": "a10s2",
+        "n": 2,
+        "text": "The Control Blocks (south). Waypoint town. Hand in Safe Passage. Take the plaza portal, take the Ravaged Square waypoint (north-east)."
+       },
+       {
+        "id": "a10s3",
+        "n": 3,
+        "text": "The Ossuary: complete the Lab trial (switch just before the zig-zag walls). Logout."
+       },
+       {
+        "id": "a10s4",
+        "n": 4,
+        "text": "Waypoint Control Blocks: kill Vilenta. Logout. Hand in Vilenta’s Vengeance (Skill Book)."
+       },
+       {
+        "id": "a10s5",
+        "n": 5,
+        "text": "Waypoint Aspirants’ Plaza. Run <strong>Merciless Lab</strong>. Take <strong>Shaper of Flames</strong> (guide ascendancy order #3). Grab the Lab crafting recipe."
+       },
+       {
+        "id": "a10s6",
+        "n": 6,
+        "text": "<strong>Penance Brand swap</strong> (guide’s fifth variant, “Penance Brand Swap”; “Act 10 Skills”). Re-link as below."
+       }
+      ]
+     },
+     {
+      "type": "setup",
+      "kicker": "Penance Brand swap (Act 10)",
+      "cards": [
+       {
+        "slot": "Main links (your best-linked item) — body armour in the guide’s Day-1 PoB",
+        "nlink": "5-link (4-link: drop Spellblade)",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Penance Brand",
+          "color": "b",
+          "new": true
+         },
+         {
+          "name": "Ignite Proliferation",
+          "color": "b",
+          "new": true
+         },
+         {
+          "name": "Combustion",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Inspiration",
+          "color": "r",
+          "new": true
+         },
+         {
+          "name": "Spellblade (only with a high-DPS weapon)",
+          "color": "b",
+          "new": true
+         }
+        ]
+       },
+       {
+        "slot": "Gloves (Day-1 PoB slot)",
+        "nlink": "Unlinked",
+        "unlinked": true,
+        "gems": [
+         {
+          "name": "Summon Chaos Golem",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Summon Flame Golem",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Summon Stone Golem",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Summon Lightning Golem",
+          "color": "b",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Helmet (Day-1 PoB slot)",
+        "nlink": "2-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Steelskin",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Cast when Damage Taken",
+          "color": "r",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Shield",
+        "nlink": "2-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Shield Charge",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Faster Attacks",
+          "color": "g",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Frostblink (any 2-link)",
+        "nlink": "2-link",
+        "unlinked": false,
+        "gems": [
+         {
+          "name": "Frostblink",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Arcane Surge (keep low level)",
+          "color": "b",
+          "new": false
+         }
+        ]
+       },
+       {
+        "slot": "Any sockets",
+        "nlink": "Unlinked",
+        "unlinked": true,
+        "gems": [
+         {
+          "name": "Anger",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Elemental Weakness",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Herald of Thunder",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Clarity",
+          "color": "b",
+          "new": false
+         },
+         {
+          "name": "Holy Flame Totem",
+          "color": "r",
+          "new": false
+         },
+         {
+          "name": "Frost Bomb",
+          "color": "b",
+          "new": false
+         }
+        ]
+       }
+      ],
+      "note": "Guide: “only use Spellblade support if you have a high dps weapon such as Nycta’s Lantern, Rebuke of the Vaal, or Martyr of Innocence.” The guide doesn’t say what to do with Elemental Proliferation or Cruelty at the swap. In its Day-1 PoB, the 6-link body is Penance Brand – Burning Damage – Inspiration – Cruelty – Ignite Proliferation – Combustion. See Gem links. Which aura, herald, and curse to keep at this point isn’t spelled out either. The Act 1–6 gems above are the guide’s list."
+     },
+     {
+      "type": "route",
+      "steps": [
+       {
+        "id": "a10s7",
+        "n": 7,
+        "text": "Waypoint Ravaged Square → Torched Courts (south-east) → Desecrated Chambers (loop clockwise) → Sanctum of Innocence: kill Avarius, Reassembled, take the Staff of Purity (north-west, counter-clockwise spiral). Logout."
+       },
+       {
+        "id": "a10s8",
+        "n": 8,
+        "text": "Talk to Bannon. Hand in Death and Rebirth."
+       },
+       {
+        "id": "a10s9",
+        "n": 9,
+        "text": "Waypoint Ravaged Square. Talk to Innocence (north-east) → The Canals → Feeding Trough. Talk to Sin."
+       },
+       {
+        "id": "a10s10",
+        "n": 10,
+        "text": "Altar of Hunger: kill Kitava. Talk to Sin → Oriath Docks. Talk to Lilly Roth, set sail from Oriath → Karui Shores."
+       },
+       {
+        "id": "a10s11",
+        "n": 11,
+        "text": "Hand in An End to Hunger (Skill Book). Type /passives to confirm 23 quest passives (Alira path)."
+       },
+       {
+        "id": "a10s12",
+        "n": 12,
+        "text": "Recap elemental resists for the new −60% total penalty."
+       }
+      ]
+     },
+     {
+      "type": "checkpoint",
+      "id": "cp-maps",
+      "label": "Early maps",
+      "items": [
+       [
+        "Links",
+        "Penance Brand in a 5-link, or a 6-link with Burning Damage like the Day-1 PoB. Gem levels matter more than a perfect rare."
+       ],
+       [
+        "Defence",
+        "The guide’s Day-1 PoB already runs Aegis Aurora, Rumi’s Concoction, Mind Over Matter, and block. Those are early-mapping purchases, not campaign items."
+       ],
+       [
+        "Resists",
+        "The −60% total penalty is now in effect. Cap 75% elemental resists. Use the guide’s map regex (Endgame section) to skip Elemental Reflect, no regen, reduced block, and “Monsters Avoid Elemental Ailments.”"
+       ],
+       [
+        "Vendor-check",
+        "Don’t stall maps to perfect rares. Day-1 PoB uniques: Obliteration (clear), Aegis Aurora, Polaric Devastation, Mark of Submission, Rumi’s Concoction."
+       ]
+      ],
+      "rule": "If resists are capped, Penance Brand is at least 5-linked, and trash maps aren’t killing you, go map.",
+      "checks": [
+       [
+        "cm-link",
+        "Penance Brand 5-link or better"
+       ],
+       [
+        "cm-res",
+        "75% elemental resists"
+       ],
+       [
+        "cm-regex",
+        "Map regex saved"
+       ],
+       [
+        "cm-leave",
+        "Started mapping"
+       ]
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "fastExtra": [
+  [
+   "pf1",
+   "Witch start: Freezing Pulse from Enemy at the Gate. Getting <strong>Added Lightning and Added Cold before Brutus</strong> is the guide’s top Act 1 priority."
+  ],
+  [
+   "pf2",
+   "Movement: Frostblink with a low-level Arcane Surge (right-click to stop it levelling), plus Shield Charge – Faster Attacks with a shield."
+  ],
+  [
+   "pf3",
+   "Bosses: drop Holy Flame Totem to tank hits and stand in its consecrated ground; Frost Bomb for boss damage; Flame Wall under packs and shoot through it."
+  ],
+  [
+   "pf4",
+   "Weapon: wands and sceptres. Use the guide’s Act 1 vendor regex for +1 fire or cold spell wands, and craft <em>Added Fire Damage to Spells</em> on a sceptre prefix once you have the Solaris Temple recipe (Act 3)."
+  ],
+  [
+   "pf5",
+   "Big swaps: Firestorm after Gravicius (Act 3), golems after Normal Lab, Penance Brand in Act 10. Buy the next main skill a bit early so it’s levelled. That’s our suggestion; the guide doesn’t say."
+  ]
+ ],
+ "after": [
+  {
+   "id": "labs",
+   "title": "Ascendancy, labs, bandit, pantheon, tree",
+   "html": "\n<h3>Ascendancy order (guide)</h3>\n<ol><li><strong>Liege of the Primordial</strong>: Normal Lab. Golems come right after.</li><li><strong>Shaper of Storms</strong>: Cruel Lab.</li><li><strong>Shaper of Flames</strong>: Merciless Lab.</li><li><strong>Mastermind of Discord</strong>: Uber Lab.</li></ol>\n<p><span class=\"tag-330\">3.30</span> None of these four is changed in the standard notes. The Shaper of Flames, Storms, and Winter changes are under Ruthless only.</p>\n<h3>Lab timing</h3>\n<p>The guide names variants “Normal Lab,” “Cruel Lab,” and “Merc Lab” but <strong>gives no character level or act</strong>. This page uses the Exile Leveling route placement:</p>\n<div class=\"table-wrap\"><table><thead><tr><th>Lab</th><th>When (Exile Leveling route)</th><th>Guide gives</th></tr></thead><tbody><tr><td>Normal</td><td>Act 4, after Crystal Veins / An Indomitable Spirit</td><td>Variant 2 name only</td></tr><tr><td>Cruel</td><td>Act 7, after the Vaal City hand-ins, before the Temple of Decay</td><td>Variant 3 name only</td></tr><tr><td>Merciless</td><td>Act 10, before the Canals and Kitava</td><td>Variant 4 name only</td></tr><tr><td>Uber</td><td>Not specified by the guide or the route</td><td>—</td></tr></tbody></table></div>\n<p>If Izaro is still dangerous, wait a few levels. The route timing isn’t a rule.</p>\n<h3>Bandit</h3>\n<p>Guide: “Help Alira for the 15% bonus to all Elemental Resistances.” Note that all 7 endgame PoBs are saved with bandit “None” (kill all, Eramir’s skill point). The guide text doesn’t mention switching. Whether to respec later is your call.</p>\n<h3>Pantheon</h3>\n<p>From the PoBs: major god <strong>Soul of the Brine King</strong> in all 7. Minor god <strong>Soul of Abberath</strong> in five (Day 1, 2, 4, 5, DoT cap) and <strong>Soul of Yugul</strong> in Day 3 and Level 100. The guide text doesn’t discuss pantheon. Upgrade with the 3.30 Divine Vessel / Deified-map method.</p>\n<h3>Passive tree</h3>\n<p>Endgame keystones in the PoBs: <strong>Elemental Overload</strong> and <strong>Mind Over Matter</strong>. Masteries used include Fire (+12% fire DoT multiplier; crits don’t inherently ignite with 100% increased hit damage vs ignited; exposure), Shield/Block (attack block also applies to spells), Armour+ES, Reservation, Mana, Lightning, DoT (Cruelty effect), Life, and Caster (cast speed per different non-instant spell). The leveling trees live in the guide’s Mobalytics variant tabs, not in these PoBs.</p>"
+  },
+  {
+   "id": "gems",
+   "title": "Gem links by stage",
+   "html": "\n<p><span class=\"tag-329\">3.29</span> Campaign stages come from the guide’s act lists. Endgame stages come straight from the PoB skill groups (slot names are the PoB’s).</p>\n<div class=\"tabs\" role=\"tablist\" aria-label=\"Gem stages\">\n<button type=\"button\" role=\"tab\" aria-selected=\"true\" aria-controls=\"gem-a1\">Acts 1–3</button>\n<button type=\"button\" role=\"tab\" aria-selected=\"false\" aria-controls=\"gem-fs\">Firestorm</button>\n<button type=\"button\" role=\"tab\" aria-selected=\"false\" aria-controls=\"gem-pb\">Penance Brand swap</button>\n<button type=\"button\" role=\"tab\" aria-selected=\"false\" aria-controls=\"gem-d1\">Day 1 PoB</button>\n<button type=\"button\" role=\"tab\" aria-selected=\"false\" aria-controls=\"gem-dot\">DoT cap PoB</button>\n</div>\n<div class=\"gem-panel\" id=\"gem-a1\" role=\"tabpanel\"><p class=\"caption\">Guide “Act 1 Skills” and “Act 2 Skills.”</p><div class=\"table-wrap\"><table><thead><tr><th>Slot</th><th>Links</th></tr></thead><tbody><tr><td>Main</td><td>Freezing Pulse — Elemental Proliferation — Added Lightning Damage — Added Cold Damage</td></tr><tr><td>Movement</td><td>Frostblink — Arcane Surge (low level)</td></tr><tr><td>Shield</td><td>Shield Charge — Faster Attacks — Momentum (optional)</td></tr><tr><td>Utility</td><td>Holy Flame Totem; Flame Wall (optional); Frost Bomb; Clarity; Herald of Thunder; Arctic Armour (optional); Elemental Weakness (Act 3)</td></tr></tbody></table></div></div>\n<div class=\"gem-panel\" id=\"gem-fs\" role=\"tabpanel\" hidden><p class=\"caption\">Guide “New Main Skill” (Gravicius), then Act 4 and Act 6 additions.</p><div class=\"table-wrap\"><table><thead><tr><th>Slot</th><th>Links</th></tr></thead><tbody><tr><td>Main</td><td>Firestorm — Elemental Proliferation — Combustion — Cruelty</td></tr><tr><td>Golems (after Normal Lab)</td><td>Summon Chaos Golem; Summon Flame Golem; Summon Stone Golem; Summon Lightning Golem</td></tr><tr><td>Act 6</td><td>Anger; Steelskin — Cast when Damage Taken</td></tr></tbody></table></div></div>\n<div class=\"gem-panel\" id=\"gem-pb\" role=\"tabpanel\" hidden><p class=\"caption\">Guide “Act 10 Skills.”</p><div class=\"table-wrap\"><table><thead><tr><th>Slot</th><th>Links</th></tr></thead><tbody><tr><td>Main</td><td>Penance Brand — Ignite Proliferation — Combustion — Inspiration — Spellblade (only with Nycta’s Lantern, Rebuke of the Vaal, or Martyr of Innocence)</td></tr></tbody></table></div></div>\n<div class=\"gem-panel\" id=\"gem-d1\" role=\"tabpanel\" hidden><p class=\"caption\"><a href=\"https://pobb.in/CIOiseTzGrbX\" target=\"_blank\" rel=\"noopener\">Day 1 Pre-Hive PoB</a> skill groups.</p><div class=\"table-wrap\"><table><thead><tr><th>Slot</th><th>Links</th></tr></thead><tbody><tr><td>Body Armour (6-link)</td><td>Penance Brand — Burning Damage — Inspiration — Cruelty — Ignite Proliferation — Combustion</td></tr><tr><td>Gloves</td><td>Summon Lightning Golem — Summon Flame Golem — Summon Stone Golem — Tempest Shield</td></tr><tr><td>Helmet</td><td>Flesh and Stone — Summon Chaos Golem; Steelskin — Cast when Damage Taken</td></tr><tr><td>Boots</td><td>Herald of Ash; Herald of Purity; Clarity — Decoy Totem</td></tr><tr><td>Shield (Aegis Aurora)</td><td>Shield Charge — Faster Attacks; Frost Bomb</td></tr><tr><td>Weapon (Obliteration)</td><td>Flame Surge — Arcane Surge — Flame Dash</td></tr><tr><td>Ring (Mark of Submission)</td><td>Flammability</td></tr><tr><td>Weapon swap</td><td>Frostblink — Arcane Surge; Flame Surge; Inspiration — Spellblade — Immolate</td></tr></tbody></table></div></div>\n<div class=\"gem-panel\" id=\"gem-dot\" role=\"tabpanel\" hidden><p class=\"caption\"><a href=\"https://pobb.in/7w6PsIVeeguZ\" target=\"_blank\" rel=\"noopener\">DoT cap PoB</a> skill groups. The Archdemon Crown helmet supplies extra support through its own mods (for example “Supported by Level 20 Burning Damage”).</p><div class=\"table-wrap\"><table><thead><tr><th>Slot</th><th>Links</th></tr></thead><tbody><tr><td>Helmet (Archdemon Crown)</td><td>Penance Brand — Inspiration — Ignite Proliferation — Cruelty</td></tr><tr><td>Body Armour</td><td>Raise Spectre — Flesh and Stone — Tempest Shield — Herald of Purity — Herald of Thunder — Herald of Ash</td></tr><tr><td>Gloves</td><td>Summon Lightning Golem — Summon Flame Golem — Summon Chaos Golem — Summon Stone Golem</td></tr><tr><td>Boots</td><td>Flammability — Hex Bloom; Herald of Ice — Herald of Agony</td></tr><tr><td>Weapon (Grace of the Goddess)</td><td>Molten Shell — Cast when Damage Taken; Flame Surge</td></tr><tr><td>Shield (Aegis Aurora)</td><td>Flame Dash — Shield Charge — Faster Attacks</td></tr><tr><td>Ring (Lost Unity)</td><td>Herald of the Hive (granted, level 30)</td></tr></tbody></table></div></div>"
+  },
+  {
+   "id": "gear",
+   "title": "Endgame uniques, flasks, jewels",
+   "html": "\n<p><span class=\"tag-329\">3.29</span> This is the guide’s “Endgame Unique Gearing” list. The “when” column is our reading of which PoB stage the item first appears in.</p>\n<div class=\"table-wrap\"><table><thead><tr><th>Item</th><th>First in</th><th>Guide’s reason</th></tr></thead><tbody><tr><td>Nycta’s Lantern / Rebuke of the Vaal / Martyr of Innocence</td><td>Day 1 (Rebuke on swap)</td><td>Excellent damage with Spellblade; the best accessible options before a premium weapon.</td></tr><tr><td>Obliteration</td><td>Day 1</td><td>Faster mapping and explosion clear. Remove Spellblade with it.</td></tr><tr><td>Grace of the Goddess</td><td>Day 3</td><td>High-budget endgame weapon. Drops from Uber Maven.</td></tr><tr><td>Mark of Submission</td><td>Day 1</td><td>Front-loaded curse automation and a substantial damage increase.</td></tr><tr><td>Polaric Devastation</td><td>Day 1</td><td>Left ring slot, for the large damage increase from Cover Enemies in Ash.</td></tr><tr><td>Lost Unity</td><td>Day 2</td><td>Herald-stacking ring; core of the final setup.</td></tr><tr><td>Honourhome</td><td>Guide text only</td><td>Strong budget helmet before a 6-link body; gem-level mods give cheap early damage.</td></tr><tr><td>Aegis Aurora</td><td>Day 1</td><td>Very strong once you have high armour and attack/spell block. Not a standalone defence.</td></tr><tr><td>Rumi’s Concoction</td><td>Day 1</td><td>Cheap extra attack and spell block on the way to block cap.</td></tr><tr><td>Cinderswallow Urn</td><td>Day 3/4</td><td>Strong offensive flask. It has several possible mods, so check the exact version before buying.</td></tr><tr><td>The Light of Meaning (Armour or Fire Damage)</td><td>Day 1</td><td>Usually inexpensive; large armour or a solid damage increase.</td></tr><tr><td>The Red Nightmare</td><td>Day 1</td><td>High-budget attack block, depending on socket and nearby nodes.</td></tr><tr><td>Elegant Hubris (Caspiro, Supreme Ostentation)</td><td>Day 3</td><td>Very high budget; makes room for herald-effect tattoos. Check the seed.</td></tr><tr><td>Headhunter / Venarius’ Astrolabe / Oriath’s End / Wine of the Prophet / Stormshroud</td><td>Day 4–DoT cap</td><td>In the PoBs; the guide text doesn’t discuss them individually.</td></tr></tbody></table></div>\n<p>Rare-item notes come from the PoBs, not guide prose. The Archdemon Crown helmet has +2 to socketed gems, “Supported by Level 20 Burning Damage,” and 30% more elemental damage. There’s an Ignite Proliferation glove implicit, a Citrine amulet with DoT multiplier and +1 to all gems, and DoT or fire DoT multiplier jewels. The guide has crafting videos for the Archdemon helmet and the explode body armour.</p>\n<p>Flasks in the Day-1 PoB: Divine Life, Quartz, Quicksilver, Silver, and Rumi’s Concoction (Granite). Later: Cinderswallow (Silver), Wine of the Prophet (Gold), and Oriath’s End (Bismuth).</p>\n<ul class=\"checklist\" data-group=\"uniques\">\n<li><label><input type=\"checkbox\" id=\"u-obl\"><span>Obliteration (or a Spellblade weapon)</span></label></li>\n<li><label><input type=\"checkbox\" id=\"u-aegis\"><span>Aegis Aurora + Rumi’s Concoction</span></label></li>\n<li><label><input type=\"checkbox\" id=\"u-polaric\"><span>Polaric Devastation</span></label></li>\n<li><label><input type=\"checkbox\" id=\"u-mos\"><span>Mark of Submission</span></label></li>\n<li><label><input type=\"checkbox\" id=\"u-lom\"><span>The Light of Meaning</span></label></li>\n<li><label><input type=\"checkbox\" id=\"u-lu\"><span>Lost Unity (Hive)</span></label></li>\n<li><label><input type=\"checkbox\" id=\"u-hh\"><span>Headhunter</span></label></li>\n<li><label><input type=\"checkbox\" id=\"u-grace\"><span>Grace of the Goddess</span></label></li>\n</ul>"
+  },
+  {
+   "id": "endgame",
+   "title": "Endgame and Atlas farming",
+   "html": "\n<h3>Map regex (guide)</h3>\n<p>This filters out Elemental Reflect, No Life or Mana Regeneration, Reduced Chance to Block, and Monsters Avoid Elemental Ailments:</p>\n<div class=\"copy-row\"><span>Standard</span><code>&quot;!ilm|ur$|% of e|reg&quot;</code><button class=\"btn\" type=\"button\" data-copy=\"&quot;!ilm|ur$|% of e|reg&quot;\">Copy</button></div>\n<p>Stricter. It also filters patches of consecrated ground (“can be annoying on bosses”) and −max res (“can kill you”):</p>\n<div class=\"copy-row\"><span>Stricter</span><code>&quot;!ents$|s of co|ur$|m resistances$|t reg&quot;</code><button class=\"btn\" type=\"button\" data-copy=\"&quot;!ents$|s of co|ur$|m resistances$|t reg&quot;\">Copy</button></div>\n<p class=\"note\">Map mod wording could change in 3.30. Test the strings on your first map stack.</p>\n<h3>Early money</h3>\n<p>The build guide has no farming or Atlas strategy section. Early money comes from normal mapping and the Atlas basics below.</p>\n<h3>3.30 Atlas basics (official notes)</h3>\n<p>Scarabs are gone. Threads replace them: use them at the Map Device to add a league mechanic, up to eight, with rising chances of strong transformative effects. Thread types: Abyss, Bestiary, Betrayal, Blight, Expedition, Incursion, Legion, Ritual, and Ultimatum, plus Frayed Thread. Shaped Regions grant free Threads, so use those first. The Atlas tree is rebuilt (start at the centre, 150 points). With limited time, pick one mechanic you enjoy, path to it from the centre, and take the generic map, pack, and currency wheels on the way. The build guide gives no 3.30 Atlas advice.</p>\n<h3>Covens and Fates</h3>\n<p>Do the rites in each area, pick a Fate (each one raises both rewards and difficulty), and empower the boss before you kill it. Viscera from empowered bosses go on your Wickerman. Per the official FAQ (9 November 2026), you have to choose at the last encounter before you’re shown a new set of Fates.</p>"
+  },
+  {
+   "id": "launchday",
+   "title": "Check on launch day",
+   "html": "\n<p>Written 11 November 2026, morning, America/Toronto. Run through this before your first session. Ticks are saved in this browser only.</p>\n<p><button class=\"btn btn-ghost\" type=\"button\" id=\"reset-progress\">Clear this build’s checked steps</button></p>\n<ul class=\"checklist\" data-group=\"launch\"><li><label><input type=\"checkbox\" id=\"l1\"><span>Fates and Grim Fates list: read the full modifier pool (pathofexile.com/covens, poewiki, poedb). Look for any DoT reduction, regen, ailment or ignite immunity, or extra boss life. That is the main risk to the green verdict.</span></label></li><li><label><input type=\"checkbox\" id=\"l2\"><span>Guide update: is the <a href=\"https://mobalytics.gg/poe/builds/penance-brand-ignite-elementalist-league-starter\" target=\"_blank\" rel=\"noopener\">Mobalytics guide</a> retitled 3.30, with a changed tree, gems, or ascendancy order? Prefer the author’s new version over this page.</span></label></li><li><label><input type=\"checkbox\" id=\"l3\"><span>A 3.30 PoB: once Path of Building Community ships 3.30 data, re-import the Day-1 PoB and compare DPS with the table under Why.</span></label></li><li><label><input type=\"checkbox\" id=\"l4\"><span>Launch is confirmed for Fri 13 Nov, 2:00 PM ET (11:00 AM PT; <a href=\"https://x.com/pathofexile/status/2117006675354009627\" target=\"_blank\" rel=\"noopener\">official X post</a>). On the day, glance at pathofexile.com/covens for any delay.</span></label></li><li><label><input type=\"checkbox\" id=\"l5\"><span>The AP Leveling Spellcaster filter is updated for 3.30.</span></label></li><li><label><input type=\"checkbox\" id=\"l6\"><span>Create a Witch. Paste the Act 1 vendor regex. Freezing Pulse first; Added Lightning and Added Cold before Brutus.</span></label></li><li><label><input type=\"checkbox\" id=\"l7\"><span>Bandit: help Alira. Labs: Liege, then Shaper of Storms, Shaper of Flames, Mastermind of Discord.</span></label></li><li><label><input type=\"checkbox\" id=\"l8\"><span>After Kitava: recap resists for −60%, save the map regex, and buy the Day-1 uniques as currency allows.</span></label></li></ul>"
+  },
+  {
+   "id": "sources",
+   "title": "Sources",
+   "html": "<div class=\"sources\">\n<a class=\"source-card\" href=\"https://mobalytics.gg/poe/builds/penance-brand-ignite-elementalist-league-starter\" target=\"_blank\" rel=\"noopener\"><strong>animeprincess — Penance Brand Ignite Elementalist</strong><span>Mobalytics · 3.29 · updated 11 Nov 2026</span></a>\n<a class=\"source-card\" href=\"https://www.pathofexile.com/forum/view-thread/4013680\" target=\"_blank\" rel=\"noopener\"><strong>Official 3.30.0 patch notes</strong><span>pathofexile.com · 10 Nov 2026</span></a>\n<a class=\"source-card\" href=\"https://www.pathofexile.com/forum/view-thread/4013527\" target=\"_blank\" rel=\"noopener\"><strong>Covens of Umbra FAQ</strong><span>pathofexile.com · 9 Nov 2026</span></a>\n<a class=\"source-card\" href=\"https://www.pathofexile.com/covens\" target=\"_blank\" rel=\"noopener\"><strong>Covens landing page</strong><span>pathofexile.com</span></a>\n<a class=\"source-card\" href=\"https://pobb.in/CIOiseTzGrbX\" target=\"_blank\" rel=\"noopener\"><strong>PoB — Day 1 Pre-Hive</strong><span>pobb.in</span></a><a class=\"source-card\" href=\"https://pobb.in/EJYQ350oaWgQ\" target=\"_blank\" rel=\"noopener\"><strong>PoB — Day 2 Hive</strong><span>pobb.in</span></a><a class=\"source-card\" href=\"https://pobb.in/yBPekXqhOUit\" target=\"_blank\" rel=\"noopener\"><strong>PoB — Day 3 Clusters + Timeless</strong><span>pobb.in</span></a><a class=\"source-card\" href=\"https://pobb.in/YVI9BW4DZRoX\" target=\"_blank\" rel=\"noopener\"><strong>PoB — Day 4 Headhunter</strong><span>pobb.in</span></a><a class=\"source-card\" href=\"https://pobb.in/8JX9SSSojYXl\" target=\"_blank\" rel=\"noopener\"><strong>PoB — Day 5 Double clusters</strong><span>pobb.in</span></a><a class=\"source-card\" href=\"https://pobb.in/7w6PsIVeeguZ\" target=\"_blank\" rel=\"noopener\"><strong>PoB — DoT cap</strong><span>pobb.in</span></a><a class=\"source-card\" href=\"https://pobb.in/qTObtBs2iZdo\" target=\"_blank\" rel=\"noopener\"><strong>PoB — Level 100</strong><span>pobb.in</span></a>\n<a class=\"source-card\" href=\"https://www.pathofexile.com/account/view-profile/xsnowingx-1952/item-filters\" target=\"_blank\" rel=\"noopener\"><strong>AP Leveling Spellcaster filter</strong><span>pathofexile.com</span></a>\n<a class=\"source-card\" href=\"https://github.com/HeartofPhos/exile-leveling\" target=\"_blank\" rel=\"noopener\"><strong>Exile Leveling route + gem tables (3.29)</strong><span>GitHub</span></a>\n<a class=\"source-card\" href=\"https://poe.re/vendor\" target=\"_blank\" rel=\"noopener\"><strong>poe.re vendor regex</strong><span>OutputString.ts (veiset/poe-vendor-string)</span></a>\n<a class=\"source-card\" href=\"https://www.poewiki.net/wiki/Resistance\" target=\"_blank\" rel=\"noopener\"><strong>poewiki Resistance (penalties)</strong><span>−30% after Act 5, −60% after Act 10</span></a>\n</div>"
+  }
+ ]
+}

@@ -1,0 +1,2187 @@
+{
+  "slug": "earthshatter-berserker",
+  "name": "Earthshatter Berserker",
+  "class": "Marauder",
+  "ascendancy": "Berserker",
+  "status": "Main 3.30",
+  "statusNote": "Phil’s main since 12 Nov 2026: most of his playtime is launch night and the next few days, so a smooth, tanky first night beats an Uber ceiling. Boneshatter Juggernaut is the backup and Penance Brand an alternative (12 Nov head-to-head: Earthshatter stays the main, about 60% confidence). 3.30 audit: green, about 85%. The author expects an investment ceiling.",
+  "featured": true,
+  "order": 1,
+  "storageKey": "poe-es-bers-330",
+  "pob": "https://pobb.in/-qaBw-u7dKYl",
+  "summary": "Melee slam from Library_IT_guy’s 3.29 Reddit guide, with an updated PoB paste from 12 November 2026 (still titled [3.29]) that adds campaign leveling trees and a gem checklist. Ground Slam, Sunder at 12, stay on Sunder through the campaign and early 5-link maps, and level Earthshatter in the weapon swap. Warcry-exerted spikes, huge armour and life; farmed Uber Sirus and Uber Uber Elder per the author, who also expects an investment ceiling.",
+  "guideCredit": "Library_IT_guy (Reddit, 3.29; updated PoB paste 12 Nov 2026, still titled [3.29], with LEVELING 1–6 trees and a campaign gem checklist — this is the campaign and endgame source); zone route from Exile Leveling; ImExile kept as a reference where his option is stronger or the author is silent",
+  "hero": {
+    "eyebrow": "Path of Exile 1 · League start reference · Main build",
+    "title": "Earthshatter Berserker: 3.30 launch guide",
+    "lede": "A personal guide for GreySky: softcore, limited playtime, most of the playing on launch night and the days right after. You chose this on 12 November 2026 for a smooth first night; Boneshatter Juggernaut is the backup (the head-to-head is below) and Penance Brand the alternative if you later want a higher Uber ceiling. Build data comes from Library_IT_guy’s 3.29 Reddit guide and his updated PoB paste of 12 November 2026 (still titled [3.29]). The act-by-act gems, trees and the Sunder-to-Earthshatter swap now follow that paste, compared against ImExile’s older leveling tabs — ImExile is kept only where his option is stronger or the author is silent. Checked against the official 3.30.0 notes. Audit: green, about 85% confidence. The author’s own caveat: an investment ceiling at Mageblood and GG gear.",
+    "pills": [
+      "Softcore trade",
+      "Marauder → Berserker",
+      "Updated PoB 12 Nov · paste still titled 3.29",
+      "Launch Fri 13 Nov 2026 · 2:00 PM ET"
+    ]
+  },
+  "callouts": [
+    {
+      "kind": "info",
+      "title": "Updated PoB (12 Nov 2026): campaign leveling is in, paste still titled [3.29]",
+      "html": "Library_IT_guy published a new Path of Building paste, <a href=\"https://pobb.in/-qaBw-u7dKYl\" target=\"_blank\" rel=\"noopener\">https://pobb.in/-qaBw-u7dKYl</a>, on about 12 November 2026. The paste title is still “Level 100 Earthshatter Berserker [3.29]”. It adds six campaign leveling trees (LEVELING 1–6) and a compact gem checklist in the Notes. Use this paste over the older five-set one (<a href=\"https://pobb.in/teCPY7qKHCed\" target=\"_blank\" rel=\"noopener\">https://pobb.in/teCPY7qKHCed</a>). The Reddit thread is still titled [3.29] and still links the old paste. No 3.30.0a hotfix was on the official <a href=\"https://www.pathofexile.com/forum/view-forum/patch-notes\">patch-notes forum</a> as of about 9 a.m. on 13 November 2026, America/Toronto. Build-specific power is still checked against the <a href=\"https://www.pathofexile.com/forum/view-thread/4013680\">official 3.30.0 notes</a>."
+    },
+    {
+      "kind": "info",
+      "title": "Campaign plan (13 Nov afternoon): author’s Notes and trees, compared with ImExile",
+      "html": "Library_IT_guy’s paste now has a campaign gem checklist and LEVELING 1–6 trees, so the act cards below follow that plan, not ImExile’s tabs, wherever the two disagree. ImExile is still used for vendor regex, the Early-maps mana-flask warning, an optional Cast when Damage Taken – Molten Shell safety pair, and optional Momentum if you already have a green socket. The Exile Leveling zone route is unchanged, except Act 2 now kills all three bandits and turns the amulets in to <strong>Eramir</strong> (the author’s PoB setting), instead of helping Alira."
+    }
+  ],
+  "before": [
+    {
+      "id": "start",
+      "title": "How to use this guide",
+      "html": "\n<p>This is your main-build page, for league start and the first weeks of mapping. It doesn’t replace the guide or Path of Building. Build data comes from <a href=\"https://www.reddit.com/r/PathOfExileBuilds/comments/1vyxryl/329_earthshatter_berserker_new_player_friendly/\" target=\"_blank\" rel=\"noopener\">Library_IT_guy’s Reddit guide</a> “[3.29] Earthshatter Berserker – New Player Friendly! | League Start to Ubers” (posted 26 August 2026, updated 31 August 2026 with a “Final God Tier variant”) and its older five-set PoB. On about 12 November 2026 he posted an updated paste with campaign leveling trees and a gem checklist (<a href=\"https://pobb.in/-qaBw-u7dKYl\" target=\"_blank\" rel=\"noopener\">https://pobb.in/-qaBw-u7dKYl</a>; the paste title is still [3.29]). It’s checked against the official 3.30.0 notes. Use the new paste.</p>\n<p><span class=\"tag-329\">3.29</span> marks guide or PoB material. <span class=\"tag-330\">3.30</span> marks lines quoted from the official notes. Where the guide is silent (leveling links, act order, bandit, lab timing, regexes, prices) this page fills the gap from other sources and says which one. Leveling gems and their sources come from ImExile’s <a href=\"https://mobalytics.gg/poe/builds/imexile-earthshatter-berserker-slams\" target=\"_blank\" rel=\"noopener\">Mobalytics guide</a> (3.29 text, 3.28 tag) and <a href=\"https://github.com/HeartofPhos/exile-leveling\" target=\"_blank\" rel=\"noopener\">Exile Leveling</a> quest and vendor tables for a Marauder. “Our suggestion” means no source says it.</p>\n<p>The new PoB uses the <strong>Loadouts</strong> dropdown (top-right in Path of Building). Endgame loadouts: <strong>1 – 75 – Early Mapping</strong>, <strong>2 – 93 – Red Maps – Ele Ailment Immunity, Rare Helmet</strong>, <strong>3 – 94 – Echoes of Creation</strong>, <strong>4 – 96 – Clusters + Echoes, Pre-Mageblood</strong>, <strong>5 – 98 – Mageblood Transition</strong>, <strong>6 – 100 – Min Max Expensive</strong>, and <strong>7 – Uber Pinnacle Killer Swap (Perforate of Duality)</strong>, plus <strong>LEVELING 1–6</strong> trees (one shared “Leveling – SEE NOTES” skill set). The older five-set paste is kept below for reference.</p>\n<p class=\"copy-row\"><span>Updated PoB (12 Nov, use this):</span><code>https://pobb.in/-qaBw-u7dKYl</code><button class=\"btn btn-gold\" type=\"button\" data-copy=\"https://pobb.in/-qaBw-u7dKYl\">Copy link</button><a class=\"btn\" href=\"https://pobb.in/-qaBw-u7dKYl\" target=\"_blank\" rel=\"noopener\">Open</a></p><p class=\"copy-row\"><span>Older five-set PoB (31 Aug Reddit thread):</span><code>https://pobb.in/teCPY7qKHCed</code><button class=\"btn\" type=\"button\" data-copy=\"https://pobb.in/teCPY7qKHCed\">Copy link</button><a class=\"btn\" href=\"https://pobb.in/teCPY7qKHCed\" target=\"_blank\" rel=\"noopener\">Open</a></p>\n<p class=\"note\">Search snippets of the same post still show the original PoB https://pobb.in/Xn034Q4daDQC (four snapshots). This page now uses the 12 November paste as the main PoB. The five-set paste is the one still linked from the Reddit thread. The same post also links the PoB on <a href=\"https://maxroll.gg/poe/pob/ycfcql0i\" target=\"_blank\" rel=\"noopener\">Maxroll</a> and <a href=\"https://pob.codes/b/teCPY7qKHCe\" target=\"_blank\" rel=\"noopener\">pob.codes</a>. ImExile’s PoB with leveling tabs (1–20, Normal Lab, Cruel Lab, Maps…): <a href=\"https://pobb.in/EYzf3BsJemAt\" target=\"_blank\" rel=\"noopener\">https://pobb.in/EYzf3BsJemAt</a>.</p>"
+    },
+    {
+      "id": "why",
+      "title": "Why Earthshatter Berserker",
+      "html": "\n<p>Your profile: softcore, limited playtime, about 2k hours. You want one character that is strong “all the way” and can do most content, Ubers included. On 12 November 2026 you made this your <strong>main build</strong>: you’ll play mostly on launch night and the days right after (and much less once GTA is out), so a smooth, tanky first night and weekend matters more than an Uber ceiling. Boneshatter Juggernaut is now the backup (see “Earthshatter vs Boneshatter Juggernaut”) and Penance Brand Elementalist the alternative. The comparison with the best guide alternatives is in the next section.</p>\n<div class=\"verdict\"><span class=\"verdict-dot\"></span><div><p class=\"verdict-title\">3.30 audit: GREEN, about 85% confidence</p><p>Nothing in the official 3.30.0 notes or the New and Changed Gems post names Earthshatter, any warcry, Autoexertion, Echoes of Creation, Mageblood, or any Berserker ascendancy node. The only Berserker line is a bug fix: “Fixed a bug where Berserk Buff had an outdated description.” The real risks are indirect: the guide’s Week-1 Mageblood farm, gear-base changes, and the Fates pool. Separate from the audit: the author says the build has an <strong>investment ceiling</strong> (see below).</p></div></div>\n<h3>What the guide promises</h3>\n<p><span class=\"tag-329\">3.29</span> In the author’s words:</p>\n<blockquote class=\"quote\">My take on a classic build: Earthshatter Berserker from league start all the way through Ubers, level 100, and min/max.<cite>Library_IT_guy, r/PathOfExileBuilds, 26 Aug 2026 (updated 31 Aug 2026)</cite></blockquote>\n<blockquote class=\"quote\">Starting Budget: The random crap you pick up in campaign. Ending Budget: Mageblood + ~200 div if you want to absolutely min/max it and buy everything, including a GG 1300+ pDPS axe. Considerably cheaper if you craft your own gear; crafting guides are included.<cite>Library_IT_guy, r/PathOfExileBuilds, 26 Aug 2026 (updated 31 Aug 2026)</cite></blockquote>\n<blockquote class=\"quote\">Clears the atlas and reaches T16s with essentially no starting budget.<cite>Library_IT_guy, r/PathOfExileBuilds, 26 Aug 2026 (updated 31 Aug 2026)</cite></blockquote>\n<blockquote class=\"quote\">One-character-per-league build. Ubers, Wave 15 Simulacrum, juiced T16s, Nightmare Maps, 40/40, etc.<cite>Library_IT_guy, r/PathOfExileBuilds, 26 Aug 2026 (updated 31 Aug 2026)</cite></blockquote>\n<blockquote class=\"quote\">Very tanky and forgiving. Great for hitting level 100 or learning Uber fights because you can survive mistakes. Facetanks Uber Shaper beam with regen.<cite>Library_IT_guy, r/PathOfExileBuilds, 26 Aug 2026 (updated 31 Aug 2026)</cite></blockquote>\n<p>The author’s situation matches yours: “I’m not a racer or a full-time PoE player. I work a fulltime job… most of my playtime is evenings and weekends,” and “I also really hate doing the campaign twice, so whatever I play has to either do everything or allow me to transition to a stronger build on the same character later.”</p>\n<p>His listed cons, which matter for a limited-time player:</p>\n<blockquote class=\"quote\">Not a zoomer. There are much faster mapping builds.<cite>Library_IT_guy, r/PathOfExileBuilds, 26 Aug 2026 (updated 31 Aug 2026)</cite></blockquote>\n<blockquote class=\"quote\">Earthshatter + 2 manual Warcries + 2 movement skills. The Warcries are extremely fast and mostly amount to tapping them periodically while attacking, but this isn't a one-button build. They're also too powerful to ignore: roughly 25% more damage and 25% more armour.<cite>Library_IT_guy, r/PathOfExileBuilds, 26 Aug 2026 (updated 31 Aug 2026)</cite></blockquote>\n<blockquote class=\"quote\">Tanky does not mean immortal. Ubers can absolutely still kill you. Eater is particularly nasty, although I comfortably farmed Uber Sirus and Uber Uber Elder.<cite>Library_IT_guy, r/PathOfExileBuilds, 26 Aug 2026 (updated 31 Aug 2026)</cite></blockquote>\n<blockquote class=\"quote\">Eventually you hit an investment ceiling. Once you're sitting on Mageblood and genuinely GG rares, there isn't much left to buy. At that point I'd save currency toward transitioning into something with more endgame scaling like a Strength Stacker Juggernaut or a Chieftain build.<cite>Library_IT_guy, r/PathOfExileBuilds, 26 Aug 2026 (updated 31 Aug 2026)</cite></blockquote>\n<p>Other sources agree on the ceiling. ImExile’s Mobalytics page lists “Outscaled by other builds at 30d+ budget” under weaknesses (3.28 Mirage tag). From my earlier notes, alkaizer’s 3.28 Mobalytics guide (<a href=\"https://mobalytics.gg/poe/builds/alkaizer-earthshatter-berserker-live\" target=\"_blank\" rel=\"noopener\">link</a>) says it “doesn’t scale that well into Uber content” and “gets outscaled with heavy investment.” That’s the honest answer to “strong all the way”: it gets you to Ubers (Uber Sirus and Uber Uber Elder per the author), but expect to want a different build for the top. The Penance page documents a DoT-cap path on the same character; this one doesn’t. See “Same-character respec path.”</p>\n<h3>Numbers: the guide text and the PoB disagree</h3>\n<div class=\"table-wrap\"><table><thead><tr><th>Source</th><th>DPS</th><th>EHP</th><th>Other</th></tr></thead><tbody><tr><td>Guide text (<span class=\"tag-329\">3.29</span>)</td><td>123M conservative (only 2 of 8 spike explosions hit); 339M maximum (8 spikes); “370mill+ dps for single target” with Perforate of Duality and Concentrated Effect</td><td>64K, no guard skill</td><td>“4k+ recovery per second between Life/ES regen and Leech”</td></tr><tr><td>God Tier PoB, stored stats</td><td>Total 31.2M; combined 66.0M</td><td>53.6K</td><td>Life 4,028, ES 646, Armour 68,481, 90% resists (stored), 3.47 attacks per second</td></tr></tbody></table></div>\n<p class=\"note\">These don’t reconcile and I can’t tell why from the files (the spike and config settings may differ from what was saved). Don’t plan around either as a measured Uber DPS.</p>\n<h3>Earthshatter Berserker vs Penance Brand Elementalist</h3>\n<div class=\"table-wrap\"><table><thead><tr><th></th><th>Earthshatter Berserker (main)</th><th>Penance Brand Elementalist (alternative)</th></tr></thead><tbody><tr><td>Style</td><td>Melee slam. Earthshatter, 2 manual warcries, 2 movement skills (guide)</td><td>Caster; ignite, auto-explode clear, brand for bosses</td></tr><tr><td>Campaign</td><td>Ground Slam, then Sunder at 12: “will absolutely demolish the campaign” (guide)</td><td>Freezing Pulse, Firestorm, Penance Brand in Act 10</td></tr><tr><td>Defence</td><td>64K EHP and 4k+ recovery per second (guide text); armour-based</td><td>Armour, block and Mind over Matter (that page: 78% block, 899K simulated EHP in the DoT-cap PoB)</td></tr><tr><td>Starting budget</td><td>“The random crap you pick up in campaign”</td><td>Budget mapper on Day 1, per that page</td></tr><tr><td>Documented top end</td><td>Mageblood + ~200 div; the author expects an investment ceiling</td><td>Headhunter, then the DoT cap (the guide’s card shows 36M)</td></tr><tr><td>Uber evidence in sources</td><td>Uber Sirus and Uber Uber Elder farmed; Eater nasty (guide). Counter-evidence: alkaizer 3.28 “outscaled”</td><td>No boss-kill claims on that page</td></tr><tr><td>3.30 audit</td><td>Green, ~85%; nothing direct</td><td>Green, ~85%; only the golem-aura nerfs touch it</td></tr><tr><td>Biggest 3.30 unknown</td><td>The guide’s Week-1 Mageblood farm; Fates pool</td><td>Fates pool; Headhunter, cluster and Grace of the Goddess prices</td></tr></tbody></table></div>\n<h3>When to switch to Penance Brand instead</h3>\n<ul>\n<li>You keep playing past the first weeks and want a higher Uber ceiling: Penance documents a Headhunter and DoT-cap path on the same character.</li>\n<li>Earthshatter goes red on launch day (a Fate, a changed Fate pool, or a missed nerf).</li>\n<li>You find melee warcry-juggling tiring and prefer a caster. The tankier Marauder can later ascendancy-swap (see respec path).</li>\n</ul>\n<h3>Popularity (poe.ninja, previous league)</h3>\n<p><span class=\"tag-329\">3.29</span> From the poe.ninja Allflame snapshot 1728-20261110-00435 (3.29, softcore trade; Earthshatter main skill, Berserker): <strong>483</strong> characters in the late snapshot and <strong>1,102</strong> in the one labelled week 1. Of the 483: 92 (19%) wore Mageblood, 110 (23%) wore Echoes of Creation and 68 (14%) wore Ashes of the Stars. poe.ninja only lists the main skill, so this is a popularity proxy and not an Uber-kill count.</p>\n<h3>Risks</h3>\n<ul>\n<li><strong>Week-1 Mageblood farm:</strong> likely changed. See Endgame.</li>\n<li><strong>Echoes of Creation can kill you:</strong> it makes you take physical damage on each Earthshatter attack. ImExile’s PoB notes and Maxroll both warn about it. See Gear.</li>\n<li><strong>Still a 3.29-titled guide:</strong> the new PoB paste (12 Nov) is still titled [3.29], and the Reddit thread still links the older paste. Gem and item prices will differ at a fresh league start.</li>\n<li><strong>The ceiling:</strong> the reason Penance Brand is kept as the alternative.</li>\n</ul>"
+    },
+    {
+      "id": "guide",
+      "title": "Why this guide: the alternatives, compared (12 Nov 2026)",
+      "html": "<p>You asked on 12 November 2026 to make sure this is the best league-start version of Earthshatter Berserker. I checked every Earthshatter or Sunder Berserker guide I could find. <strong>Result: Library_IT_guy’s guide stays the build-data source</strong>. On 13 November 2026 (morning, America/Toronto) Library_IT_guy’s updated paste was confirmed: <a href=\"https://pobb.in/-qaBw-u7dKYl\" target=\"_blank\" rel=\"noopener\">https://pobb.in/-qaBw-u7dKYl</a> (still titled [3.29], with campaign leveling trees). No other Earthshatter Berserker author (ImExile, alkaizer, Maxroll) had a 3.30 PoB. The 3.30.0 notes still don’t touch Earthshatter, Sunder or any warcry.</p><div class=\"table-wrap\"><table><thead><tr><th>Guide</th><th>Date and patch</th><th>What it gives</th><th>Verdict for you</th></tr></thead><tbody><tr><td><a href=\"https://www.reddit.com/r/PathOfExileBuilds/comments/1vyxryl/329_earthshatter_berserker_new_player_friendly/\" target=\"_blank\" rel=\"noopener\">Library_IT_guy, Reddit</a> (this page’s source)</td><td>Posted 26 Aug 2026, updated 31 Aug 2026. “[3.29]”</td><td>Older five-set PoB from Day 1 (Lv 75) to “God Tier,” plus a 12 November paste with seven endgame loadouts, six campaign leveling trees, and a compact gem checklist (paste still titled [3.29]). Pros and cons; budget from “random crap you pick up in campaign” to Mageblood + ~200 div; crafting guides and a Week-1 Mageblood farm (video). The author works full time and hates doing the campaign twice.</td><td><strong>Best.</strong> Newest, most complete Day 1 to endgame path, and the author’s situation is yours.</td></tr><tr><td><a href=\"https://mobalytics.gg/poe/builds/imexile-earthshatter-berserker-slams\" target=\"_blank\" rel=\"noopener\">ImExile, Mobalytics</a> (leveling source)</td><td>Updated 24 Jul 2026. Page tagged 3.28 Mirage, titled “[3.29]”; author: “exactly the same in 3.29 as 3.28 pretty much”</td><td>Leveling tabs (1–20, Normal Lab, Cruel Lab), vendor regex, gem sources, a seven-variant PoB <a href=\"https://pobb.in/EYzf3BsJemAt\" target=\"_blank\" rel=\"noopener\">pobb.in/EYzf3BsJemAt</a>. Cons in his words: “Mana management can be frustrating early maps” and “Outscaled by other builds at 30d+ budget”. Hardcore-oriented.</td><td>Reference only. Older (3.28) and hardcore-balanced; it states no Uber path. Used this afternoon as a comparison, not as the campaign plan.</td></tr><tr><td><a href=\"https://mobalytics.gg/poe/builds/alkaizer-earthshatter-berserker-live\" target=\"_blank\" rel=\"noopener\">alkaizer, Mobalytics</a></td><td>Updated 10 Mar 2026, tagged 3.28</td><td>“3-4m Day 1 DPS”, “4 Watchstones Done Easily”; con: “Gets outscaled by other builds with heavy investment”.</td><td>Older (3.28). I saw no stage-by-stage PoB sets on the page. Same ceiling warning.</td></tr><tr><td><a href=\"https://mobalytics.gg/poe/builds/ben-berserker-earthshatter-leaguestarter\" target=\"_blank\" rel=\"noopener\">Ben_, Mobalytics</a> and <a href=\"https://mobalytics.gg/poe/builds/hcssf-earthshatter-berserker-league-starter\" target=\"_blank\" rel=\"noopener\">everseen, Mobalytics</a></td><td>10 Mar 2026 and 14 Mar 2026, both tagged 3.28</td><td>HCSSF-style league-start notes. Ben_ lists “Hard to Scale past 10m” as a con.</td><td>Older HCSSF guides; not for a trade player.</td></tr><tr><td><a href=\"https://maxroll.gg/poe/build-guides/earthshatter-slayer-league-starter\" target=\"_blank\" rel=\"noopener\">Maxroll: Earthshatter Slayer (cArn_)</a> and <a href=\"https://maxroll.gg/poe/build-guides/facebreaker-luminary-league-starter\" target=\"_blank\" rel=\"noopener\">Facebreaker Luminary</a></td><td>17 Sep 2026 (Slayer) and 11 Nov 2026 (Luminary, Scion)</td><td>Maxroll has no Earthshatter Berserker guide. Both of these are other ascendancies. This page uses the Luminary guide’s “swap to Earthshatter after Kitava” tip.</td><td>Different ascendancies. Tip used, build not.</td></tr><tr><td>bananananna, Sunder Berserker sheet and <a href=\"https://pobb.in/3w71EwxJJwbR\" target=\"_blank\" rel=\"noopener\">PoB</a></td><td>Last update 10 Nov 2026 (checked against the 3.30 notes by the author)</td><td>Boss-by-boss gem sets Hillock to Malachai, filters, crafting notes. Endgame stays on <strong>Sunder</strong>. Stored PoB stats (level 100, whichever set was active when saved): 8.19M total DPS, 43,429 armour, 154,876 EHP. The author’s note says the Recombinator changed in 3.30.</td><td>Best 3.30-dated leveling cross-check (see Leveling). Not Earthshatter, so not the build source.</td></tr><tr><td><a href=\"https://pobarchives.com/build/JicPi6X6\" target=\"_blank\" rel=\"noopener\">Dale and Dale (video, Maxroll PoB)</a></td><td>Posted about 12 Nov 2026, titled “(3.30)”</td><td>A level-40 Berserker PoB (Sunder, then Earthshatter gem sets). Leveling only; I haven’t watched the video.</td><td>Cross-check only.</td></tr><tr><td><a href=\"https://x.com/Tytykiller_/status/2120307205190869499\" target=\"_blank\" rel=\"noopener\">Tytykiller’s 3.30 list (X, 10 Nov 2026, 7:06 PM ET)</a></td><td>Posted after the 3.30 notes: “maybe elementalist builds move down like 1 tier”</td><td>#1 is “Zerker slams or Bleed Slayer Slams or Slams -> Bannerman (rated them too low last league)”. It names no skill; “Flicker Strike Zerker” is separate at #8. He says his list is for “is this viable to play for the first day of a league”, which is your goal. His 3.27 video had “1. Earthshatter Zerker” at #1, and the Mobalytics guide above is titled “Earthshatter Berserker Slams”. One reply (11 Nov, 1:13 AM ET) calls “the tier list” satire because it’s “the exact same list as last league”; he doesn’t say which list.</td><td>Supports slams for a smooth first day. It doesn’t pick Earthshatter over Sunder, so the exact skill is unverified.</td></tr><tr><td>aoeah and Sanctuary Relic lists (opinion only)</td><td>3.30</td><td>aoeah rates Earthshatter Berserker 5/5 and links <a href=\"https://pobb.in/CVRNN6PF4yyj\" target=\"_blank\" rel=\"noopener\">pobb.in/CVRNN6PF4yyj</a> (an unattributed level-89 PoB: 1.74M DPS, 31K EHP). Sanctuary Relic rates it B tier (4/5).</td><td>Not used. No author or testing behind the PoB.</td></tr></tbody></table></div><h3>Why Library_IT_guy’s, in four points</h3>\n    <ol>\n    <li><strong>The only complete Day 1 to Ubers path for Berserker.</strong> Five PoB sets with gear and gems per stage, from rares-only Day 1 through Mageblood and level 100 to a min-max set. ImExile’s PoB runs from 1–20 to “Endgame suppress” but is a 3.28 build he says is outscaled at 30d+ budget; the March guides are single snapshots. Sources: the Reddit post and its PoB, the Mobalytics pages.</li>\n    <li><strong>Newest.</strong> Updated 31 August 2026 on the 3.29 league. The others were last updated in March (3.28) or July (ImExile, 3.28 build); Maxroll’s Earthshatter guides are the Slayer and Scion Luminary versions.</li>\n    <li><strong>It fits your situation.</strong> The author says “I work a fulltime job… most of my playtime is evenings and weekends” and “I really hate doing the campaign twice”, and still claims 4 watchstones by day 3 (his claim, 3.29).</li>\n    <li><strong>The 12 November paste is the newest Earthshatter Berserker PoB.</strong> The official 3.30.0 notes and the gems post don’t name Earthshatter, Sunder or any warcry. The audit below still applies. The paste itself is still titled [3.29].</li>\n    </ol>\n    <h3>Where this guide is weaker, and what covers it</h3>\n    <ul>\n    <li><strong>Leveling plan:</strong> the 12 November paste now has the author’s own compact gem checklist and LEVELING 1–6 trees. The act cards below still follow the Exile Leveling zone route; follow the author’s checklist for gems (Sunder stays the main skill into early maps).</li>\n    <li><strong>Crafting:</strong> bananananna’s sheet flags “RECOMBINATOR CHANGED IN 3.30!” The notes say the Recombinator result now takes the item level of the selected input base, and it can’t be used on Corrupted items. I haven’t read Library_IT_guy’s crafting guides, so I can’t tell whether his axe crafts depend on it.</li>\n    <li><strong>Day-1 strength, honestly:</strong> I couldn’t get a clean headless Path of Building number for the Day-1 set. alkaizer’s “3-4m Day 1 DPS” and the guide’s own claims are the only Day-1 figures, and they come from different leagues. Treat them as rough.</li>\n    </ul>"
+    },
+    {
+      "id": "vsbs",
+      "title": "Earthshatter vs Boneshatter Juggernaut (12 Nov 2026)",
+      "html": "<p><span class=\"tag-329\">3.29</span> <span class=\"tag-330\">3.30</span> On 12 November 2026 I compared this build with <a href=\"/builds/boneshatter-juggernaut\">Boneshatter Juggernaut</a> (Zizaran, Maxroll, 3.29 guide with a 3.30-aware PoB) for a smooth launch night. <strong>Earthshatter Berserker stays the main, at about 60% confidence.</strong> Boneshatter Juggernaut is now the backup and has its own full page.</p>\n<div class=\"table-wrap\"><table><thead><tr><th></th><th>Boneshatter Juggernaut (this page)</th><th>Earthshatter Berserker (main)</th><th>Verdict</th></tr></thead><tbody><tr><td>Campaign speed</td><td>Same Marauder route and the same skills to Act 10: Ground Slam (1–4), Spectral Throw or Ground Slam (4–12), Sunder from 12. Ziz: “We level with the tried-and-tested Sunder all the way to Merciless lab” (PoB notes).</td><td>Ground Slam, then Sunder at 12: “will absolutely demolish the campaign” (Reddit guide). Earthshatter takes over after Act 10.</td><td><strong>Tie.</strong> They only diverge at the first lab and again at Act 10.</td></tr><tr><td>Launch-night mapping</td><td>Maxroll tags: “Average clear speed”, “Fast to 4 watchstones”. Needs the transfigured gem (a random lab roll or a purchase). Ziz in the video: “it really gets the job done” and “it comes online so fast”.</td><td>Earthshatter from Act 10, wait for 20% quality (Maxroll’s Scion page). Maxroll’s Earthshatter guide is for a different build.</td><td><strong>Slight edge Earthshatter</strong> on clear, <strong>edge Boneshatter</strong> on not dying. No clear-speed numbers exist for either.</td></tr><tr><td>Defence</td><td>Stored in the PoB: Endgame {3} has 90% physical reduction, 10 Endurance Charges, 33.7K armour, 71K effective hit pool (our recalculation matches its stored stats). At level 81 (Early Game): 77% reduction, 21K. Maxroll: “one of the tankiest league starters.”</td><td>Guide text 64K EHP and 4k+ recovery per second, PoB God Tier 53.6K; armour-based. Different PoB configs, so not like-for-like.</td><td><strong>Edge Boneshatter.</strong> The PoB configs aren’t comparable, but Maxroll (“one of the tankiest league starters”) and Tyty (“unkillable”) both call it tanky.</td></tr><tr><td>Single target</td><td>Maxroll tag “Uber boss viable”, with “Less late game scaling”. PoB Endgame combined (hit + bleed) 9.65M.</td><td>Guide: Uber Sirus and Uber Uber Elder were farmed. PoB God Tier 31.2M/66.0M vs 123M/339M in the text (unreconciled).</td><td><strong>Unknown.</strong> The DPS figures come from different PoB configs and shouldn’t be compared.</td></tr><tr><td>Budget and weapon dependence</td><td>Maxroll: “cheap”, no uniques required; Kaom’s Sign helps; Ryslatha’s Coil (“about 40% more damage, number 1 priority”) “could be hard to get”. Needs a good Sundering Axe (≥16% attack speed, high average physical damage). Recombinator rules changed in 3.30.</td><td>The author’s own con is an investment ceiling at Mageblood and GG gear. Needs a good axe too. poe.ninja 3.29: 19% of Earthshatter Berserkers wore Mageblood.</td><td><strong>Edge Boneshatter</strong> for a cheap start (poe.ninja 3.29: only 6% had Mageblood). Both are weapon-dependent.</td></tr><tr><td>Guide quality</td><td>Zizaran/Maxroll plus a 12-loadout PoB with leveling skill sets, a 3.30 notes box, and a video. But the Maxroll text is 3.29, not 3.30.</td><td>Reddit 3.29 guide (31 Aug) plus a 12 November PoB paste (still titled [3.29]) with campaign leveling trees; zone route from Exile Leveling.</td><td><strong>Edge Boneshatter</strong> for completeness and 3.30 awareness.</td></tr><tr><td>Ceiling</td><td>Maxroll: “Uber boss viable” but “Less late game scaling”.</td><td>Author expects an investment ceiling; no Uber-kill data for either build was found.</td><td><strong>Unknown.</strong> Maxroll’s own con for Boneshatter is “Less late game scaling”; Earthshatter’s author concedes an investment ceiling.</td></tr><tr><td>Ease of play (buttons)</td><td>Boneshatter; Leap Slam + Frostblink; Forbidden Rite before pinnacles; warcries via Autoexertion; Cast when Damage Taken triggers Vaal Molten Shell. You must watch Trauma stacks and Endurance Charges, and avoid the map mods in the regex.</td><td>Earthshatter, two manual warcries, two movement skills (guide).</td><td><strong>Roughly even</strong>; Boneshatter has more things that can silently go wrong (self-damage, stun immunity).</td></tr><tr><td>Community signal</td><td>Tyty’s 3.30 list (<a href=\"https://x.com/Tytykiller_/status/2120307205190869499\" target=\"_blank\" rel=\"noopener\">X, 10 Nov</a>): #13, “Boneshatter Jugg or Glad (Jugg if you want to be unkillable, otherwise glad)”. poe.ninja 3.29 softcore trade: Boneshatter of Complex Trauma / Juggernaut 561 characters late (987 in week 1).</td><td>Tyty: #1, “Zerker slams or Bleed Slayer Slams or Slams -> Bannerman”. poe.ninja 3.29: Earthshatter / Berserker 483 late (1,102 week 1).</td><td><strong>Edge Earthshatter</strong> on the 3.30 list. Equal on 3.29 popularity.</td></tr></tbody></table></div>\n<h3>Why this stays the main</h3>\n<ul>\n<li><strong>3.30 community signal:</strong> Tyty’s list has “Zerker slams” at #1 and “Boneshatter Jugg or Glad” at #13.</li>\n<li><strong>No lottery gem:</strong> Earthshatter is a normal gem from Nessa’s vendor list (level 12). Boneshatter of Complex Trauma comes only from the lab Divine Font (random options, one craft per lab) or the market.</li>\n<li><strong>No silent self-damage failure:</strong> Boneshatter breaks on a wrong altar or map mod. Earthshatter doesn’t need to hit you.</li>\n</ul>\n<h3>Why the other one is the backup</h3>\n<ul>\n<li><strong>Defence and cost:</strong> Maxroll calls it “one of the tankiest league starters” and “cheap”; its PoB’s stored Endgame stats show 90% physical reduction and 71K effective hit pool (under that PoB’s config). 6% of poe.ninja’s 3.29 Boneshatter Juggernauts wore Mageblood, against 19% of Earthshatter Berserkers.</li>\n<li><strong>Its PoB is 3.30-aware</strong> (Ziz’s “3.30 CHANGES” note). This page’s main PoB is a 12 November paste that is still titled [3.29]. Both guides’ public write-ups are 3.29-era text.</li>\n<li><strong>The decision point is the Normal Lab in Act 4</strong>: until then both builds use the same Sunder gems.</li>\n</ul>"
+    },
+    {
+      "id": "audit",
+      "title": "Everything in the PoB, checked against 3.30",
+      "html": "\n<p><span class=\"tag-329\">3.29</span> I decoded all five PoB sets and listed every gem, unique, jewel, keystone, notable, mastery, tattoo and ascendancy node, then searched the full text of the official <a href=\"https://www.pathofexile.com/forum/view-thread/4013680\" target=\"_blank\" rel=\"noopener\">3.30.0 notes</a> and the <a href=\"https://www.pathofexile.com/forum/view-thread/4013898\" target=\"_blank\" rel=\"noopener\">New and Changed Gems post</a> for each name. The tree data is the 3.29.1 export (the 3.30 tree isn’t published as data), so keystone and notable wording is 3.29.</p>\n<div class=\"table-wrap\"><table><thead><tr><th>Group</th><th>What I checked</th><th>Result</th></tr></thead><tbody><tr><td>Main skill and supports</td><td>Earthshatter, Sunder, Ground Slam, Lifetap, Melee Physical Damage, Pulverise, Overexertion, Fortify, Fist of War, Brutality, Close Combat, Concentrated Effect, Ruthless, Chance to Bleed, Cruelty, Momentum</td><td>Not named in the notes or gems post for players. <strong>Mercenary-only</strong> lines mention Pulverise and Brutality (quoted below); they don’t apply to your character.</td></tr><tr><td>Warcries and buffs</td><td>Intimidating Cry, Seismic Cry, Infernal Cry, Battlemage’s Cry, Rallying Cry, Enduring Cry, Autoexertion, Urgent Orders, Vulnerability, Blood Rage, Herald of Ash, Pride</td><td>Not named.</td></tr><tr><td>Movement and utility</td><td>Leap Slam, Frostblink, Faster Attacks, Shield Charge, Decoy Totem, Blood and Sand, Flesh and Stone, Herald of Purity, Molten Shell, Cast when Damage Taken, Enlighten</td><td>Not named.</td></tr><tr><td>Berserk</td><td>Week 1 set (boots)</td><td>Bug fix only: “Fixed a bug where Berserk Buff had an outdated description.”</td></tr><tr><td>Summon Flame Golem</td><td>Day-1 set only (gem level 11)</td><td>Notes: “Golems now grant 15% increased Area of Effect (previously 20%), and Golems now grant 15-24% increased Damage at gem levels 1-20 (previously 20-29%).” Only the Day-1 set has it, so negligible.</td></tr><tr><td>Ascendancy</td><td>Crave the Slaughter, Rite of Ruin, War Bringer, Aspect of Carnage, and the minor Physical Damage nodes</td><td>Not named. The only Berserker line is the Berserk Buff description fix.</td></tr><tr><td>Keystones</td><td>Resolute Technique, Unwavering Stance (Day 1–Week 1), Arsenal of Vengeance, Divine Shield</td><td>Not named.</td></tr><tr><td>Notables</td><td>Admonisher, Measured Fury, Deep Breaths, Cannibalistic Rite, Bastion Breaker, Martial Experience, Battle Trance, Bloodless, Juggernaut, Soul of Steel, Warrior’s Blood, Born to Fight, Heart of the Warrior, Barbarism, Slaughter, Cleaving, Harvester of Foes, Harpooner, Merciless Skewering, Savagery, Endurance, Stamina, Vigour, Golem’s Blood, Devotion, Sovereignty, Wrecking Ball, Butchery, Prismatic Skin, Diamond Skin, Steadfast, Hearty</td><td>Not named. (“Devotion” in the notes is the Hierophant’s Illuminated Devotion, a different node.)</td></tr><tr><td>Cluster notables</td><td>Battle-Hardened, Furious Assault, Master the Fundamentals, Devastator, Feed the Fury, Fuel the Fight, Smite the Weak, Cry Wolf, Warning Call, Lead By Example, Mob Mentality</td><td>Not named. A bug fix may touch the socket (see Changes).</td></tr><tr><td>Uniques and jewels</td><td>Echoes of Creation, Mageblood, Ashes of the Stars, Death Rush, Progenesis, The Writhing Jar, Forbidden Flame, Forbidden Flesh, Glorious Vanity (Doryani), Watcher’s Eye, The Light of Meaning, Stormshroud, Impossible Escape, Runegraft of Treachery, Tattoo of the Tukohama Warcaller</td><td>Not named (the notes’ “Runegraft of Suffering” line is a different runegraft). <strong>Amethyst Ring</strong> (Death Rush’s base and the rare rings) has a base chaos-resistance nerf (quoted below).</td></tr><tr><td>Rare gear bases</td><td>Karui Chopper, Vaal Axe, Lordly Plate, Royal Plate, Steelscale Gauntlets, Leviathan gloves and boots, Hydrascale Boots, Lacquered Helmet, Royal Burgonet, Onyx and Turquoise amulets, Heavy Belt, Rustic Sash, Stygian Vise, Two-Stone and Amethyst rings, Cedar Tower Shield</td><td>Not named except Stygian Vise and Amethyst Ring (quoted below). Item Tier also changes base, quality and link chances for weapons and armour.</td></tr><tr><td>Pantheon</td><td>Soul of the Brine King, Soul of Lunaris, Soul of Tukohama</td><td>Not named. Divine Vessels now apply a Deified map enchant (quoted under Ascendancy).</td></tr></tbody></table></div>\n<p><strong>Verdict: green, about 85% confidence.</strong> No direct change to anything the build runs. The 15% covers things I can’t see: the full Fates pool, unannounced hotfixes, unpublished tree changes, and whether the build’s real damage depends on the Week-1 farm and uniques whose prices will differ.</p>\n<p class=\"note\">Notes and gems post read on 10–11 November 2026. No 3.30.0a hotfix had been posted when I last checked (morning of 11 November, America/Toronto).</p>"
+    },
+    {
+      "id": "changes",
+      "title": "What 3.30 changed around this build",
+      "html": "\n<p>Everything below is quoted from the official 3.30.0 notes unless marked. Ruthless-only lines don’t apply to softcore trade.</p>\n<h3>Direct</h3>\n<blockquote class=\"quote\">Fixed a bug where Berserk Buff had an outdated description.<cite>Official 3.30.0 notes</cite></blockquote>\n<h3>Mercenary-only lines (not your character)</h3>\n<blockquote class=\"quote\">Pulverise Support on Mercenaries now has Supported Skills deal 25% more Melee Area Damage (previously 20%).<cite>Official 3.30.0 notes</cite></blockquote>\n<blockquote class=\"quote\">Brutality Supports on Mercenaries no longer have Supported Skills deal no Chaos Damage or Supported Skills deal no Elemental Damage.<cite>Official 3.30.0 notes</cite></blockquote>\n<h3>Gem vendor prices (campaign)</h3>\n<blockquote class=\"quote\">Skill Gems with a starting level requirement between level 28 and level 33 now sell for an Orb of Alteration (previously an Orb of Chance).<cite>Official 3.30.0 notes</cite></blockquote>\n<blockquote class=\"quote\">Skill Gems with a starting level requirement between level 34 and level 37 now sell for an Orb of Alchemy (previously an Orb of Chance).<cite>Official 3.30.0 notes</cite></blockquote>\n<blockquote class=\"quote\">Orbs of Chance are now much rarer, due to becoming much more effective at resulting in Unique items, and are no longer offered by Vendors.<cite>Official 3.30.0 notes</cite></blockquote>\n<p>By the gem’s starting level (from the Exile Leveling tables): <strong>levels 28–33 (Orb of Alteration):</strong> Fortify (31), Pulverise (31), Urgent Orders (31). <strong>Levels 34–37 (Orb of Alchemy):</strong> Berserk (34), Summon Flame Golem (34). <strong>Level 38 and up:</strong> Overexertion (38), Brutality (38), Fist of War (38), Cast when Damage Taken (38). The notes state no price for level 38 and up, so check those at the Act 4 vendors. Gems below level 28 aren’t mentioned.</p>\n<h3>Gear</h3>\n<blockquote class=\"quote\">Amethyst Ring now has +13-19% to Chaos Resistance (previously +17-23%).<cite>Official 3.30.0 notes</cite></blockquote>\n<blockquote class=\"quote\">All the above items can be updated to the new values using Blessed Orbs.<cite>Official 3.30.0 notes</cite></blockquote>\n<p>Death Rush and every rare ring in the PoB is an Amethyst Ring. Whether Death Rush’s unique roll changes isn’t stated. Chaos resistance still matters: Day 1 has +19% on body armour and a ring, and the later sets have 29–40% on the rare ring.</p>\n<blockquote class=\"quote\">In Act 6 onwards, Rare and Magic Items now have a change to generate with an Item Tier, ranging from 2 to 5.<cite>Official 3.30.0 notes</cite></blockquote>\n<blockquote class=\"quote\">In addition, Item Tier will influence the chance for the item to be a higher level base type (for Weapons and Armours), chance to have Quality, chance for higher Quality, and chance to have more Sockets and Socket links.<cite>Official 3.30.0 notes</cite></blockquote>\n<blockquote class=\"quote\">For example, Stygian Vise requires an Item Tier of 5 to drop, while Steel Ring requires an Item Tier of at least 3 to drop.<cite>Official 3.30.0 notes</cite></blockquote>\n<p>The Reddit Week-1 belt is a Stygian Vise rare. The notes say Stygian Vise still drops from its older sources “with much lower drop chances,” so expect it to be scarcer. The upside is better bases, quality and links from Act 6 on.</p>\n<h3>Cluster jewels</h3>\n<blockquote class=\"quote\">Fixed a bug where Cluster Jewels socketed between the Templar and Marauder areas of the Passive Skill Tree could be slightly misaligned.<cite>Official 3.30.0 notes</cite></blockquote>\n<p>In the 3.29.1 tree data the Large socket this PoB uses (node 55190) sits about equally far from the Templar and Marauder start positions (about 5,434 and 5,471 units). That makes it a likely candidate for this fix. The effect on the allocated notables is unknown; re-import the PoB once it’s updated.</p>\n<h3>Pantheon</h3>\n<blockquote class=\"quote\">Divine Vessels are now Currency items that can be used on Maps to apply the Deified Enchantment Modifier.<cite>Official 3.30.0 notes</cite></blockquote>\n<blockquote class=\"quote\">Deified Areas empower all Map Bosses with 25% increased Damage, 25% increased Attack and Cast Speed, 100% increased Toughness, 25% increased Area of Effect, and 50% increased Rarity of items dropped. In Deified areas, you can capture the souls of certain Map Bosses, dropping a filled Divine Vessel on death which can be used to upgrade your Pantheon powers.<cite>Official 3.30.0 notes</cite></blockquote>\n<h3>Chieftain (relevant if you respec)</h3>\n<blockquote class=\"quote\">The Chieftain's Tasalio, Cleansing Water Notable Passive Skill now grants Modifiers to Fire Resistance also apply to Cold and Lightning Resistances at 25% of their Value. (previously 50%).<cite>Official 3.30.0 notes</cite></blockquote>\n<blockquote class=\"quote\">The Chieftain's minor Passive Skills leading up to Tasalio, the Cleansing Water and Valako, Storm's Embrace now grant +10% to Fire Resistance (previously 15%).<cite>Official 3.30.0 notes</cite></blockquote>\n<p>No Juggernaut line appears in the notes.</p>"
+    },
+    {
+      "id": "stages",
+      "title": "Progression stages",
+      "html": "\n<p><span class=\"tag-330\">13 Nov morning</span> The main PoB is now <a href=\"https://pobb.in/-qaBw-u7dKYl\" target=\"_blank\" rel=\"noopener\">https://pobb.in/-qaBw-u7dKYl</a> (paste titled [3.29], posted about 12 November 2026). Open the <strong>Loadouts</strong> dropdown for each stage. This afternoon the new paste was re-extracted into the gear / tree viewer (LEVELING 1–6, then Early Mapping through the Uber swap). Early Mapping (level 75) still uses <strong>Sunder</strong> as the 5-link, which matches the Notes. Earthshatter becomes the main skill on the “3 – 94 – Echoes of Creation” loadout.</p>\n<div class=\"table-wrap\"><table><thead><tr><th>Loadout in the new PoB</th><th>What the paste name says</th></tr></thead><tbody>\n<tr><td><a href=\"https://pobb.in/-qaBw-u7dKYl\" target=\"_blank\" rel=\"noopener\">LEVELING 1–6</a></td><td>Campaign trees. Shared skill set labelled “Leveling – SEE NOTES”; item set “Leveling Gear – Use What You Find.” Gem links are in the Notes (copied under Leveling below).</td></tr>\n<tr><td><a href=\"https://pobb.in/-qaBw-u7dKYl\" target=\"_blank\" rel=\"noopener\">1 – 75 – Early Mapping</a></td><td>Sunder 5-link: Sunder — Overexertion — Close Combat — Pulverise — Lifetap. Autoexertion groups, Flame Golem, Enduring Cry, Leap Slam.</td></tr>\n<tr><td><a href=\"https://pobb.in/-qaBw-u7dKYl\" target=\"_blank\" rel=\"noopener\">2 – 93 – Red Maps – Ele Ailment Immunity, Rare Helmet</a></td><td>Named breakpoint before Echoes.</td></tr>\n<tr><td><a href=\"https://pobb.in/-qaBw-u7dKYl\" target=\"_blank\" rel=\"noopener\">3 – 94 – Echoes of Creation</a></td><td>Helmet swap. Do not put Echoes on until the defensive setup is ready (see Gear).</td></tr>\n<tr><td><a href=\"https://pobb.in/-qaBw-u7dKYl\" target=\"_blank\" rel=\"noopener\">4 – 96 – Clusters + Echoes, Pre-Mageblood</a></td><td>Cluster jewels with Echoes, still pre-Mageblood.</td></tr>\n<tr><td><a href=\"https://pobb.in/-qaBw-u7dKYl\" target=\"_blank\" rel=\"noopener\">5 – 98 – Mageblood Transition</a></td><td>Mageblood swap.</td></tr>\n<tr><td><a href=\"https://pobb.in/-qaBw-u7dKYl\" target=\"_blank\" rel=\"noopener\">6 – 100 – Min Max Expensive</a></td><td>Level 100 min-max. Stored on the paste when opened as this loadout: about 63.6M combined DPS, 66.1K EHP, 65.7K armour, 90/90/90/77 resists (pobb.in display, 13 Nov morning).</td></tr>\n<tr><td><a href=\"https://pobb.in/-qaBw-u7dKYl\" target=\"_blank\" rel=\"noopener\">7 – Uber Pinnacle Killer Swap (Perforate of Duality)</a></td><td>Skill swap for single-target Ubers; same character.</td></tr>\n</tbody></table></div>\n<p>The table below is the older five-set paste still linked from the Reddit thread, kept so the gear notes already written from that paste remain traceable.</p>\n\n<p><span class=\"tag-329\">3.29</span> These are the guide’s five PoB sets in order; contents come from the PoB, and the “Char level” is the level saved in each tree set. <strong>The guide gives no chaos or divine prices for any stage except its start and end budgets and the week-1 Mageblood remark</strong>, and 3.29 prices won’t carry to a fresh league. The stored PoB stats are only for the God Tier set.</p>\n<div class=\"table-wrap\"><table><thead><tr><th>Stage</th><th>Char level in PoB</th><th>What changes</th><th>Budget words, per the guide</th></tr></thead><tbody><tr><td><a href=\"https://pobb.in/teCPY7qKHCed\" target=\"_blank\" rel=\"noopener\">Day 1</a></td><td>75</td><td>Earthshatter from the start of mapping. Rares only: Karui Chopper, Lordly Plate with no life mods, Steelscale Gauntlets, Hydrascale Boots, Lacquered Helmet, Rustic Sash belt, Turquoise amulet, Two-Stone and Amethyst rings. Resolute Technique and Unwavering Stance. 6 ascendancy points. No jewels. Summon Flame Golem.</td><td>“The random crap you pick up in campaign” (guide)</td></tr><tr><td><a href=\"https://pobb.in/teCPY7qKHCed\" target=\"_blank\" rel=\"noopener\">Week 1 – Cluster + Echoes</a></td><td>96</td><td>Large and two medium cluster jewels, Forbidden Flame and Flesh, Glorious Vanity (Doryani, seed 2859), Echoes of Creation helmet (without the 90% multiplier yet), Death Rush, Eater of Worlds gloves, boots and body armour, Stygian Vise belt, Arsenal of Vengeance and Divine Shield. 8 ascendancy points with Aspect of Carnage.</td><td>“Optimized pre-Mageblood” (guide). No price given</td></tr><tr><td><a href=\"https://pobb.in/teCPY7qKHCed\" target=\"_blank\" rel=\"noopener\">Week 2 – Mageblood + Impale swap</a></td><td>98</td><td>Mageblood replaces the belt and its four utility flasks (all with 25% increased effect). Ashes of the Stars, Watcher’s Eye, The Light of Meaning, 10 Tukohama tattoos, Impale gloves (25% chance to Impale), Echoes now with the 90% multiplier, Enlighten with Pride. Unwavering Stance dropped.</td><td>“Mageblood transition” (guide); the author’s week-1 Mageblood “for 240 divines” (3.29 price)</td></tr><tr><td><a href=\"https://pobb.in/teCPY7qKHCed\" target=\"_blank\" rel=\"noopener\">Week 3 – Level 100 MinMax</a></td><td>100</td><td>A 270% physical Vaal Axe (Blood Butcher), Progenesis flask, Death Rush with +1 maximum Endurance Charge, Close Combat replaces Fortify, Impale Mastery, 13 tattoos, Watcher’s Eye with 25% Impale chance.</td><td>“Level 100 / min-maxed” (guide)</td></tr><tr><td><a href=\"https://pobb.in/teCPY7qKHCed\" target=\"_blank\" rel=\"noopener\">God Tier</a></td><td>—</td><td>Final variant: a 316% physical Vaal Axe (Sol Gnash) with culling against bleeding enemies, The Writhing Jar, a large cluster with Feed the Fury, Glorious Vanity seed 1135 (“cannot be Maimed”), <strong>Concentrated Effect for Ubers, Pulverise for mapping</strong> (guide).</td><td>“Mageblood + ~200 div if you want to absolutely min/max it… GG 1300+ pDPS axe” (guide)</td></tr></tbody></table></div>\n<p>The post says it includes crafting guides for early-game armour and endgame “GG” axes, plus a Week-1 Mageblood farming video (<a href=\"https://youtu.be/1gB0NgakUOs\" target=\"_blank\" rel=\"noopener\">YouTube</a>). It adds that its God Tier update has “crafting video coming soon.” The PoB’s notes box is empty, so I couldn’t read any crafting guide; they’re presumably in the video or comments.</p>"
+    }
+  ],
+  "leveling": {
+    "introHtml": "<p id=\"checkpoints\"><span class=\"tag-329\">3.29</span> Play this act by act on a second monitor. Tick a line when you finish it; ticks are saved in this browser under this build only. Use <strong>I’m in Act</strong> to jump to and highlight your current act. Completed acts collapse on their own. Gear checkpoints (buy, leave) sit inside Acts 3, 5, 8 and 10, and the early-maps card is at the end of Act 10.</p>\n<div class=\"callout info\"><p class=\"lead\">Tonight’s campaign plan (compared 13 Nov, afternoon, America/Toronto)</p>\n<p>Two sources were compared act by act: <a href=\"https://pobb.in/-qaBw-u7dKYl\" target=\"_blank\" rel=\"noopener\">Library_IT_guy’s 12 November paste</a> (Notes checklist + LEVELING 1–6 trees, still titled [3.29]) and ImExile’s older 3.28 tabs. The cards below follow the author wherever the two disagree, because that paste is also your endgame path. ImExile is kept where he is clearly stronger or the author is silent. Zone order is still Exile Leveling.</p>\n<div class=\"table-wrap\"><table><thead><tr><th>Stage</th><th>What we follow, and why</th></tr></thead><tbody>\n<tr><td>Act 1</td><td><strong>Author.</strong> Ground Slam, then Sunder at 12, with Added Fire from 8. Shield Charge requires a shield (official data: RequiresShield) — use a fast one-hand axe or mace + any shield on the second weapon set (Force Move, two Quicksilvers), and swap to the two-hander (no shield) for rares. If you have no shield, walk and use Frostblink, or skip Shield Charge until Leap Slam. Leap Slam is picked up after Brutus but used from Act 2; then drop the shield and Shield Charge. No mule required. ImExile’s Momentum (green socket) is optional only.</td></tr>\n<tr><td>Act 2</td><td><strong>Author.</strong> Sunder — Close Combat — Melee Physical Damage — Lifetap, and Leap Slam after Close Combat (Sunder pack, then Leap). Herald of Purity and Herald of Ash together; Blood Rage and Seismic Cry on. ImExile’s Cruelty is an optional extra link until Fist of War (Act 4). <strong>Bandit: kill all, turn in to Eramir</strong> (author’s PoB). ImExile’s “help Alira, respec later” is safer for resists but does not match the trees and costs a respec.</td></tr>\n<tr><td>Act 3</td><td><strong>Author.</strong> This is when he says the build comes online: Autoexertion — Battlemage’s Cry — Vulnerability — Blood Rage, plus Autoexertion — Intimidating Cry — Seismic Cry, and manual Rallying Cry / Infernal Cry only while waiting for a boss. ImExile only automates Intimidating and Seismic. Drop Herald of Ash and Vitality for reservation.</td></tr>\n<tr><td>Acts 4–10</td><td><strong>Author</strong> for the main link (Fist of War in at 38, Flame Golem at 34, same links through Act 10) and for swap levelling (Overexertion from Act 4; Earthshatter, Overexertion and Pulverise through Acts 5–10). <strong>ImExile</strong> for the optional Cast when Damage Taken — Molten Shell pair (not in the author’s campaign Notes; he uses a similar pair in later loadouts). Lab timing from the Exile Leveling route; which notables to take comes from the author’s trees (see Ascendancy).</td></tr>\n<tr><td>Trees</td><td><strong>Author’s LEVELING 1–6</strong>, then Early Mapping. He does not label them by act; the mapping on the tree viewer is by node count (LEVELING 3 ≈ ImExile’s Normal Lab tab, LEVELING 5 ≈ after Cruel). Pathing is different: the author takes the rage/warcry engine (Battle Trance, Measured Fury, Cannibalistic Rite) at LEVELING 3 so Autoexertion comes online, and delays the life/armour cluster (Heart of the Warrior, Juggernaut, Soul of Steel) until LEVELING 4–5. ImExile is tankier at Normal Lab. Follow the author so you line up with Early Mapping; if you are dying, fix gear and flasks first rather than copying ImExile’s tree.</td></tr>\n<tr><td>Early maps and the Earthshatter swap</td><td><strong>Author.</strong> Stay on Sunder for early 5-link maps: Sunder — Overexertion — Close Combat — Pulverise — Lifetap, plus Enduring Cry as a manual bandaid for endurance charges. The level-93 Red Maps loadout is still Sunder. The first loadout with Earthshatter as the main skill is “3 – 94 – Echoes of Creation.” ImExile (and the author’s older Day-1 paste) switched at the start of maps; that is not what the new Notes say. For launch night, stay on Sunder.</td></tr>\n</tbody></table></div>\n</div>\n<div class=\"callout info\"><p class=\"lead\">Author’s official campaign gems (Notes in the 12 Nov paste)</p>\n<p>Open loadouts LEVELING 1–6 for the trees. Colour codes in the paste were stripped. This is the gem plan the act cards follow.</p>\n<div class=\"table-wrap\"><table><thead><tr><th>When</th><th>Links (author’s Notes)</th></tr></thead><tbody>\n<tr><td>Act 1, levels 1–7</td><td>Main: Ground Slam — Ruthless — Chance to Bleed. Move: Shield Charge — Chance to Bleed / Frostblink (do not level Frostblink; leave at 1). Shield Charge needs a one-hander + a shield (it will not work on a two-hander). Utility: Decoy Totem. Aura: Blood and Sand.</td></tr>\n<tr><td>Act 1, levels 8–11</td><td>Main: Ground Slam — Ruthless — Added Fire Damage. Move: Shield Charge — Faster Attacks — Added Fire Damage (author: fast one-hander + shield in the second weapon set; it is safer to leave Faster Attacks at 1). Shield Charge still requires a shield. Utility: Intimidating Cry. Aura: Blood and Sand, Vitality optional.</td></tr>\n<tr><td>Act 1, levels 12–17</td><td>Main: Sunder — Added Fire Damage — Ruthless. Move, utility and auras: same.</td></tr>\n<tr><td>Act 2, level 18+</td><td>Main: Sunder — Close Combat — Melee Physical Damage — Lifetap. Move: Leap Slam — Faster Attacks — Frostblink — Lifetap (if you have the links). Utility: Blood Rage / Seismic Cry / Intimidating Cry (level Seismic for later; it is not required in the rotation yet). Auras: Herald of Purity / Herald of Ash / Blood and Sand. Drop Shield Charge when you get Close Combat. Drop Decoy Totem or Vitality if short on sockets.</td></tr>\n<tr><td>Act 3, level 24+</td><td>Autoexertion 1: Autoexertion — Battlemage’s Cry — Vulnerability — Blood Rage. Autoexertion 2: Autoexertion — Intimidating Cry — Seismic Cry. Manual (boss wait only): Rallying Cry / Infernal Cry. Auras: Herald of Purity / Blood and Sand. Drop Herald of Ash and Vitality for reservation. Author: Rage Mastery + Warcry Mastery + Auto-Exerts + Crave the Slaughter = permanent 40 rage.</td></tr>\n<tr><td>Act 4, level 38+, and Acts 5–10</td><td>Main: Sunder — Close Combat — Fist of War — Lifetap. Same move, auto and manual links. New: Summon Flame Golem (level 34). Level Overexertion, Earthshatter and Pulverise in the weapon swap (Overexertion from Act 4; all three through Acts 5–10).</td></tr>\n<tr><td>Early maps, 5-link</td><td>Main: Sunder — Overexertion — Close Combat — Pulverise — Lifetap. New manual: Enduring Cry until endurance charges are automated with clusters. Later, move Seismic Cry to manual when armour is good.</td></tr>\n</tbody></table></div>\n<p>Act 1 notes from the paste: hold Force Move and Shield Charge through whites to keep Quicksilver flasks up; try for two Quicksilvers; swap to the two-handed axe or mace set for rares and blue packs. Official gem data: Shield Charge is type RequiresShield, so that charge set must be a one-hander plus a shield — it cannot be used while the two-hander is equipped.</p>\n</div>\n<p><span class=\"tag-330\">3.30</span> The notes don’t rewrite the campaign zone order, but they add Covens and Fates. Do rites, commit a Fate, and empower the area boss before you kill it. Gem vendor prices changed (see Changes). Do not spend launch night farming Fates in the campaign.</p>\n<p>Socket colours: red = strength, green = dexterity, blue = intelligence. The author’s early links are almost all red; green is Close Combat and Faster Attacks (and optional Momentum); blue is Frostblink.</p>\n<div class=\"callout info\"><p class=\"lead\">Anti over-leveling</p><p>Stay on the route. Don’t farm extra zones for experience or loot. Stay on Sunder for the whole campaign and for early 5-link maps, and level Earthshatter in the weapon swap.</p></div>\n",
+    "regex": {
+      "note": "The first string is copied exactly from ImExile’s Mobalytics page (“regex for links”). I regenerated it with the open-source <a href=\"https://poe.re/vendor\" target=\"_blank\" rel=\"noopener\">poe.re</a> generator code (<span class=\"mono\" style=\"border:0;background:none;padding:0\">OutputString.ts</span>), run locally, and it matched character for character with these options: 3-link red-red-any and red-green-blue, 2-link red-red and green-red, and movement speed 10% and 15%. The other strings in the table were generated the same way, except the last one, which is copied from the notes box of ImExile’s PoB. Weapon-type strings come from the same generator; I haven’t tested them in game. The Reddit guide has no vendor regex. The author’s early main links are all red; the “4-link, all red” string is the one that matches that plan. The 3-red 1-green string is for ImExile’s optional Momentum.",
+      "rows": [
+        [
+          "ImExile’s leveling string (copied from his guide)",
+          "r-r-|-r-r|r-.-r|:.*(?=\\S*r)(?=\\S*g)(?=\\S*b)|r-r|g-r|r-g|Runn|rint"
+        ],
+        [
+          "3-link with 2 reds + MS boots (poe.re)",
+          "r-r-|-r-r|r-.-r|Runn|rint"
+        ],
+        [
+          "4-link, 3 red 1 green (optional Momentum, ImExile)",
+          "ts:.+(?=(\\S*r){3})(\\S*g){1}"
+        ],
+        [
+          "4-link, all red",
+          "ts:.+(\\S*r){4}"
+        ],
+        [
+          "5-link, 4 red 1 green",
+          "ts:.+(?=(\\S*r){4})(\\S*g){1}"
+        ],
+        [
+          "5-link, all red",
+          "ts:.+(\\S*r){5}"
+        ],
+        [
+          "Any 4-link",
+          "-\\w-.-"
+        ],
+        [
+          "Any 5-link",
+          "(-\\w){4}"
+        ],
+        [
+          "MS boots 10% or 15%",
+          "Runn|rint"
+        ],
+        [
+          "Axes (poe.re weapon base)",
+          "s:.+ax"
+        ],
+        [
+          "Axes or maces (poe.re weapon base)",
+          "s:.+(mac|ax)"
+        ],
+        [
+          "ImExile’s PoB notes: “regex for lvling” (copied)",
+          "-[rgb]-.-|r-r-|-r-r|r-.-r|r-r|g-r|r-g|nne|g-g-r"
+        ]
+      ]
+    },
+    "acts": [
+      {
+        "n": 1,
+        "title": "Lioneye’s Watch",
+        "meta": "Ground Slam · Sunder at 12 · Shield Charge",
+        "intro": "Marauder start. Use the leveling vendor string below. <strong>Shield Charge requires a shield</strong> — the game will not let you use it without one, and it does not work on a two-hander (official gem data: type RequiresShield). The author’s Act 1 notes put a <strong>fast one-hander and a shield on the second weapon set</strong> for Shield Charge, and swap to the <strong>main set with a two-handed axe or mace</strong> for rares and blue packs. Use an axe or mace as that one-hander too, so Ground Slam (and later Sunder) still work on the charge set (those gems require an Axe, Mace, Sceptre, Staff or Unarmed). If you don’t have a shield yet, walk and use Frostblink (leave it at 1, per the author) until you find one, or skip Shield Charge and walk until Leap Slam. Check your item filter for axes, a shield, and sockets; the Reddit guide gives no filter.",
+        "blocks": [
+          {
+            "type": "route",
+            "steps": [
+              {
+                "id": "a1s1",
+                "n": 1,
+                "text": "Twilight Strand: kill Hillock. Enter Lioneye’s Watch."
+              },
+              {
+                "id": "a1s2",
+                "n": 2,
+                "text": "Hand in Enemy at the Gate to Tarkleigh — take <strong>Ground Slam</strong>. Buy <strong>Ruthless Support</strong> from Nessa (both are level 1 and on her list after this quest)."
+              }
+            ]
+          },
+          {
+            "type": "setup",
+            "kicker": "after Enemy at the Gate",
+            "cards": [
+              {
+                "slot": "Main links (your best-linked item)",
+                "nlink": "1–2 sockets",
+                "unlinked": false,
+                "gems": [
+                  {
+                    "name": "Ground Slam",
+                    "color": "r",
+                    "new": true
+                  },
+                  {
+                    "name": "Ruthless",
+                    "color": "r",
+                    "new": true
+                  }
+                ]
+              }
+            ],
+            "note": "Author’s Notes, levels 1–7: Ground Slam — Ruthless — Chance to Bleed. ImExile’s 1–20 tab also starts Ground Slam — Ruthless, then adds Chance to Bleed and Momentum. Momentum is not in the author’s checklist; skip it unless you already have a green socket."
+          },
+          {
+            "type": "route",
+            "steps": [
+              {
+                "id": "a1s3",
+                "n": 3,
+                "text": "The Coast (take waypoint) → Mud Flats (3 Glyphs; rhoa nests usually form a triangle) → Submerged Passage."
+              },
+              {
+                "id": "a1s4",
+                "n": 4,
+                "text": "Waypoint back to The Coast → Tidal Island: kill Hailrake, take the Medicine Chest (Exile Leveling recommended level: 4). Logout."
+              },
+              {
+                "id": "a1s5",
+                "n": 5,
+                "text": "Hand in Breaking Some Eggs to Tarkleigh. Marauder’s reward list is Decoy Totem, Shield Charge, or Steelskin: take <strong>Shield Charge</strong> (Nessa doesn’t sell it; it is a level 4 gem and requires a shield). Put a <strong>one-hand axe or mace and any shield</strong> on that weapon set — Shield Charge will not work on a two-hander. From Nessa buy <strong>Decoy Totem</strong>, <strong>Blood and Sand</strong>, and <strong>Frostblink</strong>. Hand in Mercy Mission to Nessa: take <strong>Chance to Bleed</strong>. The author does not use Momentum; you do not need to buy it. If you don’t have a shield yet, walk and use Frostblink until you find one."
+              }
+            ]
+          },
+          {
+            "type": "setup",
+            "kicker": "after Breaking Some Eggs and Mercy Mission",
+            "cards": [
+              {
+                "slot": "Main links (your best-linked item)",
+                "nlink": "3-link",
+                "unlinked": false,
+                "gems": [
+                  {
+                    "name": "Ground Slam",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Ruthless",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Chance to Bleed",
+                    "color": "r",
+                    "new": true
+                  }
+                ]
+              },
+              {
+                "slot": "1h + shield set (Shield Charge)",
+                "nlink": "2-link",
+                "unlinked": false,
+                "gems": [
+                  {
+                    "name": "Shield Charge",
+                    "color": "r",
+                    "new": true
+                  },
+                  {
+                    "name": "Chance to Bleed",
+                    "color": "r",
+                    "new": false
+                  }
+                ]
+              },
+              {
+                "slot": "Frostblink (any socket)",
+                "nlink": "1 socket",
+                "unlinked": false,
+                "gems": [
+                  {
+                    "name": "Frostblink",
+                    "color": "b",
+                    "new": true
+                  }
+                ]
+              },
+              {
+                "slot": "Any sockets",
+                "nlink": "Unlinked",
+                "unlinked": true,
+                "gems": [
+                  {
+                    "name": "Decoy Totem",
+                    "color": "r",
+                    "new": true
+                  },
+                  {
+                    "name": "Blood and Sand",
+                    "color": "r",
+                    "new": true
+                  }
+                ]
+              }
+            ],
+            "note": "Author, levels 1–7. Equip a one-hand axe or mace plus any shield on the Shield Charge weapon set — Shield Charge will not activate without a shield (official data: RequiresShield). Hold Force Move and Shield Charge through whites to keep two Quicksilvers up if you can; swap to the two-hander (no shield) for rares and blue packs. Leave Frostblink at 1. Blood and Sand stays on in Blood Stance. If you don’t have a shield yet, walk and use Frostblink, or skip Shield Charge until Leap Slam. ImExile called Shield Charge “optional until Leap Slam”; the author uses it as the Act 1 move, on the 1h+shield set."
+          },
+          {
+            "type": "route",
+            "steps": [
+              {
+                "id": "a1s6",
+                "n": 6,
+                "text": "Waypoint Submerged Passage → Flooded Depths (right of the bridge): kill the Dweller of the Deep. Take the boat back."
+              },
+              {
+                "id": "a1s7",
+                "n": 7,
+                "text": "The Ledge → The Climb → Lower Prison. Waypoint to Lioneye’s Watch."
+              },
+              {
+                "id": "a1s8",
+                "n": 8,
+                "text": "Hand in The Dweller of the Deep (Skill Book). Hand in The Caged Brute to Nessa (support rewards): take <strong>Added Fire Damage</strong> (the author’s link from level 8). From the same list buy <strong>Faster Attacks</strong> (leave it at 1 on Shield Charge, per the author) and <strong>Lifetap</strong> (you will socket it in Act 2)."
+              }
+            ]
+          },
+          {
+            "type": "setup",
+            "kicker": "after The Caged Brute (Nessa), levels 8–11",
+            "cards": [
+              {
+                "slot": "Main links (your best-linked item)",
+                "nlink": "3-link",
+                "unlinked": false,
+                "gems": [
+                  {
+                    "name": "Ground Slam",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Ruthless",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Added Fire Damage",
+                    "color": "r",
+                    "new": true
+                  }
+                ]
+              },
+              {
+                "slot": "1h + shield set (Shield Charge)",
+                "nlink": "3-link",
+                "unlinked": false,
+                "gems": [
+                  {
+                    "name": "Shield Charge",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Faster Attacks",
+                    "color": "g",
+                    "new": true
+                  },
+                  {
+                    "name": "Added Fire Damage",
+                    "color": "r",
+                    "new": false
+                  }
+                ]
+              },
+              {
+                "slot": "Any sockets",
+                "nlink": "Unlinked",
+                "unlinked": true,
+                "gems": [
+                  {
+                    "name": "Decoy Totem",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Blood and Sand",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Frostblink",
+                    "color": "b",
+                    "new": false
+                  },
+                  {
+                    "name": "Vitality",
+                    "color": "r",
+                    "new": true
+                  }
+                ]
+              }
+            ],
+            "note": "Author: swap in Added Fire Damage. Faster Attacks comes from The Caged Brute (Nessa) before Brutus. He sockets Faster Attacks on Shield Charge, still on the one-hander + shield set, and says it is safer to leave that gem at 1. Vitality is optional. Leap Slam is the Tarkleigh reward after Brutus (level 10) — pick it up, but you start using it in Act 2; it does not need a shield."
+          },
+          {
+            "type": "route",
+            "steps": [
+              {
+                "id": "a1s9",
+                "n": 9,
+                "text": "Waypoint Lower Prison. Complete the Lab trial (usually north-east). Enter Upper Prison."
+              },
+              {
+                "id": "a1o1",
+                "text": "Optional: Chemist’s Strongbox (often a Quicksilver). Vendor recipe: Quicksilver + Orb of Augmentation + boots for movement-speed boots.",
+                "optional": true
+              },
+              {
+                "id": "a1s10",
+                "n": 10,
+                "text": "Kill Brutus (Exile Leveling recommended level: 8). Logout."
+              },
+              {
+                "id": "a1s11",
+                "n": 11,
+                "text": "Hand in The Caged Brute to Tarkleigh. Take <strong>Leap Slam</strong> (level 10) and buy <strong>Intimidating Cry</strong> from Nessa. You start using Leap Slam in Act 2, once Close Combat is linked. Enduring Cry is optional (ImExile takes it now; the author waits until early maps)."
+              }
+            ]
+          },
+          {
+            "type": "setup",
+            "kicker": "after The Caged Brute (Tarkleigh)",
+            "cards": [
+              {
+                "slot": "Warcry",
+                "nlink": "1 socket",
+                "unlinked": false,
+                "gems": [
+                  {
+                    "name": "Intimidating Cry",
+                    "color": "r",
+                    "new": true
+                  }
+                ]
+              },
+              {
+                "slot": "Bank for Act 2",
+                "nlink": "1 socket",
+                "unlinked": false,
+                "gems": [
+                  {
+                    "name": "Leap Slam",
+                    "color": "r",
+                    "new": true
+                  }
+                ]
+              },
+              {
+                "slot": "Spare (optional, ImExile)",
+                "nlink": "Unlinked",
+                "unlinked": true,
+                "gems": [
+                  {
+                    "name": "Enduring Cry",
+                    "color": "r",
+                    "new": true
+                  }
+                ]
+              }
+            ],
+            "note": "Take Leap Slam now (you will use it from Act 2). Buy Intimidating Cry. The author uses it as a burst warcry in Act 1–2, then moves it onto Autoexertion in Act 3. Enduring Cry is not in his campaign Notes (it becomes a manual early-maps bandaid); ImExile takes it earlier — optional if you have a spare socket. Leap Slam does not need a shield, so once you start using it you can stay on the two-hander and drop the shield and Shield Charge."
+          },
+          {
+            "type": "route",
+            "steps": [
+              {
+                "id": "a1s12",
+                "n": 12,
+                "text": "Prisoner’s Gate → Ship Graveyard (down the ledge next to the road): kill Captain Fairgraves → Cavern of Wrath."
+              },
+              {
+                "id": "a1s13",
+                "n": 13,
+                "text": "Waypoint to town. Hand in The Marooned Mariner (Skill Book). Hand in The Siren’s Cadence to Nessa: take <strong>Sunder</strong> (level 12). <strong>Earthshatter</strong> (level 12) is on her list too, but do not start levelling it yet — the author’s Notes wait until Acts 5–10. Sunder replaces Ground Slam at level 12."
+              },
+              {
+                "id": "a1s14",
+                "n": 14,
+                "text": "Cavern of Wrath → Cavern of Anger (follow the water). Kill Merveil (Exile Leveling recommended level: 12)."
+              }
+            ]
+          },
+          {
+            "type": "setup",
+            "kicker": "level 12: Sunder replaces Ground Slam",
+            "cards": [
+              {
+                "slot": "Main links (your best-linked item)",
+                "nlink": "3-link",
+                "unlinked": false,
+                "gems": [
+                  {
+                    "name": "Sunder",
+                    "color": "r",
+                    "new": true
+                  },
+                  {
+                    "name": "Added Fire Damage",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Ruthless",
+                    "color": "r",
+                    "new": false
+                  }
+                ]
+              },
+              {
+                "slot": "1h + shield set (Shield Charge)",
+                "nlink": "3-link",
+                "unlinked": false,
+                "gems": [
+                  {
+                    "name": "Shield Charge",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Faster Attacks",
+                    "color": "g",
+                    "new": false
+                  },
+                  {
+                    "name": "Added Fire Damage",
+                    "color": "r",
+                    "new": false
+                  }
+                ]
+              },
+              {
+                "slot": "Warcry / auras",
+                "nlink": "Unlinked",
+                "unlinked": true,
+                "gems": [
+                  {
+                    "name": "Intimidating Cry",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Blood and Sand",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Frostblink",
+                    "color": "b",
+                    "new": false
+                  }
+                ]
+              }
+            ],
+            "note": "Author, levels 12–17: Sunder — Added Fire Damage — Ruthless. Same Shield Charge movement until Act 2, still on the one-hander + shield set (Sunder, like Ground Slam, needs an Axe, Mace, Sceptre, Staff or Unarmed — not a two-hander without swapping). Do not start levelling Earthshatter yet — the author’s Notes wait until Acts 5–10 (Overexertion from Act 4). That is a change from the older “put Earthshatter in the swap at 12” tip (Maxroll’s Scion page)."
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "title": "The Forest Encampment",
+        "meta": "Close Combat · Lifetap · Leap Slam · kill all bandits",
+        "intro": "Sunder is the main skill. When you drop Shield Charge (the author does this once Close Combat is linked), also drop the shield and stay on the two-hander — Leap Slam does not need a shield (it requires an Axe, Mace, Sceptre, Sword or Staff). Herald of Ash, Herald of Purity and Blood Rage arrive at level 16; Melee Physical Damage and Close Combat after the Weaver. <strong>Bandit: kill Kraityn, Oak and Alira, then turn all three amulets in to Eramir for two skill points.</strong> That is the author’s PoB setting (bandit “Eramir” on every config set). ImExile’s note is “help Alira early then respec lategame,” which is safer for resists but does not match the LEVELING trees and costs a later respec. Follow the author tonight.",
+        "blocks": [
+          {
+            "type": "route",
+            "steps": [
+              {
+                "id": "a2s1",
+                "n": 1,
+                "text": "Southern Forest → Forest Encampment → Old Fields (north-east). Find The Den and set a portal, then continue to The Crossroads (follow the road)."
+              },
+              {
+                "id": "a2s2",
+                "n": 2,
+                "text": "Waypoint town, take the portal into The Den: kill the Great White Beast. Logout. Hand in The Great White Beast."
+              },
+              {
+                "id": "a2s3",
+                "n": 3,
+                "text": "Waypoint Crossroads → Chamber of Sins Level 1 (north-west) → Level 2 (same direction as the waypoint). Complete the Lab trial. Kill Fidelitas, take the Baleful Gem (Exile Leveling recommended level: 14–15). Logout."
+              },
+              {
+                "id": "a2s4",
+                "n": 4,
+                "text": "Hand in Intruders in Black. Take <strong>Herald of Ash</strong> as the quest reward (level 16) and buy <strong>Herald of Purity</strong> from Yeena (the author runs both in Act 2, then drops Herald of Ash in Act 3). Also buy <strong>Blood Rage</strong> (level 16). <strong>Seismic Cry</strong> (16) is on the same list — take or buy it and level it for later (author: not required in the rotation yet)."
+              }
+            ]
+          },
+          {
+            "type": "route",
+            "steps": [
+              {
+                "id": "a2s5",
+                "n": 5,
+                "text": "Waypoint Crossroads → Fellshrine Ruins (south-east) → Crypt Level 1 (follow the road). Complete the Lab trial. Crypt Level 2: take the Golden Hand from the Altar. Logout."
+              },
+              {
+                "id": "a2s6",
+                "n": 6,
+                "text": "Hand in Through Sacred Ground (Skill Book)."
+              },
+              {
+                "id": "a2s7",
+                "n": 7,
+                "text": "Riverways (south-west of town; take waypoint, follow the road) → Western Forest (follow the road, take waypoint) → Weaver’s Chambers (side of the road opposite the waypoint)."
+              },
+              {
+                "id": "a2s8",
+                "n": 8,
+                "text": "Kill the Weaver, take Maligaro’s Spike (Exile Leveling recommended level: 16). Logout."
+              },
+              {
+                "id": "a2s9",
+                "n": 9,
+                "text": "Hand in Sharp and Cruel to Silk. Take <strong>Melee Physical Damage</strong> (level 18). Buy <strong>Close Combat</strong> and <strong>Lifetap</strong> if you do not already have them — that is the author’s 18+ four-link. Cruelty is on the same list (ImExile’s optional extra link until Fist of War); you do not need it for the author’s plan."
+              }
+            ]
+          },
+          {
+            "type": "setup",
+            "kicker": "after Intruders in Black and Sharp and Cruel (level 18+)",
+            "cards": [
+              {
+                "slot": "Main links (your best-linked item)",
+                "nlink": "4-link",
+                "unlinked": false,
+                "gems": [
+                  {
+                    "name": "Sunder",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Close Combat",
+                    "color": "g",
+                    "new": true
+                  },
+                  {
+                    "name": "Melee Physical Damage",
+                    "color": "r",
+                    "new": true
+                  },
+                  {
+                    "name": "Lifetap",
+                    "color": "r",
+                    "new": true
+                  }
+                ]
+              },
+              {
+                "slot": "Leap Slam",
+                "nlink": "2–4 link",
+                "unlinked": false,
+                "gems": [
+                  {
+                    "name": "Leap Slam",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Faster Attacks",
+                    "color": "g",
+                    "new": false
+                  },
+                  {
+                    "name": "Frostblink",
+                    "color": "b",
+                    "new": false
+                  },
+                  {
+                    "name": "Lifetap",
+                    "color": "r",
+                    "new": false
+                  }
+                ]
+              },
+              {
+                "slot": "Aura / buff",
+                "nlink": "1–3 sockets",
+                "unlinked": false,
+                "gems": [
+                  {
+                    "name": "Herald of Purity",
+                    "color": "r",
+                    "new": true
+                  },
+                  {
+                    "name": "Herald of Ash",
+                    "color": "r",
+                    "new": true
+                  },
+                  {
+                    "name": "Blood and Sand",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Blood Rage",
+                    "color": "g",
+                    "new": true
+                  }
+                ]
+              },
+              {
+                "slot": "Warcries",
+                "nlink": "Unlinked",
+                "unlinked": true,
+                "gems": [
+                  {
+                    "name": "Intimidating Cry",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Seismic Cry",
+                    "color": "r",
+                    "new": true
+                  }
+                ]
+              }
+            ],
+            "note": "Author: Sunder — Close Combat — Melee Physical Damage — Lifetap. Drop Shield Charge and the shield when Close Combat is on, stay on the two-hander, and travel with Sunder-pack then Leap Slam (Close Combat speeds up Leap Slam after a Sunder; Leap Slam does not need a shield). Lifetap on Leap Slam too if you have the links. Herald of Purity and Herald of Ash both on; drop Herald of Ash in Act 3. ImExile’s Normal Lab tab keeps Ruthless and adds Cruelty (optional fifth link until Fist of War at 38) and does not use Lifetap yet. Follow the author."
+          },
+          {
+            "type": "route",
+            "steps": [
+              {
+                "id": "a2s10",
+                "n": 10,
+                "text": "Waypoint Crossroads → Broken Bridge (north-east, follow the road): kill Kraityn, take Kraityn’s Amulet. Logout."
+              },
+              {
+                "id": "a2s11",
+                "n": 11,
+                "text": "Waypoint Riverways → Wetlands (two pillars near the waypoint, follow the trail): kill Oak, take Oak’s Amulet."
+              },
+              {
+                "id": "a2s12",
+                "n": 12,
+                "text": "Waypoint Western Forest (search opposite the encampment entrance): kill <strong>Alira</strong> (torch touching the road, follow the trail), take Alira’s Amulet. Return to The Forest Encampment and hand all three amulets to <strong>Eramir</strong> for two skill points (author’s PoB: kill all). Do not help Alira tonight."
+              },
+              {
+                "id": "a2s13",
+                "n": 13,
+                "text": "In Western Forest, follow the road south-west: kill Captain Arteri, take the Thaumetic Emblem, activate the Thaumetic Seal. Logout."
+              },
+              {
+                "id": "a2s14",
+                "n": 14,
+                "text": "Waypoint Lioneye’s Watch. Hand in The Way Forward (Skill Book)."
+              },
+              {
+                "id": "a2s15",
+                "n": 15,
+                "text": "Waypoint Wetlands: poison the Tree Roots → Vaal Ruins → Northern Forest → The Caverns → Ancient Pyramid."
+              },
+              {
+                "id": "a2s16",
+                "n": 16,
+                "text": "Kill the Vaal Oversoul (Exile Leveling recommended level: 20–22)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "title": "The Sarn Encampment",
+        "meta": "Autoexertion · Vulnerability · gear checkpoint",
+        "intro": "Pick up the warcry gems at level 24. The author says this is when the build comes online: Rage Mastery + Warcry Mastery + Autoexertion + Crave the Slaughter (after Normal Lab in Act 4) for permanent 40 rage. The Library is optional on the base route but gives Fortify, Pulverise and Urgent Orders; Lilly Roth sells them in Act 6 anyway.",
+        "blocks": [
+          {
+            "type": "route",
+            "steps": [
+              {
+                "id": "a3s1",
+                "n": 1,
+                "text": "City of Sarn: help and talk to Clarissa → Sarn Encampment."
+              },
+              {
+                "id": "a3s2",
+                "n": 2,
+                "text": "The Slums (north) → Crematorium (follow stairs). Complete the Lab trial. Kill Piety, take Tolman’s Bracelet. Logout."
+              },
+              {
+                "id": "a3s3",
+                "n": 3,
+                "text": "Talk to Clarissa, take the Sewer Keys. Hand in Lost in Love to Maramoa: Marauder’s rewards (level 24) include Infernal Cry, Vulnerability and Pride. Take <strong>Infernal Cry</strong> (in every PoB set) and buy <strong>Autoexertion</strong>, <strong>Rallying Cry</strong>, and <strong>Battlemage’s Cry</strong> from Clarissa when you reach level 24."
+              }
+            ]
+          },
+          {
+            "type": "setup",
+            "kicker": "after Lost in Love (Act 3), level 24+",
+            "cards": [
+              {
+                "slot": "Main links (your best-linked item)",
+                "nlink": "4-link",
+                "unlinked": false,
+                "gems": [
+                  {
+                    "name": "Sunder",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Close Combat",
+                    "color": "g",
+                    "new": false
+                  },
+                  {
+                    "name": "Melee Physical Damage",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Lifetap",
+                    "color": "r",
+                    "new": false
+                  }
+                ]
+              },
+              {
+                "slot": "Autoexertion 1",
+                "nlink": "4-link",
+                "unlinked": false,
+                "gems": [
+                  {
+                    "name": "Autoexertion",
+                    "color": "r",
+                    "new": true
+                  },
+                  {
+                    "name": "Battlemage's Cry",
+                    "color": "r",
+                    "new": true
+                  },
+                  {
+                    "name": "Vulnerability",
+                    "color": "r",
+                    "new": true
+                  },
+                  {
+                    "name": "Blood Rage",
+                    "color": "g",
+                    "new": false
+                  }
+                ]
+              },
+              {
+                "slot": "Autoexertion 2",
+                "nlink": "3-link",
+                "unlinked": false,
+                "gems": [
+                  {
+                    "name": "Autoexertion",
+                    "color": "r",
+                    "new": true
+                  },
+                  {
+                    "name": "Intimidating Cry",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Seismic Cry",
+                    "color": "r",
+                    "new": false
+                  }
+                ]
+              },
+              {
+                "slot": "Manual (boss wait only)",
+                "nlink": "Unlinked",
+                "unlinked": true,
+                "gems": [
+                  {
+                    "name": "Rallying Cry",
+                    "color": "r",
+                    "new": true
+                  },
+                  {
+                    "name": "Infernal Cry",
+                    "color": "r",
+                    "new": true
+                  }
+                ]
+              },
+              {
+                "slot": "Auras",
+                "nlink": "Unlinked",
+                "unlinked": true,
+                "gems": [
+                  {
+                    "name": "Herald of Purity",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Blood and Sand",
+                    "color": "r",
+                    "new": false
+                  }
+                ]
+              },
+              {
+                "slot": "Leap Slam",
+                "nlink": "2–4 link",
+                "unlinked": false,
+                "gems": [
+                  {
+                    "name": "Leap Slam",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Faster Attacks",
+                    "color": "g",
+                    "new": false
+                  },
+                  {
+                    "name": "Frostblink",
+                    "color": "b",
+                    "new": false
+                  },
+                  {
+                    "name": "Lifetap",
+                    "color": "r",
+                    "new": false
+                  }
+                ]
+              }
+            ],
+            "note": "Author’s two Autoexertion groups, plus manual Rallying Cry and Infernal Cry only when you are waiting for a boss to become attackable. Main and movement links stay as Act 2. Drop Herald of Ash and Vitality for reservation. ImExile automates only Intimidating Cry and Seismic Cry at this point — the author’s version is the stronger QoL and damage plan (Vulnerability and Blood Rage are automated too)."
+          },
+          {
+            "type": "checkpoint",
+            "id": "cp-act3",
+            "label": "Act 3",
+            "items": [
+              [
+                "Weapon",
+                "A two-handed axe with flat physical, % physical and attack speed (ImExile’s shopping advice; the author says use what you find, and a mace is fine). ImExile’s base order: Stone Axe &gt; Jade Chopper &gt; Woodsplitter &gt; Poleaxe &gt; Double Axe (use until about 33 if the mods are decent) &gt; Gilded Axe &gt; Shadow Axe &gt; Jasper Chopper &gt; Headsman Axe &gt; Labrys."
+              ],
+              [
+                "Links",
+                "A 4-link for the author’s Act 2–3 main skill: Sunder — Close Combat — Melee Physical Damage — Lifetap (three red, one green). A 3-link is enough to leave town. ImExile’s “3 sockets in most slots” tip still helps, because this build uses many unlinked warcries and auras."
+              ],
+              [
+                "Boots",
+                "Any movement speed (10% is enough)."
+              ],
+              [
+                "Other slots",
+                "Life and resists. ImExile: Jade Amulet for dexterity, Leather Belt for life. You killed all bandits, so you do not have Alira’s resists — cap from gear."
+              ],
+              [
+                "Vendor-check",
+                "Paste the leveling string or the all-red / red-green strings below. Look for movement-speed boots, 3-links, and a better axe base."
+              ],
+              [
+                "Tree",
+                "Aim at the author’s LEVELING 2–3 trees (see the tree viewer). LEVELING 3 is the first tree with Crave the Slaughter, which you take at Normal Lab in Act 4."
+              ]
+            ],
+            "rule": "If you have a 3- or 4-link for Sunder, MS boots, and you’re not dying to resists, leave town.",
+            "checks": [
+              [
+                "c3-link",
+                "3- or 4-link on the main skill"
+              ],
+              [
+                "c3-boots",
+                "Movement-speed boots on"
+              ],
+              [
+                "c3-res",
+                "Resists good enough (not dying)"
+              ],
+              [
+                "c3-leave",
+                "Left town"
+              ]
+            ]
+          },
+          {
+            "type": "route",
+            "steps": [
+              {
+                "id": "a3s4",
+                "n": 4,
+                "text": "The Slums → The Sewers: find 3 Platinum Busts (take the waypoint when you see it) → Marketplace (take waypoint)."
+              },
+              {
+                "id": "a3s5",
+                "n": 5,
+                "text": "Optional but on this league-start route: nearby Catacombs Lab trial, then logout."
+              },
+              {
+                "id": "a3s6",
+                "n": 6,
+                "text": "Hand in Victario’s Secrets (Skill Book)."
+              },
+              {
+                "id": "a3s7",
+                "n": 7,
+                "text": "Waypoint Marketplace → Battlefront (search north, take waypoint): take the Ribbon Spool (north-west, then south-west)."
+              },
+              {
+                "id": "a3s8",
+                "n": 8,
+                "text": "Solaris Temple Level 1 (north-east) → Level 2. Waypoint Battlefront → The Docks (north-west): take the Thaumetic Sulphite. Logout. (The route’s <em>Added Fire Damage to Spells</em> sceptre recipe in the Dialla room is a caster craft; skip it.)"
+              },
+              {
+                "id": "a3s9",
+                "n": 9,
+                "text": "Waypoint Solaris Temple Level 2. Talk to Lady Dialla. Hand in The Ribbon Spool and Fiery Dust — take Infernal Talc."
+              },
+              {
+                "id": "a3s10",
+                "n": 10,
+                "text": "Waypoint The Sewers: burn the Undying Blockage → Ebony Barracks (take waypoint). Kill General Gravicius (north-west)."
+              },
+              {
+                "id": "a3s11",
+                "n": 11,
+                "text": "Lunaris Temple Level 1 → Level 2: kill Piety, take the Tower Key (follow stairs going up; at the wagon fork take the 1-wagon path). Logout."
+              },
+              {
+                "id": "a3s12",
+                "n": 12,
+                "text": "Hand in Piety’s Pets (Skill Book). Hand in Sever the Right Hand (no gem from this reward is on this build’s list)."
+              }
+            ]
+          },
+          {
+            "type": "route",
+            "steps": [
+              {
+                "id": "a3s13",
+                "n": 13,
+                "text": "Waypoint Ebony Barracks → Imperial Gardens (north-east, take waypoint, follow the road). Complete the Lab trial (north), then logout and waypoint back."
+              },
+              {
+                "id": "a3o1",
+                "text": "Strongly recommended for this build: Library (north-west of Imperial Gardens): Loose Candle in a narrow corridor → Archives: find 4 Golden Pages. Hand in A Fixture of Fate to Siosa. Marauder’s rewards include <strong>Fortify</strong>, <strong>Pulverise</strong>, <strong>Impale</strong> and <strong>Urgent Orders</strong> (all level 31), and her vendor sells almost every gem, including Lifetap, Concentrated Effect, Close Combat and Cruelty. Since 3.30, level 28–33 gems cost an Orb of Alteration each (see Changes).",
+                "optional": true
+              },
+              {
+                "id": "a3s14",
+                "n": 14,
+                "text": "Sceptre of God → Upper Sceptre of God (stairs in a corner). Kill Dominus (look for barricades)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Highgate",
+        "meta": "Normal Lab · Fist of War · Flame Golem · Overexertion in swap",
+        "intro": "Exile Leveling runs Normal Lab after Crystal Veins. Take <strong>Crave the Slaughter</strong> and the Rage on Hit minor — that is what the author’s LEVELING 3–4 trees allocate (2 ascendancy points). Fist of War (level 38) replaces Melee Physical Damage in the author’s main link. Summon Flame Golem is level 34. Start levelling Overexertion in the weapon swap.",
+        "blocks": [
+          {
+            "type": "route",
+            "steps": [
+              {
+                "id": "a4s1",
+                "n": 1,
+                "text": "The Aqueduct → Highgate → Dried Lake: kill Voll, take Deshret’s Banner. Logout."
+              },
+              {
+                "id": "a4s2",
+                "n": 2,
+                "text": "Break Deshret’s Seal. Hand in Breaking the Seal to Oyun. Marauder’s rewards include <strong>Berserk</strong> (level 34), which the Reddit PoB’s Week 1 set uses. Summon Flame Golem is also on the list; only the Day-1 set has one, at gem level 11."
+              },
+              {
+                "id": "a4s3",
+                "n": 3,
+                "text": "Mines Level 1 → Level 2: free Deshret → Crystal Veins. Waypoint Highgate. Hand in An Indomitable Spirit (Skill Book)."
+              },
+              {
+                "id": "a4s4",
+                "n": 4,
+                "text": "Waypoint Sarn Encampment → Aspirants’ Plaza (take waypoint). Run Normal Lab. Take your first two Berserker points; start toward <strong>Crave the Slaughter</strong> (it is in every PoB set). Grab the Lab crafting recipe."
+              },
+              {
+                "id": "a4s5",
+                "n": 5,
+                "text": "Back in Highgate: Petarus and Vanja now sell Berserk (level 34). Skip it until you have a spare socket; it’s only in the Reddit PoB’s Week 1 set."
+              }
+            ]
+          },
+          {
+            "type": "route",
+            "steps": [
+              {
+                "id": "a4s6",
+                "n": 6,
+                "text": "Waypoint Crystal Veins → Daresso’s Dream → Grand Arena. Waypoint Crystal Veins → Kaom’s Dream → Kaom’s Stronghold (north-east, follow bridges)."
+              },
+              {
+                "id": "a4s7",
+                "n": 7,
+                "text": "Caldera of the King: kill King Kaom, take the Eye of Fury. Use a portal. Waypoint Grand Arena → Ring of Blades: kill Daresso, take the Eye of Desire (follow exits westward). Logout."
+              },
+              {
+                "id": "a4s8",
+                "n": 8,
+                "text": "Waypoint Crystal Veins. Talk to Lady Dialla → Belly of the Beast Level 1 → Level 2 → Bowels of the Beast: kill Piety. Talk to Piety."
+              },
+              {
+                "id": "a4s9",
+                "n": 9,
+                "text": "The Harvest: kill Doedre (Malachai’s Lungs), Maligaro (Malachai’s Heart), and Shavronne (Malachai’s Entrails). Hand in Corpus Malachus."
+              },
+              {
+                "id": "a4s10",
+                "n": 10,
+                "text": "The Black Core: kill Malachai. Logout."
+              },
+              {
+                "id": "a4s11",
+                "n": 11,
+                "text": "Hand in The Eternal Nightmare (Dialla). Overexertion, Brutality, Fist of War, Multistrike, Increased Area of Effect and Cast when Damage Taken (each level 38) are now on Petarus and Vanja’s vendor list. Buy them now or in Act 6. <strong>The 3.30 gem-price lines cover only level 28–37 gems, so the price of level-38 gems is unconfirmed.</strong> The Ascent: activate The Resonator, use the Oriath Portal."
+              }
+            ]
+          },
+          {
+            "type": "setup",
+            "kicker": "after Normal Lab (Act 4) and The Eternal Nightmare, level 38+",
+            "cards": [
+              {
+                "slot": "Main links (your best-linked item)",
+                "nlink": "4-link",
+                "unlinked": false,
+                "gems": [
+                  {
+                    "name": "Sunder",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Close Combat",
+                    "color": "g",
+                    "new": false
+                  },
+                  {
+                    "name": "Fist of War",
+                    "color": "r",
+                    "new": true
+                  },
+                  {
+                    "name": "Lifetap",
+                    "color": "r",
+                    "new": false
+                  }
+                ]
+              },
+              {
+                "slot": "Weapon swap (level these)",
+                "nlink": "1+ sockets",
+                "unlinked": true,
+                "gems": [
+                  {
+                    "name": "Overexertion",
+                    "color": "r",
+                    "new": true
+                  }
+                ]
+              },
+              {
+                "slot": "Flame Golem",
+                "nlink": "1 socket",
+                "unlinked": false,
+                "gems": [
+                  {
+                    "name": "Summon Flame Golem",
+                    "color": "r",
+                    "new": true
+                  }
+                ]
+              },
+              {
+                "slot": "Defence (optional, ImExile)",
+                "nlink": "2-link",
+                "unlinked": false,
+                "gems": [
+                  {
+                    "name": "Molten Shell",
+                    "color": "r",
+                    "new": true
+                  },
+                  {
+                    "name": "Cast when Damage Taken",
+                    "color": "r",
+                    "new": true
+                  }
+                ]
+              },
+              {
+                "slot": "Leap Slam",
+                "nlink": "2–4 link",
+                "unlinked": false,
+                "gems": [
+                  {
+                    "name": "Leap Slam",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Faster Attacks",
+                    "color": "g",
+                    "new": false
+                  },
+                  {
+                    "name": "Frostblink",
+                    "color": "b",
+                    "new": false
+                  },
+                  {
+                    "name": "Lifetap",
+                    "color": "r",
+                    "new": false
+                  }
+                ]
+              }
+            ],
+            "note": "Author, Act 4 and then Acts 5–10: Sunder — Close Combat — Fist of War — Lifetap. Same movement and Autoexertion groups. New: Summon Flame Golem (level 34; the author notes the area of effect is very noticeable on Sunder). Level Overexertion in the weapon swap. The Cast when Damage Taken — Molten Shell pair is ImExile’s Cruel Lab safety (not in the author’s campaign Notes); keep it if you have the sockets. Cast when Damage Taken is a level 38 gem (official gem data), so don’t buy it earlier. Set both gems low (Maxroll’s Scion page used levels 7 and 1 — that pairing is not in either Earthshatter PoB’s campaign notes)."
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Overseer’s Tower",
+        "meta": "Gear checkpoint · −30% after the act",
+        "intro": "No story resist penalty during the Kitava fight. The −30% to all resistances (including chaos) applies when you complete Act 5. Recap after the act.",
+        "blocks": [
+          {
+            "type": "checkpoint",
+            "id": "cp-act5",
+            "label": "Act 5",
+            "items": [
+              [
+                "Weapon",
+                "Upgrade the axe if your weapon is two or more bases behind. ImExile’s whetstone trick: sell a white or blue axe to a vendor with 1 Blacksmith’s Whetstone and 1 magic or rare Rustic Sash (rare gives more %). It guarantees %physical, and it’s “good enough to do the campaign” if you keep upgrading. Whetstones are scarcer now, so use drops, vendor axes, alchemy or essences if you have none."
+              ],
+              [
+                "Links",
+                "Author’s Act 4–10 main link: Sunder — Close Combat — Fist of War — Lifetap. Start levelling Earthshatter, Overexertion and Pulverise in the weapon swap from this act (Overexertion can already be in there from Act 4)."
+              ],
+              [
+                "Defence",
+                "Life on every piece and your elemental resists. Optional: ImExile’s Cast when Damage Taken — Molten Shell pair."
+              ],
+              [
+                "Penalty",
+                "The −30% to all resistances applies when you complete this act, not during the Kitava fight. Recap afterwards. You do not have Alira’s resists, so this recap matters."
+              ],
+              [
+                "Tree",
+                "Still the author’s LEVELING 3–4 path (2 ascendancy points until Cruel Lab in Act 7)."
+              ]
+            ],
+            "rule": "Go into Kitava with resists capped and a 4-link if you can; don’t grind for a perfect item.",
+            "checks": [
+              [
+                "c5-weapon",
+                "Axe upgraded or a decent base"
+              ],
+              [
+                "c5-link",
+                "4-link on the main skill"
+              ],
+              [
+                "c5-res",
+                "Resists capped before Kitava"
+              ],
+              [
+                "c5-leave",
+                "Left town"
+              ]
+            ]
+          },
+          {
+            "type": "route",
+            "steps": [
+              {
+                "id": "a5s1",
+                "n": 1,
+                "text": "Slave Pens: kill Overseer Krow (south to the hanged Karui, then loop west). Enter Overseer’s Tower. Hand in Return to Oriath."
+              },
+              {
+                "id": "a5s2",
+                "n": 2,
+                "text": "Control Blocks: take the Miasmeter (go west as much as possible). Kill Justicar Casticus, take Eyes of Zeal (north-east from the Miasmeter)."
+              },
+              {
+                "id": "a5s3",
+                "n": 3,
+                "text": "Oriath Square → Templar Courts (north-east) → Chamber of Innocence (loop clockwise)."
+              },
+              {
+                "id": "a5s4",
+                "n": 4,
+                "text": "Sanctum of Innocence: kill High Templar Avarius (north-west, counter-clockwise spiral). Logout."
+              },
+              {
+                "id": "a5s5",
+                "n": 5,
+                "text": "Hand in The Key to Freedom, In Service to Science (Skill Book), and Death to Purity."
+              },
+              {
+                "id": "a5s6",
+                "n": 6,
+                "text": "Waypoint Chamber of Innocence → Torched Courts → Ruined Square (loop counter-clockwise, take waypoint, then north-west)."
+              },
+              {
+                "id": "a5s7",
+                "n": 7,
+                "text": "The Ossuary: take the Sign of Purity. Logout."
+              },
+              {
+                "id": "a5s8",
+                "n": 8,
+                "text": "Waypoint Ruined Square → The Reliquary (south-west to the plaza, then south): find 3 Kitava’s Torments in the corners. Logout."
+              },
+              {
+                "id": "a5s9",
+                "n": 9,
+                "text": "Hand in Kitava’s Torments (Skill Book)."
+              },
+              {
+                "id": "a5s10",
+                "n": 10,
+                "text": "Waypoint Ruined Square → Cathedral Rooftop (south-west) → Cathedral Apex: kill Kitava. Talk to Lilly Roth, sail to Wraeclast."
+              },
+              {
+                "id": "a5s11",
+                "n": 11,
+                "text": "After the act completes: recap elemental resists toward 75% for the −30% penalty."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Lioneye’s Watch",
+        "meta": "Lilly Roth gems · Brine King pantheon · swap gems",
+        "intro": "Buy whatever you still need from Lilly Roth after Fallen from Grace. Priority is the swap-levelling gems (Earthshatter, Overexertion, Pulverise) and any missing warcries. Fortify, Pride, Urgent Orders and Concentrated Effect appear in later loadouts, not in the author’s campaign or Early Mapping 5-link — buy them if you like, but they are not tonight’s plan.",
+        "blocks": [
+          {
+            "type": "route",
+            "steps": [
+              {
+                "id": "a6s1",
+                "n": 1,
+                "text": "Lioneye’s Watch → Twilight Strand: kill everything. Logout. Hand in Fallen from Grace (Skill Book). Lilly Roth sells every gem. Buy what you skipped: Fortify and Pulverise (31), Overexertion, Brutality, Fist of War and Cast when Damage Taken (38), Concentrated Effect (18), Lifetap (8), Urgent Orders (31), Pride (24), Rallying Cry (24)."
+              }
+            ]
+          },
+          {
+            "type": "setup",
+            "kicker": "Act 6 (Lilly Roth)",
+            "cards": [
+              {
+                "slot": "Buy / level in the weapon swap",
+                "nlink": "Vendor",
+                "unlinked": true,
+                "gems": [
+                  {
+                    "name": "Earthshatter",
+                    "color": "r",
+                    "new": true
+                  },
+                  {
+                    "name": "Overexertion",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Pulverise",
+                    "color": "r",
+                    "new": true
+                  },
+                  {
+                    "name": "Lifetap",
+                    "color": "r",
+                    "new": false
+                  }
+                ]
+              },
+              {
+                "slot": "Buy if missing",
+                "nlink": "Vendor",
+                "unlinked": true,
+                "gems": [
+                  {
+                    "name": "Fist of War",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Autoexertion",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Battlemage's Cry",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Vulnerability",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Infernal Cry",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Rallying Cry",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Summon Flame Golem",
+                    "color": "r",
+                    "new": false
+                  }
+                ]
+              },
+              {
+                "slot": "Later loadouts, not tonight",
+                "nlink": "Vendor",
+                "unlinked": true,
+                "gems": [
+                  {
+                    "name": "Fortify",
+                    "color": "r",
+                    "new": true
+                  },
+                  {
+                    "name": "Urgent Orders",
+                    "color": "r",
+                    "new": true
+                  },
+                  {
+                    "name": "Pride",
+                    "color": "r",
+                    "new": true
+                  },
+                  {
+                    "name": "Enduring Cry",
+                    "color": "r",
+                    "new": false
+                  }
+                ]
+              }
+            ],
+            "note": "Buy the gems the author’s Notes are already levelling in the weapon swap, plus any missing Autoexertion pieces. The older Day-1 paste’s Fortify / Brutality / Concentrated Effect list is not the early-maps plan in the new paste."
+          },
+          {
+            "type": "route",
+            "steps": [
+              {
+                "id": "a6s2",
+                "n": 2,
+                "text": "The Coast → Mud Flats: kill the Dishonoured Queen, take the Eye of Conquest (north-east, often by a house)."
+              },
+              {
+                "id": "a6s3",
+                "n": 3,
+                "text": "Karui Fortress → Tukohama’s Keep: kill Tukohama (north-east)."
+              },
+              {
+                "id": "a6s4",
+                "n": 4,
+                "text": "The Ridge (north) → Lower Prison. Complete the Lab trial. → Shavronne’s Tower → Prison Rooftop: kill Shavronne the Returned and Reassembled Brutus."
+              },
+              {
+                "id": "a6s5",
+                "n": 5,
+                "text": "Prisoner’s Gate → Valley of the Fire Drinker (down the ledge next to the road): kill Abberath. Use a portal. Hand in The Cloven One (Skill Book)."
+              },
+              {
+                "id": "a6s6",
+                "n": 6,
+                "text": "Waypoint Prisoner’s Gate → Western Forest (follow the road). At the torch that touches the road, follow that trail → Riverways (follow the road, take waypoint) → Wetlands (two pillars near the waypoint)."
+              },
+              {
+                "id": "a6s7",
+                "n": 7,
+                "text": "The Spawning Ground: kill Ryslatha (north-west). Logout."
+              },
+              {
+                "id": "a6s8",
+                "n": 8,
+                "text": "Hand in The Father of War (Skill Book), Essence of Umbra, and The Puppet Mistress (Skill Book)."
+              },
+              {
+                "id": "a6s9",
+                "n": 9,
+                "text": "Waypoint Riverways → Southern Forest (follow the road to the end, then south-east) → Cavern of Anger: take The Black Flag → The Beacon (follow the shore)."
+              },
+              {
+                "id": "a6s10",
+                "n": 10,
+                "text": "Complete Pillar Push. Light the Beacon, throw in The Black Flag. Talk to Weylam Roth, sail to the Brine King’s Reef."
+              },
+              {
+                "id": "a6s11",
+                "n": 11,
+                "text": "Kill Tsoagoth, the Brine King. Logout. Select Pantheons. The Reddit PoB’s Day-1 set uses Soul of the Brine King (major) and Soul of Tukohama (minor; you killed Tukohama in this act). Weeks 1–3 and God Tier swap the major god to Soul of Lunaris (Act 8)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "n": 7,
+        "title": "The Bridge Encampment",
+        "meta": "Cruel Lab",
+        "intro": "Exile Leveling runs Cruel Lab after the Vaal City hand-ins, before the Temple of Decay. The guide gives no level. If Izaro is still punishing, wait.",
+        "blocks": [
+          {
+            "type": "route",
+            "steps": [
+              {
+                "id": "a7s1",
+                "n": 1,
+                "text": "Bridge Encampment → Broken Bridge: take the Silver Locket (follow the road; look for the broken waypoint)."
+              },
+              {
+                "id": "a7s2",
+                "n": 2,
+                "text": "The Crossroads (follow the road, take waypoint) → Fellshrine Ruins (south-east) → The Crypt (follow the road). Complete the Lab trial. Open the sarcophagus; take Maligaro’s Map. Logout."
+              },
+              {
+                "id": "a7s3",
+                "n": 3,
+                "text": "Waypoint Crossroads → Chamber of Sins Level 1 (north-west, take waypoint). Activate the Map Device with Maligaro’s Map → Maligaro’s Sanctum."
+              },
+              {
+                "id": "a7s4",
+                "n": 4,
+                "text": "Maligaro’s Workshop: kill Maligaro, take Black Venom (follow edges and corner bridges). Logout."
+              },
+              {
+                "id": "a7s5",
+                "n": 5,
+                "text": "Hand in Essence of the Artist and The Silver Locket."
+              },
+              {
+                "id": "a7s6",
+                "n": 6,
+                "text": "Waypoint Chamber of Sins Level 1. Hand in Web of Secrets — take the Obsidian Key. Enter Chamber of Sins Level 2 (same direction as the waypoint)."
+              },
+              {
+                "id": "a7s7",
+                "n": 7,
+                "text": "Complete the Lab trial (switch hidden behind the Trial plaque; optional hidden quality gem). Open the Secret Passage → The Den → Ashen Fields."
+              },
+              {
+                "id": "a7s8",
+                "n": 8,
+                "text": "The Forest Encampment: kill Greust (south-west)."
+              },
+              {
+                "id": "a7s9",
+                "n": 9,
+                "text": "Northern Forest (take waypoint) → The Causeway: take Kishara’s Star → Vaal City (find the waypoint)."
+              },
+              {
+                "id": "a7s10",
+                "n": 10,
+                "text": "Waypoint Northern Forest → Dread Thicket: find 7 Fireflies. Den of Despair: kill Gruthkul. Use a portal."
+              },
+              {
+                "id": "a7s11",
+                "n": 11,
+                "text": "Hand in The Master of a Million Faces (Skill Book), Queen of Despair (Skill Book), and Kishara’s Star (Skill Book)."
+              },
+              {
+                "id": "a7s12",
+                "n": 12,
+                "text": "Waypoint Aspirants’ Plaza. Run Cruel Lab. Take your next two Berserker points. Grab the Lab crafting recipe."
+              },
+              {
+                "id": "a7s13",
+                "n": 13,
+                "text": "Waypoint Vaal City. Hand in Lighting the Way. Temple of Decay Level 1 → Level 2."
+              },
+              {
+                "id": "a7s14",
+                "n": 14,
+                "text": "Arakaali’s Web: kill Arakaali."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "n": 8,
+        "title": "The Sarn Encampment",
+        "meta": "Gear checkpoint · sisters, then Yugul",
+        "intro": "The Act 5 −30% resist penalty is already on the sheet. Stay at or near 75%.",
+        "blocks": [
+          {
+            "type": "checkpoint",
+            "id": "cp-act8",
+            "label": "Act 8",
+            "items": [
+              [
+                "Weapon",
+                "The best axe you’ve found or bought. ImExile: “Once you get to maps, gamble an axe on Faustus.” Until then upgrade bases (Jasper Chopper and Headsman Axe come late in his list)."
+              ],
+              [
+                "Links",
+                "Still the author’s campaign 4-link: Sunder — Close Combat — Fist of War — Lifetap. Keep levelling Earthshatter, Overexertion and Pulverise in the swap. A 5-link is a bonus; do not switch the main skill to Earthshatter here."
+              ],
+              [
+                "Resists",
+                "The Act 5 −30% is already on. Stay at or near 75% elemental. You killed all bandits, so there is no Alira bonus."
+              ],
+              [
+                "Pantheon",
+                "Soul of the Brine King is the major god on the author’s Early Mapping config (not Lunaris yet). Minor: Tukohama on that same early config; later loadouts use Lunaris / Tukohama or Brine King / Yugul. The guide text doesn’t discuss pantheon — follow the loadout you’re on."
+              ],
+              [
+                "Tree / Lab",
+                "Cruel Lab (Act 7 on the Exile Leveling route) is where the author’s LEVELING 5 tree first shows a second notable: Rite of Ruin and a second Rage on Hit minor (4 ascendancy points)."
+              ]
+            ],
+            "rule": "If your resists are close to 75% and you have the Sunder 4-link, keep moving.",
+            "checks": [
+              [
+                "c8-link",
+                "4-link on Sunder (Close Combat, Fist of War, Lifetap)"
+              ],
+              [
+                "c8-res",
+                "Elemental resists at or near 75%"
+              ],
+              [
+                "c8-pan",
+                "Pantheon set"
+              ],
+              [
+                "c8-swap",
+                "Earthshatter, Overexertion and Pulverise levelling in the swap"
+              ],
+              [
+                "c8-leave",
+                "Left town"
+              ]
+            ]
+          },
+          {
+            "type": "route",
+            "steps": [
+              {
+                "id": "a8s1",
+                "n": 1,
+                "text": "Sarn Ramparts → Sarn Encampment → Toxic Conduits (west) → Doedre’s Cesspool (follow black paint). The Cauldron: kill Doedre the Vile."
+              },
+              {
+                "id": "a8s2",
+                "n": 2,
+                "text": "The Quay (north-east): take the Ankh of Eternity (follow the west wall). Resurrection Site (south-east): talk to Clarissa, kill Tolman."
+              },
+              {
+                "id": "a8s3",
+                "n": 3,
+                "text": "Grain Gate: kill the Gemling Legionnaires (follow dead guards by doorways; look for a book icon) → Imperial Fields (follow dead guards) → Solaris Temple Level 1 (follow the road to the waypoint, then north-west)."
+              },
+              {
+                "id": "a8s4",
+                "n": 4,
+                "text": "Solaris Temple Level 2: kill Dawn, take the Sun Orb. Logout."
+              },
+              {
+                "id": "a8s5",
+                "n": 5,
+                "text": "Hand in Essence of the Hag, The Gemling Legion (Skill Book), and Love is Dead (Skill Book)."
+              },
+              {
+                "id": "a8s6",
+                "n": 6,
+                "text": "Waypoint Solaris Temple Level 1 → Solaris Concourse → Harbour Bridge (south-west) → Lunaris Concourse (take waypoint, then north-west)."
+              },
+              {
+                "id": "a8s7",
+                "n": 7,
+                "text": "Lunaris Temple Level 1 → Level 2: kill Dusk, take the Moon Orb. Logout."
+              },
+              {
+                "id": "a8s8",
+                "n": 8,
+                "text": "Waypoint Lunaris Concourse → Harbour Bridge (south-east) → Sky Shrine: activate the Statue of the Sisters. Kill Lunaris and Solaris. Then swap your major god to <strong>Soul of Lunaris</strong> (Reddit PoB Week 1 onward)."
+              },
+              {
+                "id": "a8s9",
+                "n": 9,
+                "text": "Blood Aqueduct → Highgate."
+              },
+              {
+                "id": "a8s10",
+                "n": 10,
+                "text": "Waypoint Lunaris Concourse → Bath House (south). Complete the Lab trial (search the west side)."
+              },
+              {
+                "id": "a8s11",
+                "n": 11,
+                "text": "The High Gardens (west side) → Pools of Terror: kill Yugul. Use a portal. Hand in Reflection of Terror (Skill Book)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Highgate",
+        "meta": "Shakari, Garukhan, Trinity",
+        "intro": "No gem changes in the sources for this act.",
+        "blocks": [
+          {
+            "type": "route",
+            "steps": [
+              {
+                "id": "a9s1",
+                "n": 1,
+                "text": "Highgate → The Descent → Vastiri Desert (take waypoint, go east): take The Storm Blade."
+              },
+              {
+                "id": "a9s2",
+                "n": 2,
+                "text": "The Foothills (north-west, take waypoint; north-east to the cliff, then north-west) → Boiling Lake: kill the Basilisk, take Basilisk Acid (north-east, look for petrified soldiers). Logout."
+              },
+              {
+                "id": "a9s3",
+                "n": 3,
+                "text": "Talk to Sin. Hand in the Storm Blade / Bottled Storm quest steps — take the Bottled Storm."
+              },
+              {
+                "id": "a9s4",
+                "n": 4,
+                "text": "Waypoint Vastiri Desert → The Oasis (north-east) → Sand Pit: kill Shakari. Logout. Hand in Queen of the Sands (Skill Book)."
+              },
+              {
+                "id": "a9s5",
+                "n": 5,
+                "text": "Waypoint Foothills → The Tunnel (north-west). Before the waypoint, complete the Lab trial (hidden switch halfway to the Trial plaque, opposite the entrance). → The Quarry (take waypoint)."
+              },
+              {
+                "id": "a9s6",
+                "n": 6,
+                "text": "Shrine of the Winds: kill Garukhan, take the Sekhema Feather (north-east or south-west). Logout. Hand in The Ruler of Highgate (Skill Book)."
+              },
+              {
+                "id": "a9s7",
+                "n": 7,
+                "text": "Waypoint The Quarry → The Refinery (north-west or north-east): kill General Adus, take Trarthan Powder (north-east, follow cart tracks). Logout."
+              },
+              {
+                "id": "a9s8",
+                "n": 8,
+                "text": "Waypoint The Quarry. Talk to Sin → Belly of the Beast → Rotting Core → Black Core. Talk to Sin."
+              },
+              {
+                "id": "a9s9",
+                "n": 9,
+                "text": "Kill Doedre, Maligaro, and Shavronne in their arenas. Talk to Sin → Black Heart: kill the Depraved Trinity. Use a portal."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Oriath Docks",
+        "meta": "Merciless Lab · stay on Sunder · Kitava",
+        "intro": "Run Merciless Lab before the Canals and Kitava. Take <strong>Aspect of Carnage</strong> and the Attack Speed minor — that is what the author’s LEVELING 6 and Early Mapping trees allocate (6 ascendancy points). War Bringer is not on those trees; it first appears on the level-93 Red Maps tree (Uber Lab, 8 points). During the Kitava fight you still have only the Act 5 −30%. After you complete Act 10, a second −30% applies (−60% total). Recap before maps. Stay on Sunder.",
+        "blocks": [
+          {
+            "type": "checkpoint",
+            "id": "cp-act10",
+            "label": "Act 10",
+            "items": [
+              [
+                "Links",
+                "You can already use the early-maps 5-link if you have the sockets: Sunder — Overexertion — Close Combat — Pulverise — Lifetap (author’s Notes and the Early Mapping skill set). Otherwise keep the campaign 4-link (Fist of War still in). Do not swap the main skill to Earthshatter after Kitava."
+              ],
+              [
+                "Warcries",
+                "The two Autoexertion groups from Act 3 stay on. Add Enduring Cry as a new manual (author: a bandaid for endurance charges until clusters automate them). Rallying Cry and Infernal Cry stay manual, boss-wait only."
+              ],
+              [
+                "Swap gems",
+                "Earthshatter, Overexertion and Pulverise should have been levelling since Act 4–5. They stay in the swap for now."
+              ],
+              [
+                "Resists",
+                "During Kitava you still have only the Act 5 −30%. Be at or near 75% before the fight. The second −30% applies after Act 10, for −60% total."
+              ],
+              [
+                "Mana",
+                "ImExile’s PoB notes: use an Enduring mana flask until you have a mana-leech jewel and an Elreon craft, “REQUIRED as soon as you start maps,” or run one less auto-warcry. The author is silent; this is kept as the safer option."
+              ],
+              [
+                "Ascendancy",
+                "Merciless Lab: Aspect of Carnage and the Attack Speed minor, to match LEVELING 6 / Early Mapping (Crave the Slaughter, Rite of Ruin, Aspect of Carnage, two Rage on Hit minors, one Attack Speed minor)."
+              ]
+            ],
+            "rule": "If the Sunder link works, your resists are near 75% and you have the Enduring mana flask, you can map.",
+            "checks": [
+              [
+                "c10-link",
+                "Sunder 4-link or early-maps 5-link set"
+              ],
+              [
+                "c10-wc",
+                "Both Autoexertion groups linked"
+              ],
+              [
+                "c10-swap",
+                "Earthshatter, Overexertion and Pulverise still levelling in the swap"
+              ],
+              [
+                "c10-res",
+                "Resists near 75% (before the −60%)"
+              ],
+              [
+                "c10-flask",
+                "Enduring mana flask ready"
+              ]
+            ]
+          },
+          {
+            "type": "route",
+            "steps": [
+              {
+                "id": "a10s1",
+                "n": 1,
+                "text": "Oriath Docks → Cathedral Rooftop → Cathedral Apex: kill Plaguewing (north). Enter the Ravaged Square; set a portal in the plaza."
+              },
+              {
+                "id": "a10s2",
+                "n": 2,
+                "text": "The Control Blocks (south). Waypoint town. Hand in Safe Passage. Take the plaza portal, take the Ravaged Square waypoint (north-east)."
+              },
+              {
+                "id": "a10s3",
+                "n": 3,
+                "text": "The Ossuary: complete the Lab trial (switch just before the zig-zag walls). Logout."
+              },
+              {
+                "id": "a10s4",
+                "n": 4,
+                "text": "Waypoint Control Blocks: kill Vilenta. Logout. Hand in Vilenta’s Vengeance (Skill Book)."
+              },
+              {
+                "id": "a10s5",
+                "n": 5,
+                "text": "Waypoint Aspirants’ Plaza. Run Merciless Lab. Take <strong>Aspect of Carnage</strong> and the Attack Speed minor, so you match the author’s LEVELING 6 and Early Mapping trees: Crave the Slaughter, Rite of Ruin, Aspect of Carnage, two Rage on Hit minors, and the Attack Speed minor (6 points). Do not take War Bringer yet — it is not on those trees; it is on the level-93 Red Maps tree after Uber Lab. Grab the Lab crafting recipe."
+              },
+              {
+                "id": "a10s6",
+                "n": 6,
+                "text": "Keep levelling Earthshatter, Overexertion and Pulverise in the weapon swap. Do not move Earthshatter into the main link for Kitava or for early maps."
+              }
+            ]
+          },
+          {
+            "type": "route",
+            "steps": [
+              {
+                "id": "a10s7",
+                "n": 7,
+                "text": "Waypoint Ravaged Square → Torched Courts (south-east) → Desecrated Chambers (loop clockwise) → Sanctum of Innocence: kill Avarius, Reassembled, take the Staff of Purity (north-west, counter-clockwise spiral). Logout."
+              },
+              {
+                "id": "a10s8",
+                "n": 8,
+                "text": "Talk to Bannon. Hand in Death and Rebirth."
+              },
+              {
+                "id": "a10s9",
+                "n": 9,
+                "text": "Waypoint Ravaged Square. Talk to Innocence (north-east) → The Canals → Feeding Trough. Talk to Sin."
+              },
+              {
+                "id": "a10s10",
+                "n": 10,
+                "text": "Altar of Hunger: kill Kitava. Talk to Sin → Oriath Docks. Talk to Lilly Roth, set sail from Oriath → Karui Shores."
+              },
+              {
+                "id": "a10s11",
+                "n": 11,
+                "text": "Hand in An End to Hunger (Skill Book). Type /passives to see how many quest passives you have; the number depends on your bandit choice."
+              },
+              {
+                "id": "a10s12",
+                "n": 12,
+                "text": "Recap elemental resists for the new −60% total penalty."
+              },
+              {
+                "id": "a10s13",
+                "n": 13,
+                "text": "After Kitava: stay on <strong>Sunder</strong>. Recap resists for the new −60% total penalty. If you have a 5-link, socket the author’s early-maps group: Sunder — Overexertion — Close Combat — Pulverise — Lifetap. Add Enduring Cry as a manual."
+              }
+            ]
+          },
+          {
+            "type": "setup",
+            "kicker": "early maps (5-link) — still Sunder",
+            "cards": [
+              {
+                "slot": "Main links — Early Mapping, body armour",
+                "nlink": "5-link",
+                "unlinked": false,
+                "gems": [
+                  {
+                    "name": "Sunder",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Overexertion",
+                    "color": "r",
+                    "new": true
+                  },
+                  {
+                    "name": "Close Combat",
+                    "color": "g",
+                    "new": false
+                  },
+                  {
+                    "name": "Pulverise",
+                    "color": "r",
+                    "new": true
+                  },
+                  {
+                    "name": "Lifetap",
+                    "color": "r",
+                    "new": false
+                  }
+                ]
+              },
+              {
+                "slot": "Autoexertion 1 — Early Mapping, weapon",
+                "nlink": "4-link",
+                "unlinked": false,
+                "gems": [
+                  {
+                    "name": "Autoexertion",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Battlemage's Cry",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Vulnerability",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Blood Rage",
+                    "color": "g",
+                    "new": false
+                  }
+                ]
+              },
+              {
+                "slot": "Autoexertion 2 — Early Mapping, gloves",
+                "nlink": "4-link",
+                "unlinked": false,
+                "gems": [
+                  {
+                    "name": "Intimidating Cry",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Seismic Cry",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Infernal Cry",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Autoexertion",
+                    "color": "r",
+                    "new": false
+                  }
+                ]
+              },
+              {
+                "slot": "Manual / golem — Early Mapping, boots",
+                "nlink": "4-link",
+                "unlinked": false,
+                "gems": [
+                  {
+                    "name": "Summon Flame Golem",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Lifetap",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Rallying Cry",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Enduring Cry",
+                    "color": "r",
+                    "new": true
+                  }
+                ]
+              },
+              {
+                "slot": "Leap Slam — Early Mapping, helmet",
+                "nlink": "4-link",
+                "unlinked": false,
+                "gems": [
+                  {
+                    "name": "Leap Slam",
+                    "color": "r",
+                    "new": false
+                  },
+                  {
+                    "name": "Faster Attacks",
+                    "color": "g",
+                    "new": false
+                  },
+                  {
+                    "name": "Frostblink",
+                    "color": "b",
+                    "new": false
+                  },
+                  {
+                    "name": "Lifetap",
+                    "color": "r",
+                    "new": false
+                  }
+                ]
+              },
+              {
+                "slot": "Aura",
+                "nlink": "1 socket",
+                "unlinked": false,
+                "gems": [
+                  {
+                    "name": "Herald of Purity",
+                    "color": "r",
+                    "new": false
+                  }
+                ]
+              },
+              {
+                "slot": "Weapon swap (still levelling)",
+                "nlink": "Unlinked",
+                "unlinked": true,
+                "gems": [
+                  {
+                    "name": "Earthshatter",
+                    "color": "r",
+                    "new": false
+                  }
+                ]
+              }
+            ],
+            "note": "Copied from the author’s Notes and from the “1 – 75 – Early Mapping” skill set in the new paste. This replaces the older Day-1 paste, which already used an Earthshatter 5-link at level 75, and ImExile’s Maps tab, which also switches at the start of maps. The first new-paste loadout with Earthshatter as the main skill is “3 – 94 – Echoes of Creation.” Slot names below are the Early Mapping set’s."
+          },
+          {
+            "type": "checkpoint",
+            "id": "cp-maps",
+            "label": "Early maps",
+            "items": [
+              [
+                "Skills",
+                "Sunder 5-link as above. Keep Earthshatter in the swap until you reach the later loadouts. Blood Rage is on Autoexertion 1 in this set (you no longer have to press it). Enduring Cry is the new manual. The author later moves Seismic Cry to manual “when armour is good.”"
+              ],
+              [
+                "Early Mapping gear (level 75, new paste)",
+                "The Early Mapping item set is still rares, not uniques: a Karui Chopper, Lordly Plate, Steelscale Gauntlets, Lacquered Helmet, Hydrascale Boots, Two-Stone and Amethyst rings, a Rustic Sash, a Turquoise amulet. Use what you find if you don’t have these bases. A sample Jade Chopper sits on the leveling item set."
+              ],
+              [
+                "Flasks (Early Mapping set)",
+                "Divine Life (bleed and corrupted-blood immunity), Granite “Hare,” Silver “Abalone” (armour), Quicksilver, and an Enduring Divine Mana flask. Mana is a known early-map problem (ImExile); keep that mana flask."
+              ],
+              [
+                "Resists",
+                "The −60% total penalty is now on. Cap 75% elemental."
+              ],
+              [
+                "Tree",
+                "Author’s Early Mapping tree (106 nodes): keystones are Resolute Technique and Unwavering Stance. Six ascendancy points including Aspect of Carnage. Unwavering Stance is still on the level-93 tree and is dropped in later loadouts."
+              ]
+            ],
+            "rule": "When the Sunder 5-link, the warcries and the Enduring flask all work and you’re capped, start low-tier maps.",
+            "checks": [
+              [
+                "cm-link",
+                "Sunder 5-link and warcries linked"
+              ],
+              [
+                "cm-res",
+                "Elemental resists capped (75%)"
+              ],
+              [
+                "cm-mana",
+                "Mana flask working"
+              ],
+              [
+                "cm-regex",
+                "Map regex saved"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "fastExtra": [
+    [
+      "ef1",
+      "Ground Slam until level 12, then <strong>Sunder</strong> (both sources). The author’s Notes keep Sunder as the main skill through the campaign and early 5-link maps. Level Earthshatter, Overexertion and Pulverise in the weapon swap from Act 4–5. The first loadout that uses Earthshatter as the main skill is “3 – 94 – Echoes of Creation”; the Notes do not themselves say “switch at Echoes.”"
+    ],
+    [
+      "ef2",
+      "Author’s Act 1 movement: a <strong>one-hand axe or mace and any shield</strong> on the second weapon set for <strong>Shield Charge</strong> (it will not work without a shield, and it will not work on a two-hander). Hold Force Move and charge through white packs to keep Quicksilver flasks up; try for two Quicksilvers. Swap to the two-hander (no shield) for rares and blue packs. If you don’t have a shield, walk and use Frostblink, or skip Shield Charge until Leap Slam. From Act 2, once Close Combat is linked, drop Shield Charge and the shield: Sunder a pack, then Leap Slam, and repeat. <strong>Frostblink</strong> stays at level 1 (author) for terrain. Don’t Leap Slam between Intimidating Cry and your next two attacks until you have the Warcry Mastery “Warcries cannot Exert Travel Skills” (it is on the author’s Early Mapping tree, not on LEVELING 1–5)."
+    ],
+    [
+      "ef3",
+      "The author does not list Momentum. ImExile’s 1–20 tab does (and it needs a green socket, often from a Ranger mule). Treat Momentum as optional; the plan below does not require a mule."
+    ],
+    [
+      "ef4",
+      "Weapons (author): a two-handed axe or mace on the main set for rares, and a fast one-hand axe or mace plus a shield on the second set for Shield Charge. Ground Slam, Sunder and Earthshatter require an Axe, Mace, Sceptre, Staff or Unarmed, so don’t use a sword as that one-hander if you want to slam on the charge set. ImExile’s two-hand axe base order is still a useful shopping list: Stone Axe &gt; Jade Chopper &gt; Woodsplitter &gt; Poleaxe &gt; Double Axe &gt; Gilded Axe &gt; Shadow Axe &gt; Jasper Chopper &gt; Headsman Axe &gt; Labrys. Gamble an axe on Faustus once you’re in maps (ImExile). The author’s leveling item set is labelled “Use What You Find,” with a sample Jade Chopper."
+    ],
+    [
+      "ef5",
+      "Sockets are a bottleneck. ImExile: “MELEE NEEDS A LOT OF SOCKETS, 3 SOCKET IN MOST SLOTS.” The author’s early main links are all red (Added Fire, then Lifetap); Close Combat is the green from Act 2. Use the vendor strings."
+    ],
+    [
+      "ef6",
+      "From Act 3 the author automates warcries and Blood Rage with two Autoexertion groups. Rallying Cry and Infernal Cry are manual, and only when you are waiting for a boss to become attackable. Press Blood Rage yourself until that group is on (ImExile also says to press it at the start of each map)."
+    ],
+    [
+      "ef7",
+      "Mana: ImExile’s PoB notes — use an Enduring mana flask from the moment you start maps, or run one fewer auto-warcry, until you have a mana-leech jewel (and later an Elreon craft). The author’s campaign Notes don’t mention this; it is kept because Autoexertion is mana-heavy and the author is silent."
+    ],
+    [
+      "ef8",
+      "Do not swap the main skill to Earthshatter after Kitava. Stay on the author’s early-maps 5-link (Sunder — Overexertion — Close Combat — Pulverise — Lifetap) until you are ready for the later loadouts."
+    ]
+  ],
+  "after": [
+    {
+      "id": "labs",
+      "title": "Ascendancy, labs, bandit, pantheon, tree",
+      "html": "\n<h3>Ascendancy</h3>\n<p><span class=\"tag-329\">3.29</span> <span class=\"tag-330\">13 Nov afternoon</span> The new paste’s trees were re-read for which notables are allocated at each stage. Descriptions below are from the earlier 3.29.1 tree pass.</p>\n<p>The four Berserker notables in the paste, eventually, are <strong>Crave the Slaughter</strong> (every Rage grants 1% increased Attack Speed; rage loss starts 2 seconds later), <strong>Rite of Ruin</strong> (lose 0.1% of Life per second per Rage while not losing Rage; 50% increased Rage Effect), <strong>Aspect of Carnage</strong> (10% increased Damage taken; 40% more Damage) and <strong>War Bringer</strong> (Warcries Exert twice as many Attacks).</p>\n<div class=\"table-wrap\"><table><thead><tr><th>When (author’s trees)</th><th>Points</th><th>Which</th></tr></thead><tbody>\n<tr><td>LEVELING 3–4 (after Normal Lab)</td><td>2</td><td>Crave the Slaughter, one Rage on Hit minor</td></tr>\n<tr><td>LEVELING 5 (after Cruel Lab)</td><td>4</td><td>Adds Rite of Ruin and a second Rage on Hit minor</td></tr>\n<tr><td>LEVELING 6 and Early Mapping (after Merciless Lab)</td><td>6</td><td>Adds Aspect of Carnage and the Attack Speed minor. War Bringer is <em>not</em> on these trees.</td></tr>\n<tr><td>2 – 93 – Red Maps, onward (after Uber Lab)</td><td>8</td><td>Adds War Bringer and the Warcry Speed minor</td></tr>\n</tbody></table></div>\n<p>This supersedes the older suggestion (take War Bringer at Merciless and save Aspect of Carnage for Uber). The new trees take Aspect of Carnage at the 6-point stage and delay War Bringer until Uber. Aspect of Carnage costs “10% increased Damage taken” for “40% more Damage.”</p>\n<h3>Lab timing</h3>\n<p>The guide text still gives no character level per lab. This page uses the Exile Leveling route placement, and reads the notables off the author’s trees:</p>\n<div class=\"table-wrap\"><table><thead><tr><th>Lab</th><th>When (Exile Leveling route)</th><th>Author’s tree</th></tr></thead><tbody>\n<tr><td>Normal</td><td>Act 4, after Crystal Veins / An Indomitable Spirit</td><td>LEVELING 3–4, Crave the Slaughter</td></tr>\n<tr><td>Cruel</td><td>Act 7, after the Vaal City hand-ins, before the Temple of Decay</td><td>LEVELING 5, Rite of Ruin</td></tr>\n<tr><td>Merciless</td><td>Act 10, before the Canals and Kitava</td><td>LEVELING 6 / Early Mapping, Aspect of Carnage</td></tr>\n<tr><td>Uber</td><td>Not specified. The 8-point tree is the level-93 Red Maps loadout</td><td>War Bringer</td></tr>\n</tbody></table></div>\n<h3>Bandit</h3>\n<p><span class=\"tag-330\">13 Nov afternoon</span> The author’s new paste sets bandit to <strong>Eramir</strong> on the build header and on every config set, including Early Mapping. In Path of Building that is the kill-all choice: kill Kraityn, Oak and Alira, then turn the three amulets in to Eramir for two skill points. The older five-set paste’s header said “None,” which is the same choice; the earlier note on this page that “Eramir could not be mapped” was a mistake.</p>\n<p>ImExile’s PoB note still says “Help alira early then respec lategame.” That is safer for campaign resists, but it does not match the LEVELING trees (you would be two points behind, or you would have to respec later). Tonight’s route kills all three and turns in to Eramir. Cap resists from gear, especially after the Act 5 and Act 10 penalties.</p>\n<h3>Pantheon</h3>\n<p>Early Mapping config: <strong>Soul of the Brine King</strong> (major) and <strong>Soul of Tukohama</strong> (minor). From the Echoes loadout onward the header and several configs use <strong>Soul of Lunaris</strong> and Tukohama; the Red Maps config uses Brine King and Yugul. The guide text doesn’t discuss pantheon. Upgrade with Divine Vessels in Deified maps (3.30 quote under Changes).</p>\n<h3>Tree</h3>\n<p>The campaign trees to follow are <strong>LEVELING 1–6</strong> in <a href=\"https://pobb.in/-qaBw-u7dKYl\" target=\"_blank\" rel=\"noopener\">the 12 November paste</a> (tree version 3_29), then <strong>1 – 75 – Early Mapping</strong>. The author did not label them by act. By node count, LEVELING 3 (44 nodes, 2 ascendancy points) lines up with ImExile’s Normal Lab tab (43), and LEVELING 5 (87 nodes, 4 points) sits after Cruel. The tree viewer uses that rough mapping, and it is marked as inferred.</p>\n<p>Pathing difference versus ImExile: at the Normal Lab node-count, the author takes Battle Trance, Measured Fury and Cannibalistic Rite (the rage/warcry engine, which is what his Act 3 notes rely on) and delays Heart of the Warrior, Juggernaut and Soul of Steel until LEVELING 4–5. ImExile is tankier at that point. Follow the author so the later loadouts match; if you are dying, fix gear and flasks before leaving his path.</p>\n<p>ImExile’s tabs stay in the viewer as a reference (tree version 3_28). Keystones on Early Mapping: Resolute Technique and Unwavering Stance.</p>\n"
+    },
+    {
+      "id": "gems",
+      "title": "Gem links by stage",
+      "html": "<p><span class=\"tag-330\">13 Nov afternoon</span> Campaign and early-maps links follow the author’s Notes in <a href=\"https://pobb.in/-qaBw-u7dKYl\" target=\"_blank\" rel=\"noopener\">https://pobb.in/-qaBw-u7dKYl</a> (also copied under Leveling). Early Mapping is a Sunder 5-link, not Earthshatter. The “Leveling (author)” tab below is that checklist. ImExile’s older tabs are next to it as a reference. From Early Mapping onward, the remaining tabs were re-read from the new paste’s skill sets (not the older five-set paste).</p>\n<p>The “Week 1 / Week 2–3 / God Tier” tab labels are leftover names from the older five-set paste. For later-stage links, use the gear and tree viewer (new-paste loadouts) or the paste itself.</p>\n<div class=\"tabs\" role=\"tablist\" aria-label=\"Gem stages\">\n<button type=\"button\" role=\"tab\" aria-selected=\"true\" aria-controls=\"gem-lv\">Leveling (author)</button>\n<button type=\"button\" role=\"tab\" aria-selected=\"false\" aria-controls=\"gem-d1\">Early Mapping (75)</button>\n<button type=\"button\" role=\"tab\" aria-selected=\"false\" aria-controls=\"gem-w1\">Week 1</button>\n<button type=\"button\" role=\"tab\" aria-selected=\"false\" aria-controls=\"gem-w2\">Week 2–3</button>\n<button type=\"button\" role=\"tab\" aria-selected=\"false\" aria-controls=\"gem-gt\">God Tier</button>\n</div>\n<div class=\"gem-panel\" id=\"gem-lv\" role=\"tabpanel\"><p class=\"caption\">Author’s Notes in the 12 November paste (this is the campaign plan). ImExile’s older groups are in the comparison under Leveling; they are not the plan for tonight.</p><div class=\"table-wrap\"><table><thead><tr><th>When</th><th>Links</th></tr></thead><tbody>\n<tr><td>Act 1, levels 1–7</td><td>Ground Slam — Ruthless — Chance to Bleed. Shield Charge — Chance to Bleed / Frostblink (leave Frostblink at 1). Shield Charge needs a one-hander + a shield. Decoy Totem. Blood and Sand.</td></tr>\n<tr><td>Act 1, levels 8–11</td><td>Ground Slam — Ruthless — Added Fire Damage. Shield Charge — Faster Attacks — Added Fire Damage (leave Faster Attacks at 1; one-hander + shield set). Intimidating Cry. Blood and Sand, Vitality optional.</td></tr>\n<tr><td>Act 1, levels 12–17</td><td>Sunder — Added Fire Damage — Ruthless. Same move, utility and auras.</td></tr>\n<tr><td>Act 2, level 18+</td><td>Sunder — Close Combat — Melee Physical Damage — Lifetap. Leap Slam — Faster Attacks — Frostblink — Lifetap. Blood Rage / Seismic Cry / Intimidating Cry. Herald of Purity / Herald of Ash / Blood and Sand.</td></tr>\n<tr><td>Act 3, level 24+</td><td>Same main and move. Autoexertion — Battlemage’s Cry — Vulnerability — Blood Rage. Autoexertion — Intimidating Cry — Seismic Cry. Manual Rallying Cry / Infernal Cry (boss wait only). Herald of Purity / Blood and Sand.</td></tr>\n<tr><td>Act 4+, level 38+</td><td>Sunder — Close Combat — Fist of War — Lifetap. Summon Flame Golem. Level Overexertion, then Earthshatter and Pulverise, in the weapon swap.</td></tr>\n<tr><td>Early maps, 5-link</td><td>Sunder — Overexertion — Close Combat — Pulverise — Lifetap. Manual Enduring Cry.</td></tr>\n</tbody></table></div></div>\n<div class=\"gem-panel\" id=\"gem-d1\" role=\"tabpanel\" hidden><p class=\"caption\">New paste, “1 – 75 – Early Mapping” skill set. This is still a Sunder 5-link. (The older five-set Day-1 paste used Earthshatter here; do not follow that for launch night.)</p><div class=\"table-wrap\"><table><thead><tr><th>Slot (as named in the PoB)</th><th>Links</th></tr></thead><tbody><tr><td>Body Armour</td><td>Sunder (lvl 20, 4% quality in the paste) — Lifetap — Overexertion — Close Combat — Pulverise</td></tr><tr><td>Gloves</td><td>Intimidating Cry — Seismic Cry — Infernal Cry — Autoexertion</td></tr><tr><td>Boots</td><td>Summon Flame Golem — Lifetap — Rallying Cry — Enduring Cry</td></tr><tr><td>Helmet</td><td>Frostblink — Faster Attacks — Leap Slam — Lifetap</td></tr><tr><td>Weapon 1</td><td>Battlemage’s Cry — Blood Rage — Vulnerability — Autoexertion</td></tr><tr><td>Body Armour (second group)</td><td>Herald of Purity</td></tr></tbody></table></div></div>\n<div class=\"gem-panel\" id=\"gem-w1\" role=\"tabpanel\" hidden><p class=\"caption\">Week 1 (Lv 96): Echoes of Creation helmet.</p><div class=\"table-wrap\"><table><thead><tr><th>Slot (as named in the PoB)</th><th>Links</th></tr></thead><tbody><tr><td>Weapon 1 (main, 6-link)</td><td>Earthshatter (lvl 20, 20% quality) — Overexertion — Lifetap — Fortify — Melee Physical Damage — Pulverise</td></tr><tr><td>Body Armour</td><td>Infernal Cry — Vulnerability — Intimidating Cry — Herald of Purity — Battlemage’s Cry — Autoexertion (23% quality on the warcries)</td></tr><tr><td>Helmet (Echoes)</td><td>Seismic Cry — Rallying Cry — Enduring Cry — Urgent Orders</td></tr><tr><td>Boots</td><td>Frostblink — Faster Attacks — Berserk — Leap Slam</td></tr><tr><td>Gloves</td><td>Molten Shell (switched off in the PoB) — Cast when Damage Taken — Blood and Sand — Flesh and Stone</td></tr></tbody></table></div></div>\n<div class=\"gem-panel\" id=\"gem-w2\" role=\"tabpanel\" hidden><p class=\"caption\">Week 2 (Lv 98) and Week 3 (Lv 100). Differences are noted.</p><div class=\"table-wrap\"><table><thead><tr><th>Slot (as named in the PoB)</th><th>Links</th></tr></thead><tbody><tr><td>Weapon 1 (main)</td><td>Earthshatter — Overexertion — Lifetap — Fortify (Week 2) or Close Combat (Week 3) — Pulverise — Melee Physical Damage</td></tr><tr><td>Body Armour</td><td>Infernal Cry — Vulnerability — Intimidating Cry — Molten Shell (switched off in the PoB) — Battlemage’s Cry — Autoexertion</td></tr><tr><td>Helmet (Echoes, 90% reservation multiplier)</td><td>Herald of Purity — Flesh and Stone — Enlighten (lvl 4) — Pride</td></tr><tr><td>Gloves</td><td>Seismic Cry — Lifetap — Urgent Orders — Rallying Cry</td></tr><tr><td>Boots</td><td>Week 2: Berserk — Frostblink — Blood and Sand — Leap Slam. Week 3: Faster Attacks — Frostblink — Blood and Sand — Leap Slam</td></tr></tbody></table></div></div>\n<div class=\"gem-panel\" id=\"gem-gt\" role=\"tabpanel\" hidden><p class=\"caption\">God Tier. “Conc Effect for Ubers, Pulverise for mapping” (guide).</p><div class=\"table-wrap\"><table><thead><tr><th>Slot (as named in the PoB)</th><th>Links</th></tr></thead><tbody><tr><td>Weapon 1 (main, 6-link)</td><td>Earthshatter — Lifetap — Melee Physical Damage — Concentrated Effect — Overexertion — Brutality</td></tr><tr><td>Body Armour</td><td>Battlemage’s Cry — Intimidating Cry — Autoexertion — Infernal Cry — Vulnerability — Molten Shell (lvl 3, switched off)</td></tr><tr><td>Helmet (Echoes)</td><td>Herald of Purity — Flesh and Stone — Enlighten — Pride</td></tr><tr><td>Gloves</td><td>Seismic Cry — Lifetap — Urgent Orders — Rallying Cry</td></tr><tr><td>Boots</td><td>Faster Attacks — Frostblink — Leap Slam — Blood and Sand</td></tr></tbody></table></div></div>\n<h3>Where to get each gem (Marauder)</h3>\n<p>Sources and levels are from the Exile Leveling quest and vendor tables (3.29). “Vendor” sources unlock after the quest. Prices are the 3.30 lines quoted under Changes; “not stated” means the notes don’t give one, so check the vendor.</p>\n<div class=\"table-wrap\"><table><thead><tr><th>Gem</th><th>Level</th><th>Colour</th><th>Earliest source</th><th>3.30 vendor price</th></tr></thead><tbody><tr><td>Ground Slam</td><td>1</td><td>red</td><td>Act 1 Enemy at the Gate: quest reward (Tarkleigh); Act 1 Enemy at the Gate: vendor (Nessa)</td><td>Not stated in the notes</td></tr><tr><td>Ruthless</td><td>1</td><td>red</td><td>Act 1 Enemy at the Gate: vendor (Nessa)</td><td>Not stated in the notes</td></tr><tr><td>Chance to Bleed</td><td>1</td><td>red</td><td>Act 1 Mercy Mission: quest reward (Nessa); Act 1 Mercy Mission: vendor (Nessa)</td><td>Not stated in the notes</td></tr><tr><td>Momentum</td><td>1</td><td>green</td><td>Act 1 Mercy Mission: quest reward (Nessa); Act 1 Mercy Mission: vendor (Nessa)</td><td>Not stated in the notes</td></tr><tr><td>Sunder</td><td>12</td><td>red</td><td>Act 1 The Siren's Cadence: quest reward (Nessa); Act 1 The Siren's Cadence: vendor (Nessa)</td><td>Not stated in the notes</td></tr><tr><td>Earthshatter</td><td>12</td><td>red</td><td>Act 1 The Siren's Cadence: quest reward (Nessa); Act 1 The Siren's Cadence: vendor (Nessa)</td><td>Not stated in the notes</td></tr><tr><td>Leap Slam</td><td>10</td><td>red</td><td>Act 1 The Caged Brute: quest reward (Tarkleigh); Act 1 The Caged Brute: vendor (Nessa)</td><td>Not stated in the notes</td></tr><tr><td>Faster Attacks</td><td>8</td><td>green</td><td>Act 1 The Caged Brute: quest reward (Nessa); Act 1 The Caged Brute: vendor (Nessa)</td><td>Not stated in the notes</td></tr><tr><td>Intimidating Cry</td><td>10</td><td>red</td><td>Act 1 The Caged Brute: quest reward (Tarkleigh); Act 1 The Caged Brute: vendor (Nessa)</td><td>Not stated in the notes</td></tr><tr><td>Enduring Cry</td><td>10</td><td>red</td><td>Act 1 The Caged Brute: quest reward (Tarkleigh); Act 1 The Caged Brute: vendor (Nessa)</td><td>Not stated in the notes</td></tr><tr><td>Shield Charge</td><td>4</td><td>red</td><td>Act 1 Breaking Some Eggs: quest reward (Tarkleigh); Act 1 Breaking Some Eggs: vendor (Nessa)</td><td>Not stated in the notes</td></tr><tr><td>Decoy Totem</td><td>4</td><td>red</td><td>Act 1 Breaking Some Eggs: quest reward (Tarkleigh); Act 1 Breaking Some Eggs: vendor (Nessa)</td><td>Not stated in the notes</td></tr><tr><td>Blood and Sand</td><td>4</td><td>red</td><td>Act 1 Breaking Some Eggs: vendor (Nessa)</td><td>Not stated in the notes</td></tr><tr><td>Frostblink</td><td>4</td><td>blue</td><td>Act 1 Breaking Some Eggs: vendor (Nessa)</td><td>Not stated in the notes</td></tr><tr><td>Blood Rage</td><td>16</td><td>green</td><td>Act 2 Intruders in Black: vendor (Yeena)</td><td>Not stated in the notes</td></tr><tr><td>Herald of Ash</td><td>16</td><td>red</td><td>Act 2 Intruders in Black: quest reward (Greust); Act 2 Intruders in Black: vendor (Yeena)</td><td>Not stated in the notes</td></tr><tr><td>Seismic Cry</td><td>16</td><td>red</td><td>Act 2 Intruders in Black: quest reward (Greust); Act 2 Intruders in Black: vendor (Yeena)</td><td>Not stated in the notes</td></tr><tr><td>Herald of Purity</td><td>16</td><td>red</td><td>Act 2 Intruders in Black: vendor (Yeena)</td><td>Not stated in the notes</td></tr><tr><td>Flesh and Stone</td><td>16</td><td>red</td><td>Act 2 Intruders in Black: vendor (Yeena)</td><td>Not stated in the notes</td></tr><tr><td>Molten Shell</td><td>16</td><td>red</td><td>Act 2 Intruders in Black: quest reward (Greust); Act 2 Intruders in Black: vendor (Yeena)</td><td>Not stated in the notes</td></tr><tr><td>Melee Physical Damage</td><td>18</td><td>red</td><td>Act 2 Sharp and Cruel: quest reward (Silk); Act 2 Sharp and Cruel: vendor (Yeena)</td><td>Not stated in the notes</td></tr><tr><td>Close Combat</td><td>18</td><td>green</td><td>Act 2 Sharp and Cruel: quest reward (Silk); Act 2 Sharp and Cruel: vendor (Yeena)</td><td>Not stated in the notes</td></tr><tr><td>Cruelty</td><td>18</td><td>red</td><td>Act 2 Sharp and Cruel: quest reward (Silk); Act 2 Sharp and Cruel: vendor (Yeena)</td><td>Not stated in the notes</td></tr><tr><td>Lifetap</td><td>8</td><td>red</td><td>Act 1 The Caged Brute: quest reward (Nessa); Act 1 The Caged Brute: vendor (Nessa)</td><td>Not stated in the notes</td></tr><tr><td>Rallying Cry</td><td>24</td><td>red</td><td>Act 3 A Fixture of Fate: vendor (Siosa)</td><td>Not stated in the notes</td></tr><tr><td>Infernal Cry</td><td>24</td><td>red</td><td>Act 3 Lost in Love: quest reward (Maramoa); Act 3 A Fixture of Fate: vendor (Siosa)</td><td>Not stated in the notes</td></tr><tr><td>Battlemage’s Cry</td><td>24</td><td>red</td><td>Act 3 A Fixture of Fate: vendor (Siosa)</td><td>Not stated in the notes</td></tr><tr><td>Autoexertion</td><td>24</td><td>red</td><td>Act 3 A Fixture of Fate: vendor (Siosa)</td><td>Not stated in the notes</td></tr><tr><td>Vulnerability</td><td>24</td><td>red</td><td>Act 3 Lost in Love: quest reward (Maramoa); Act 3 A Fixture of Fate: vendor (Siosa)</td><td>Not stated in the notes</td></tr><tr><td>Pride</td><td>24</td><td>red</td><td>Act 3 Lost in Love: quest reward (Maramoa); Act 3 A Fixture of Fate: vendor (Siosa)</td><td>Not stated in the notes</td></tr><tr><td>Fortify</td><td>31</td><td>red</td><td>Act 3 A Fixture of Fate: quest reward (Siosa); Act 3 A Fixture of Fate: vendor (Siosa)</td><td>Orb of Alteration (3.30)</td></tr><tr><td>Pulverise</td><td>31</td><td>red</td><td>Act 3 A Fixture of Fate: quest reward (Siosa); Act 3 A Fixture of Fate: vendor (Siosa)</td><td>Orb of Alteration (3.30)</td></tr><tr><td>Urgent Orders</td><td>31</td><td>red</td><td>Act 3 A Fixture of Fate: quest reward (Siosa); Act 3 A Fixture of Fate: vendor (Siosa)</td><td>Orb of Alteration (3.30)</td></tr><tr><td>Concentrated Effect</td><td>18</td><td>blue</td><td>Act 3 A Fixture of Fate: vendor (Siosa)</td><td>Not stated in the notes</td></tr><tr><td>Berserk</td><td>34</td><td>red</td><td>Act 4 Breaking the Seal: quest reward (Oyun); Act 4 Breaking the Seal: vendor (Petarus and Vanja)</td><td>Orb of Alchemy (3.30)</td></tr><tr><td>Overexertion</td><td>38</td><td>red</td><td>Act 4 The Eternal Nightmare: quest reward (Dialla); Act 4 The Eternal Nightmare: vendor (Petarus and Vanja)</td><td>Not stated in the notes</td></tr><tr><td>Brutality</td><td>38</td><td>red</td><td>Act 4 The Eternal Nightmare: quest reward (Dialla); Act 4 The Eternal Nightmare: vendor (Petarus and Vanja)</td><td>Not stated in the notes</td></tr><tr><td>Fist of War</td><td>38</td><td>red</td><td>Act 4 The Eternal Nightmare: quest reward (Dialla); Act 4 The Eternal Nightmare: vendor (Petarus and Vanja)</td><td>Not stated in the notes</td></tr><tr><td>Cast when Damage Taken</td><td>38</td><td>red</td><td>Act 4 The Eternal Nightmare: vendor (Petarus and Vanja)</td><td>Not stated in the notes</td></tr><tr><td>Enlighten</td><td>1</td><td>blue</td><td>Not on any campaign vendor or quest list in the Exile Leveling tables (it’s a drop). Used from Week 2 in the PoB.</td><td>Not stated in the notes</td></tr><tr><td>Summon Flame Golem</td><td>34</td><td>red</td><td>Act 4 Breaking the Seal: quest reward (Oyun); Act 4 Breaking the Seal: vendor (Petarus and Vanja)</td><td>Orb of Alchemy (3.30)</td></tr></tbody></table></div>"
+    },
+    {
+      "id": "gear",
+      "title": "Endgame uniques, flasks, jewels",
+      "html": "\n<div class=\"callout warn\"><p class=\"lead\">Echoes of Creation can kill you</p><p>Echoes makes you take physical damage on every Earthshatter attack. In the PoB: “When you Attack, take 20% of Life as Physical Damage for each Warcry Exerting the Attack” and “Skills deal 15% more Damage for each Warcry Exerting them.” ImExile’s PoB notes: “Do not use helmet until you have the full setup otherwise you will kill your character with self damage. Need timeless jewel + &gt;7% PDR on chest + implicit + Divine Shield keystone and general good gear/armour to reduce the self damage.” Maxroll: “You need sufficient Armour and Physical Damage Reduction to properly use this item, otherwise your character might kill itself.” Put it on only when the whole setup is there.</p></div>\n<p><span class=\"tag-329\">3.29</span> The guide has no gear list of its own; this is read from the PoB. “First in” is the earliest set that has it.</p>\n<div class=\"table-wrap\"><table><thead><tr><th>Item</th><th>First in</th><th>What the PoB shows</th></tr></thead><tbody><tr><td>Echoes of Creation (Royal Burgonet)</td><td>Week 1</td><td>Socketed Warcry Skills have +1 Cooldown Use; skills deal 15% more Damage for each Warcry Exerting them; self-hit 19% of Life (Week 1) or 20%. From Week 2 also a 90% Cost and Reservation Multiplier on socketed gems.</td></tr><tr><td>Mageblood (Heavy Belt)</td><td>Week 2</td><td>Leftmost 4 Magic Utility Flasks constantly apply. Guide: “Mageblood + ~200 div” as the end budget.</td></tr><tr><td>Ashes of the Stars (Onyx Amulet)</td><td>Week 2</td><td>+1 to Level of all Skill Gems; +30% to Quality of all Skill Gems; +19 to all Attributes.</td></tr><tr><td>Death Rush (Amethyst Ring)</td><td>Week 1</td><td>Recover 4% of Life on Kill and Gain Adrenaline for 3 seconds on Kill, with +23% chaos resistance. Week 3 onward: +1 Maximum Endurance Charges and Recover 5% instead.</td></tr><tr><td>Progenesis (Amethyst Flask)</td><td>Week 3</td><td>When Hit during effect, 25% of Life loss from Damage taken occurs over 4 seconds instead.</td></tr><tr><td>The Writhing Jar (Hallowed Hybrid Flask)</td><td>God Tier</td><td>Instant Recovery; 2 Enemy Writhing Worms escape the Flask when used.</td></tr><tr><td>Forbidden Flame + Forbidden Flesh, Glorious Vanity, Stormshroud, Impossible Escape</td><td>Week 1</td><td>See the Tree section.</td></tr><tr><td>Watcher’s Eye, The Light of Meaning</td><td>Week 2</td><td>See the Tree section.</td></tr></tbody></table></div>\n<p>Glorious Vanity: Maxroll’s Scion version uses it as “Doryani” for the Corrupted Soul keystone and says the seed “needs to say Doryani.” Which seeds are good and affordable in 3.30 isn’t researched here.</p>\n<h3>Rare gear by set</h3>\n<div class=\"table-wrap\"><table><thead><tr><th>Slot</th><th>Day 1</th><th>Week 1</th><th>Week 2–3 and God Tier</th></tr></thead><tbody><tr><td>Weapon</td><td>Karui Chopper: 22–50 physical, 13–213 lightning, 16% attack speed</td><td>Vaal Axe: 56% physical, 47–81 added physical, 20% attack speed, 25% Maim</td><td>Same axe in Week 2. Week 3: 270% physical, 39–81 added, 24% attack speed. God Tier: 316% physical, 43–90 added, 30% attack speed, culling against Bleeding enemies</td></tr><tr><td>Body armour</td><td>Lordly Plate with no life mods, +19% chaos</td><td>Royal Plate (Eater): +1% maximum resistances, +454 armour, 140% armour, 8% additional Physical Damage Reduction</td><td>Week 2: same. Week 3: +2% maximum resistances, +472 armour, 11% Fortify chance. God Tier: 10% Fortify chance, +536 armour, 150% armour</td></tr><tr><td>Gloves</td><td>Steelscale Gauntlets with added physical and fire</td><td>Leviathan Gauntlets (Eater): 33% chance to ignore Physical Damage Reduction, 93% armour, +126 life</td><td>Leviathan Gauntlets: 25% chance to Impale, 15% attack speed, 98% armour, +87 life</td></tr><tr><td>Boots</td><td>Hydrascale Boots, 30% movement speed</td><td>Leviathan Greaves (Eater): 4% physical as extra chaos, 5% damage per Endurance Charge, +113 life</td><td>Leviathan Greaves: 5% action speed, 5% physical as extra chaos, +88 life. God Tier: 11% increased Rallying Cry buff effect</td></tr><tr><td>Belt</td><td>Rustic Sash: 20% global physical damage</td><td>Stygian Vise: +142 life, +58 intelligence, +32% chaos</td><td>Mageblood</td></tr><tr><td>Amulet</td><td>Turquoise: added physical, life regeneration</td><td>Turquoise: +123 life, resists</td><td>Ashes of the Stars</td></tr><tr><td>Rings</td><td>Two-Stone; Amethyst with +19% chaos</td><td>Death Rush; Amethyst rare with +66 life, +29% chaos</td><td>Death Rush; Amethyst rare. God Tier: +40% chaos and 1–34 added lightning</td></tr><tr><td>Helmet</td><td>Lacquered Helmet, +120 life</td><td>Echoes of Creation</td><td>Echoes of Creation</td></tr><tr><td>Weapon swap</td><td>Cedar Tower Shield with +1 to Level of Socketed Melee Gems</td><td>Same</td><td>Same</td></tr></tbody></table></div>\n<h3>Flasks</h3>\n<p>Day 1: Divine Life “Alleviation” (immunity to bleeding and corrupted blood), Granite “Hare”, Silver “Abalone” (armour), Quicksilver “Hare”, and an Enduring Divine Mana “Convection”. Week 1: Seething Divine Life “Alleviation”, Ruby “Craft”, Granite “Kakapo” (curse effect), Sapphire “Tortoise” (armour), Topaz “Lynx”. Weeks 2–3 and God Tier: with Mageblood the four utility flasks are a Granite or Basalt “Tenaciousness” (stun avoidance), Sapphire “Bog Moss” (shock avoidance), Topaz “Owl” (curse effect) and Ruby “Armadillo” (armour), all with 25% increased effect. The life flask is Progenesis (Week 3) or The Writhing Jar (God Tier).</p>\n<ul class=\"checklist\" data-group=\"uniques\">\n<li><label><input type=\"checkbox\" id=\"u-ax\"><span>A good two-handed axe (Karui Chopper or Vaal Axe base)</span></label></li>\n<li><label><input type=\"checkbox\" id=\"u-res\"><span>Resists capped at 75% and chaos resistance well above 0 for the Echoes self-hit</span></label></li>\n<li><label><input type=\"checkbox\" id=\"u-eater\"><span>Eater of Worlds gloves, boots and a no-life-mod chest with 8% additional physical damage reduction</span></label></li>\n<li><label><input type=\"checkbox\" id=\"u-gv\"><span>Glorious Vanity (Doryani) and Divine Shield allocated before Echoes</span></label></li>\n<li><label><input type=\"checkbox\" id=\"u-echo\"><span>Echoes of Creation (only after the full setup)</span></label></li>\n<li><label><input type=\"checkbox\" id=\"u-mb\"><span>Mageblood</span></label></li>\n<li><label><input type=\"checkbox\" id=\"u-ashes\"><span>Ashes of the Stars</span></label></li>\n</ul>"
+    },
+    {
+      "id": "endgame",
+      "title": "Endgame, Ubers and farming",
+      "html": "\n<h3>What the sources say about bossing</h3>\n<ul>\n<li><span class=\"tag-329\">3.29</span> Guide: Ubers, Wave 15 Simulacrum, juiced T16s and Nightmare Maps; “Facetanks Uber Shaper beam with regen”; farmed Uber Sirus and Uber Uber Elder; “Eater is particularly nasty”; “Ubers can absolutely still kill you.”</li>\n<li>ImExile’s Mobalytics page links a video, “Eater and exarch run in sub 5 hours from level 1 (3.27)” (<a href=\"https://youtu.be/ySYb3_uen5k\" target=\"_blank\" rel=\"noopener\">YouTube</a>).</li>\n<li>Counter-evidence (from my earlier notes): alkaizer’s 3.28 guide says it “doesn’t scale that well into Uber content” and “gets outscaled with heavy investment.”</li>\n<li>Maxroll’s Earthshatter guide (updated 11 November 2026) is for a Scion Facebreaker Luminary with a mercenary, and says it can “instantly phase Pinnacle bosses.” That’s a different build, so it says nothing about Berserker.</li>\n</ul>\n<h3>Farming (the guide’s strategy)</h3>\n<p><span class=\"tag-329\">3.29</span> The author’s pros list: “Can farm Nightmare Map boss fragments surprisingly early. I started around day 3 and was making 20+ div/hour, which got me a week 1 mageblood for 240 divines.” His video (<a href=\"https://youtu.be/1gB0NgakUOs\" target=\"_blank\" rel=\"noopener\">YouTube</a>) has this summary, which I couldn’t audit beyond the text:</p>\n<blockquote class=\"quote\">TL;DW - Dextral/Sinistral/Interference/2x Sac frag. Any nm map (mods don't matter). Run Ziggurat or Abomination depending on fragment prices. I usually do Ziggurat. Boss rush. Quant nodes on atlas. Get devour/blazing frags and sell.<cite>Library_IT_guy, r/PathOfExileBuilds, 26 Aug 2026 (updated 31 Aug 2026)</cite></blockquote>\n<p><span class=\"tag-330\">3.30</span> <strong>This farm is probably broken or changed.</strong> Quoted from the notes:</p>\n<blockquote class=\"quote\">As a result of Atziri's relocation, Sacrifice and Mortal Fragments have been removed. Existing Mortal Fragments will be converted to Royal Visages upon logging in, while Sacrifice Fragments will remain but have no functionality.<cite>Official 3.30.0 notes</cite></blockquote>\n<blockquote class=\"quote\">Shaper, Elder and Conqueror Fragments no longer grant increased Item Quantity to Maps, and will no longer be consumed when used along with a Map.<cite>Official 3.30.0 notes</cite></blockquote>\n<blockquote class=\"quote\">Item Rarity values on Nightmare and Originator-influenced Map modifiers that specifically augment Item Rarity have been lowered by approximately 40-50%.<cite>Official 3.30.0 notes</cite></blockquote>\n<blockquote class=\"quote\">Replaced Item Quantity on Map Modifiers with Atlas Drops at the same values. This change affects pre-existing items.<cite>Official 3.30.0 notes</cite></blockquote>\n<p>The “2x Sac frag” and “Quant nodes” pieces of the summary don’t work as written. Treat the 20–40 div per hour claim and the Week-1 Mageblood plan as <strong>unverified for 3.30</strong>.</p>\n<h3>3.30 Atlas basics (official notes)</h3>\n<p>Scarabs are gone. Threads replace them: use them at the Map Device to add a league mechanic, up to eight, with rising chances of strong transformative effects. Thread types: Abyss, Bestiary, Betrayal, Blight, Expedition, Incursion, Legion, Ritual, and Ultimatum, plus Frayed Thread. Shaped Regions grant free Threads, so use those first. The Atlas tree is rebuilt (start at the centre, 150 points). With limited time, pick one mechanic you enjoy, path to it from the centre, and take the generic map, pack and currency wheels on the way. The guide gives no 3.30 Atlas advice.</p>\n<h3>Map mods to avoid (Maxroll, for the same skill)</h3>\n<p>Maxroll’s Earthshatter FAQ says to paste this into the stash search to highlight the maps you can run, and otherwise to avoid: Players have (20-40)% less Cooldown Recovery Rate; Players have 60% less Recovery Rate of Life and Energy Shield; Buffs on Players expire (30-100)% faster; Players have (20-40)% reduced Chance to Block; Players have (20-30)% less Armour; Monsters cannot be Leeched from.</p>\n<div class=\"copy-row\"><span>Maxroll (copied; not tested)</span><code>!te of|rate$|ur$|^buffs|from$</code><button class=\"btn\" type=\"button\" data-copy=\"!te of|rate$|ur$|^buffs|from$\">Copy</button></div>\n<p class=\"note\">The Reddit guide gives no map regex. Map mod wording could change in 3.30, so test the string on your first map stack.</p>\n<h3>Covens and Fates</h3>\n<p>Do the rites in each area, pick a Fate (each one raises both rewards and difficulty), and empower the boss before you kill it. Viscera from empowered bosses go on your Wickerman. Per the official FAQ (9 November 2026), you have to choose at the last encounter before you’re shown a new set of Fates. No source I read says which Fates suit a slam build.</p>"
+    },
+    {
+      "id": "respec",
+      "title": "Same-character respec path (Juggernaut or Chieftain)",
+      "html": "\n<p><span class=\"tag-329\">3.29</span> The guide’s own answer to the ceiling is to “save currency toward transitioning into something with more endgame scaling like a Strength Stacker Juggernaut or a Chieftain build.” Both are Marauder ascendancies, so in principle you stay on the same character: change ascendancy at the Labyrinth, respec the tree and rebuy gear. Don’t treat this as a plan yet; here’s what is and isn’t known.</p>\n<ul>\n<li><strong>Cost of removing Berserker:</strong> Maxroll’s Ascendant → Luminary instructions say a full ascendancy respec costs “5 Per Ascendancy Node” in respec points or Orbs of Regret. Eight nodes is <strong>40 points</strong>. That’s Maxroll’s case; the Reddit author doesn’t describe the mechanics. Check in game before relying on it.</li>\n<li><strong>No target build is documented here.</strong> The post links no PoB for a Strength-stacker Juggernaut or a Chieftain. Mobalytics lists “Brutus Of Divine Judgment Jugg - Str/Accuracy Stacker,” updated 10 November 2026, in its sidebar; I saw only the title and haven’t read or audited it.</li>\n<li><strong>Chieftain:</strong> <span class=\"tag-330\">3.30</span> Tasalio’s fire-to-other-resistance conversion is now 25% (was 50%), and the minor nodes toward Tasalio and Valako give +10% fire resistance (was 15%). Check any Chieftain plan against that. No Juggernaut line exists in the notes.</li>\n<li>Most of your investment wouldn’t carry: Earthshatter, Echoes and the warcry setup are Berserker-specific. Mageblood itself would.</li>\n</ul>"
+    },
+    {
+      "id": "launchday",
+      "title": "Check on launch day",
+      "html": "\n<p>Updated 13 November 2026, about 9 a.m. America/Toronto. Run through this before your first session. Ticks are saved in this browser only.</p>\n<p><button class=\"btn btn-ghost\" type=\"button\" id=\"reset-progress\">Clear this build’s checked steps</button></p>\n<ul class=\"checklist\" data-group=\"launch\"><li><label><input type=\"checkbox\" id=\"l1\"><span>Fates and Grim Fates list: read the full pool (pathofexile.com/covens, poewiki, poedb). Look for any armour, physical reduction, leech, stun or warcry-cooldown penalty, ailment or extra boss life. That is the main thing that could turn the audit red.</span></label></li><li><label><input type=\"checkbox\" id=\"l2\"><span>Reddit guide: the <a href=\"https://www.reddit.com/r/PathOfExileBuilds/comments/1vyxryl/329_earthshatter_berserker_new_player_friendly/\" target=\"_blank\" rel=\"noopener\">post</a> is still titled [3.29] and still links the old paste. The updated PoB with leveling trees is <a href=\"https://pobb.in/-qaBw-u7dKYl\" target=\"_blank\" rel=\"noopener\">https://pobb.in/-qaBw-u7dKYl</a> — use that. Check comments in case he posts again after launch.</span></label></li><li><label><input type=\"checkbox\" id=\"l3\"><span>A 3.30 PoB: once Path of Building Community ships 3.30 data, re-import the 12 November paste. Check that the large cluster at socket 55190 still allocates what the sets expect (the Templar/Marauder alignment fix) and compare stats.</span></label></li><li><label><input type=\"checkbox\" id=\"l4\"><span>Launch hour: Friday 13 November 2026, 2:00 PM ET (11:00 AM PT), per the official X post. Check pathofexile.com/covens for delays.</span></label></li><li><label><input type=\"checkbox\" id=\"l5\"><span>Gem prices: at Petarus and Vanja in Act 4, check what level-38 gems (Overexertion, Fist of War, Brutality, Cast when Damage Taken) cost. The notes only state prices for level 28–37.</span></label></li><li><label><input type=\"checkbox\" id=\"l6\"><span>Farming: don’t plan on the guide’s Nightmare-map fragment farm until someone confirms it still works. See Endgame.</span></label></li><li><label><input type=\"checkbox\" id=\"l7\"><span>Create a Marauder. Paste the vendor string. Ground Slam and Ruthless from Enemy at the Gate. Sunder at level 12. Follow the author’s gem checklist in Leveling (Sunder stays the main skill into early maps).</span></label></li><li><label><input type=\"checkbox\" id=\"l8\"><span>Bandit: this page helps Alira. Labs: Normal in Act 4, Cruel in Act 7, Merciless in Act 10. Berserker nodes: Crave the Slaughter first.</span></label></li><li><label><input type=\"checkbox\" id=\"l9\"><span>After Kitava: swap to Earthshatter, get it to 20% quality, recap resists for −60%, get an Enduring mana flask, and save a map regex.</span></label></li><li><label><input type=\"checkbox\" id=\"l10\"><span>Don’t wear Echoes of Creation until you have the Doryani jewel, Divine Shield, a chest with 8% additional physical damage reduction, and good armour and chaos resistance.</span></label></li></ul>"
+    },
+    {
+      "id": "gaps",
+      "title": "Gaps: what this page can’t tell you",
+      "html": "\n<ul>\n<li><strong>The new paste is still titled [3.29].</strong> Library_IT_guy’s updated PoB (<a href=\"https://pobb.in/-qaBw-u7dKYl\" target=\"_blank\" rel=\"noopener\">pobb.in/-qaBw-u7dKYl</a>, about 12 Nov 2026) has campaign leveling trees and a gem checklist, but the paste title is still “[3.29]” and the Reddit thread still links the older five-set paste. No separate [3.30] Reddit write-up was found on the morning of 13 November.</li>\n<li><strong>The new Notes are a compact gem checklist, not a zone-by-zone route.</strong> Zone order and quest hand-ins on this page still come from Exile Leveling. Follow the author’s checklist when a card disagrees on gems.</li>\n<li><strong>When exactly to swap to Earthshatter after early maps.</strong> The Notes stop at the early 5-link (still Sunder). The first loadout with Earthshatter as the main skill is “3 – 94 – Echoes of Creation”; the level-93 Red Maps loadout is still Sunder. The Notes never say the sentence “switch at Echoes.” ImExile and the older Day-1 paste switched at the start of maps — that is not tonight’s plan.</li>\n<li><strong>LEVELING trees are not labelled by act.</strong> The checkpoint-to-tree mapping on the viewer is inferred from node counts (LEVELING 3 ≈ Normal Lab, LEVELING 5 ≈ after Cruel). It may be a little early or late for your exact level.</li>\n<li><strong>Guide numbers and the older PoB stats disagree</strong> (123M vs 31.2M; 64K vs 53.6K EHP). The new paste’s min-max loadout displays about 63.6M combined DPS and 66.1K EHP on pobb.in.</li>\n<li><strong>The author’s large cluster is unfinished</strong> in the 31 Aug Reddit update: he “ran out of time” on Large Cluster configurations and Impale Mastery options.</li>\n<li><strong>The farming strategy can’t be audited</strong> (video) and probably no longer works as described (Sacrifice fragments and map quantity changes).</li>\n<li><strong>Prices</strong> for any stage; level-38 gem prices; whether the Amethyst Ring change touches Death Rush.</li>\n<li><strong>Full Fates and Grim Fates pool</strong> isn’t public as of the 13 Nov morning check.</li>\n<li><strong>Doryani seeds</strong> and where to buy them in 3.30.</li>\n<li><strong>Cluster alignment fix</strong> may change which nodes your Large socket reaches.</li>\n<li><strong>Bandit:</strong> the new paste’s build tag is still bandit “Eramir”; the pobb.in header shows “Kill All.” ImExile still says help Alira early. Switching mechanics are unverified.</li>\n<li><strong>Crafting guides</strong> mentioned in the post aren’t in the new PoB Notes either; the axe crafting video was “coming soon.”</li>\n<li><strong>Respec target</strong> (Juggernaut or Chieftain) has no build linked here.</li>\n<li><strong>Lab order and timing</strong> aren’t given by the guide.</li>\n</ul>\n"
+    },
+    {
+      "id": "sources",
+      "title": "Sources",
+      "html": "<div class=\"sources\"><a class=\"source-card\" href=\"https://pobb.in/-qaBw-u7dKYl\" target=\"_blank\" rel=\"noopener\"><strong>Library_IT_guy — updated PoB (campaign leveling trees)</strong><span>pobb.in/-qaBw-u7dKYl · posted about 12 Nov 2026 · paste titled [3.29] · 7 endgame loadouts + LEVELING 1–6</span></a><a class=\"source-card\" href=\"https://www.reddit.com/r/PathOfExileBuilds/comments/1vyxryl/329_earthshatter_berserker_new_player_friendly/\" target=\"_blank\" rel=\"noopener\"><strong>Library_IT_guy — Earthshatter Berserker, League Start to Ubers</strong><span>Reddit · 3.29 · updated 31 Aug 2026</span></a><a class=\"source-card\" href=\"https://pobb.in/teCPY7qKHCed\" target=\"_blank\" rel=\"noopener\"><strong>Older Reddit PoB (5 sets, 31 Aug)</strong><span>pobb.in/teCPY7qKHCed · still linked from the Reddit thread</span></a><a class=\"source-card\" href=\"https://mobalytics.gg/poe/builds/imexile-earthshatter-berserker-slams\" target=\"_blank\" rel=\"noopener\"><strong>imexile — Earthshatter Berserker Slams</strong><span>Mobalytics · 3.29 text, 3.28 tag · updated 24 Jul 2026</span></a><a class=\"source-card\" href=\"https://pobb.in/EYzf3BsJemAt\" target=\"_blank\" rel=\"noopener\"><strong>imexile PoB (leveling tabs, notes)</strong><span>pobb.in · tree 3.28</span></a><a class=\"source-card\" href=\"https://maxroll.gg/poe/build-guides/facebreaker-luminary-league-starter\" target=\"_blank\" rel=\"noopener\"><strong>Maxroll — Facebreaker Luminary League Starter</strong><span>Earthshatter slam, Scion · updated 11 Nov 2026</span></a><a class=\"source-card\" href=\"https://www.pathofexile.com/forum/view-thread/4013680\" target=\"_blank\" rel=\"noopener\"><strong>Official 3.30.0 patch notes</strong><span>pathofexile.com · 10 Nov 2026</span></a><a class=\"source-card\" href=\"https://www.pathofexile.com/forum/view-thread/4013898\" target=\"_blank\" rel=\"noopener\"><strong>New and Changed Gems in 3.30</strong><span>pathofexile.com · 10 Nov 2026</span></a><a class=\"source-card\" href=\"https://www.pathofexile.com/forum/view-thread/4013527\" target=\"_blank\" rel=\"noopener\"><strong>Covens of Umbra FAQ</strong><span>pathofexile.com · 9 Nov 2026</span></a><a class=\"source-card\" href=\"https://github.com/HeartofPhos/exile-leveling\" target=\"_blank\" rel=\"noopener\"><strong>Exile Leveling route + gem tables (3.29)</strong><span>GitHub</span></a><a class=\"source-card\" href=\"https://poe.re/vendor\" target=\"_blank\" rel=\"noopener\"><strong>poe.re vendor regex</strong><span>OutputString.ts</span></a><a class=\"source-card\" href=\"https://poe.ninja/poe1/builds/allflame\" target=\"_blank\" rel=\"noopener\"><strong>poe.ninja Allflame builds</strong><span>3.29 snapshot, 10 Nov 2026</span></a><a class=\"source-card\" href=\"https://mobalytics.gg/poe/builds/alkaizer-earthshatter-berserker-live\" target=\"_blank\" rel=\"noopener\"><strong>alkaizer — Earthshatter Berserker</strong><span>Mobalytics · 3.28 · counter-evidence, from earlier notes</span></a><a class=\"source-card\" href=\"https://x.com/Tytykiller_/status/2120307205190869499\" target=\"_blank\" rel=\"noopener\"><strong>Tytykiller — updated 3.30 tier list</strong><span>X · 10 Nov 2026 · “Zerker slams” #1</span></a><a class=\"source-card\" href=\"https://pobb.in/3w71EwxJJwbR\" target=\"_blank\" rel=\"noopener\"><strong>bananananna — Sunder Berserker PoB</strong><span>pobb.in · updated 10 Nov 2026 · leveling cross-check</span></a><a class=\"source-card\" href=\"https://docs.google.com/spreadsheets/d/1ClUgptA1BTg-yvMnYq9yhm3afzxq7I348JeOFuFilcE/\" target=\"_blank\" rel=\"noopener\"><strong>bananananna — 3.30 Sunder Berserker cheat sheet</strong><span>Google Sheets · 10 Nov 2026</span></a><a class=\"source-card\" href=\"https://maxroll.gg/poe/pob/lx126g0g\" target=\"_blank\" rel=\"noopener\"><strong>Dale and Dale — level-40 Berserker PoB (3.30 video)</strong><span>Maxroll PoB · 12 Nov 2026</span></a><a class=\"source-card\" href=\"https://maxroll.gg/poe/build-guides/earthshatter-slayer-league-starter\" target=\"_blank\" rel=\"noopener\"><strong>Maxroll — Earthshatter Slayer League Starter</strong><span>Maxroll · updated 17 Sep 2026</span></a><a class=\"source-card\" href=\"https://www.pathofexile.com/forum/view-forum/patch-notes\" target=\"_blank\" rel=\"noopener\"><strong>Patch Notes forum list (hotfix check)</strong><span>pathofexile.com · 13 Nov 2026, about 9 a.m. · still ends at 3.30.0</span></a></div>"
+    }
+  ]
+}
