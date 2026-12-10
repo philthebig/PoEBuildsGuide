@@ -80,6 +80,8 @@ function syncActsFromBoxes() {
   saveActs(acts);
 }
 
+let onActsRendered = null;
+
 function renderActs() {
   const acts = loadActs();
   for (let n = 1; n <= ACT_COUNT(); n++) {
@@ -103,6 +105,7 @@ function renderActs() {
       saveState(state);
     }
   }
+  if (onActsRendered) onActsRendered();
 }
 
 function gotoAct(n, scroll) {
@@ -133,6 +136,12 @@ function actFromHash() {
   return null;
 }
 
+function scrollToHashTarget() {
+  const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+  // Wait for the act blocks to open/close so the target's position is final.
+  if (target) setTimeout(() => target.scrollIntoView({ behavior: "smooth", block: "start" }), 80);
+}
+
 function initActs() {
   const hashed = actFromHash();
   if (hashed) {
@@ -141,10 +150,7 @@ function initActs() {
     saveActs(acts);
   }
   renderActs();
-  if (hashed && location.hash.length > 1) {
-    const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
-    if (target) setTimeout(() => target.scrollIntoView({ block: "start" }), 0);
-  }
+  if (hashed && location.hash.length > 1) scrollToHashTarget();
   $$("[data-goto-act]").forEach((btn) => {
     btn.addEventListener("click", () => {
       const n = Number(btn.getAttribute("data-goto-act"));
@@ -155,7 +161,11 @@ function initActs() {
   });
   window.addEventListener("hashchange", () => {
     const n = actFromHash();
-    if (n) gotoAct(n, true);
+    if (!n) return;
+    // A link to something inside an act (a checkpoint, the trial sheet) opens that act and lands on the thing itself.
+    const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (target && !target.classList.contains("act-block")) { gotoAct(n, false); scrollToHashTarget(); }
+    else gotoAct(n, true);
   });
 }
 
@@ -289,8 +299,131 @@ function initSwitcher() {
   });
 }
 
+// ---------- play mode: "you are here" bar, bigger text, keep screen on
+const PLAY_KEY = "play-mode";
+function loadPlay() {
+  try { return JSON.parse(localStorage.getItem(PLAY_KEY) || "{}"); } catch { return {}; }
+}
+function savePlay(p) {
+  try { localStorage.setItem(PLAY_KEY, JSON.stringify(p)); } catch {}
+}
+
+function initTextSize() {
+  const apply = (on) => {
+    document.documentElement.classList.toggle("big-text", on);
+    $$("[data-text-toggle]").forEach((b) => b.setAttribute("aria-pressed", String(on)));
+  };
+  apply(Boolean(loadPlay().bigText));
+  $$("[data-text-toggle]").forEach((btn) => btn.addEventListener("click", () => {
+    const p = loadPlay();
+    p.bigText = !p.bigText;
+    savePlay(p);
+    apply(p.bigText);
+  }));
+}
+
+function initWakeLock() {
+  const btns = $$("[data-wake]");
+  if (!btns.length || !("wakeLock" in navigator)) return;
+  let lock = null;
+  let wanted = false;
+  const show = () => btns.forEach((b) => {
+    b.hidden = false;
+    b.setAttribute("aria-pressed", String(Boolean(lock)));
+    b.textContent = lock ? "Screen stays on ✓" : "Keep screen on";
+  });
+  const acquire = async () => {
+    try {
+      lock = await navigator.wakeLock.request("screen");
+      lock.addEventListener("release", () => { lock = null; show(); });
+    } catch { lock = null; }
+    show();
+  };
+  btns.forEach((b) => b.addEventListener("click", async () => {
+    if (lock) { wanted = false; await lock.release(); lock = null; show(); }
+    else { wanted = true; await acquire(); }
+  }));
+  // The browser drops the lock when the tab is hidden; take it back when you return.
+  document.addEventListener("visibilitychange", () => {
+    if (wanted && !lock && document.visibilityState === "visible") acquire();
+  });
+  show();
+}
+
+function initNowBar() {
+  const blocks = $$(".act-block");
+  if (!blocks.length) return;
+  const bar = document.createElement("aside");
+  bar.className = "now-bar";
+  bar.setAttribute("aria-label", "You are here");
+  document.body.appendChild(bar);
+  document.body.classList.add("has-now-bar");
+
+  const labelOf = (block) => block.dataset.label || `Act ${block.dataset.act}`;
+  const render = () => {
+    const collapsed = Boolean(loadPlay().barCollapsed);
+    bar.classList.toggle("collapsed", collapsed);
+    const cur = $(".act-block.is-current") || blocks[0];
+    const n = Number(cur.dataset.act);
+    const steps = $$(".route input[type=checkbox]", cur);
+    const next = steps.find((el) => !el.checked && !el.hasAttribute("data-optional")) || steps.find((el) => !el.checked);
+    const done = steps.filter((el) => el.checked).length;
+    const skills = [...new Set($$(".link-card", cur).map((c) => {
+      // PoE 2 cards mark skills with .sk-main (nodes/supports are skipped); PoE 1 cards list the main gem first.
+      const main = c.querySelector(".sk-main .name") || (c.querySelector(".sk") ? null : c.querySelector(".socks li .name"));
+      return main ? main.textContent.replace(/\s*NEW\s*$/, "").trim() : "";
+    }).filter(Boolean))].slice(0, 5);
+    const nextBlock = blocks.find((b) => Number(b.dataset.act) === n + 1);
+    if (collapsed) {
+      bar.innerHTML = `<button class="btn now-show" type="button" data-now="show">▲ ${labelOf(cur)} · next step</button>`;
+      return;
+    }
+    const stepHtml = next
+      ? `<span class="now-step">${next.closest("label").querySelector(".t, span:last-child").innerHTML}</span>`
+      : `<span class="now-step now-clear">All steps in ${labelOf(cur)} are ticked.${nextBlock ? ` Move on to ${labelOf(nextBlock)}.` : " That’s the end of the route."}</span>`;
+    bar.innerHTML = `
+      <div class="now-head"><span class="now-where">${labelOf(cur)}</span><span class="now-count">${done}/${steps.length}</span>${skills.length ? `<span class="now-skills">${skills.map((s) => `<span>${s}</span>`).join("")}</span>` : ""}</div>
+      <div class="now-body">${stepHtml}</div>
+      <div class="now-actions">
+        ${next ? `<button class="btn btn-gold" type="button" data-now="done">✓ Done</button><button class="btn" type="button" data-now="show-step">Show</button>` : nextBlock ? `<button class="btn btn-gold" type="button" data-now="next-act">${labelOf(nextBlock)} →</button>` : ""}
+        <button class="btn now-hide" type="button" data-now="hide" aria-label="Minimise this bar">▼</button>
+      </div>`;
+    bar.dataset.next = next ? next.id : "";
+  };
+
+  bar.addEventListener("click", (ev) => {
+    const btn = ev.target.closest("[data-now]");
+    if (!btn) return;
+    const what = btn.getAttribute("data-now");
+    if (what === "hide" || what === "show") {
+      const p = loadPlay();
+      p.barCollapsed = what === "hide";
+      savePlay(p);
+      render();
+    } else if (what === "done") {
+      const box = document.getElementById(bar.dataset.next);
+      if (box) box.click(); // fires the normal change handler, so progress saves as usual
+    } else if (what === "show-step") {
+      const box = document.getElementById(bar.dataset.next);
+      const block = box && box.closest(".act-block");
+      if (block) block.open = true;
+      box?.closest("li")?.scrollIntoView({ behavior: "smooth", block: "center" });
+      box?.closest("li")?.classList.add("flash");
+      setTimeout(() => box?.closest("li")?.classList.remove("flash"), 1600);
+    } else if (what === "next-act") {
+      const cur = $(".act-block.is-current") || blocks[0];
+      gotoAct(Number(cur.dataset.act) + 1, true);
+    }
+  });
+  onActsRendered = render;
+  document.addEventListener("change", () => setTimeout(render, 0));
+  render();
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   initSwitcher();
+  initTextSize();
+  initWakeLock();
   if (!document.querySelector(".act-block") && !document.querySelector(".checklist")) return;
   initChecklists();
   initActs();
@@ -298,4 +431,5 @@ document.addEventListener("DOMContentLoaded", () => {
   initCopy();
   initTabs();
   initNav();
+  initNowBar();
 });
