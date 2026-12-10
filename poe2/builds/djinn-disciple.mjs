@@ -24,7 +24,11 @@ export default {
   compiled: "Thu Dec 10 2026 (America/Toronto)",
   listBlurb: "Sorceress → Disciple of Varashta (Djinn commander)",
   homeBlurb: "The low-stress launch character: caster spells to the Act 2 trial, then Kelari the sand Djinn does the work while you stay back. Campaign untouched by 1.0; endgame lost the Archon of Undeath and Muster bonuses, so it is tanky and steady rather than broken.",
-  levelingIntro: `Four stages, each ending at a natural stopping point (a trial or an act boss), so a short session can always end somewhere clean. The 1.0 passive tree is not published yet, so there are no point-by-point tree lists: use the creator’s build planner once it is updated. ${PEND}`,
+  stageWord: "Act",
+  // Fill with the creator's 1.0 build planner URL on launch day; null shows a "pending" pill in the hero.
+  planner: null,
+  quickLinks: [["trial", "Trial cheat sheet"], ["bossing", "Boss rotation"]],
+  levelingIntro: `Act by act, zone by zone. The bar at the bottom of the screen always shows your current act, the next step and your skills: press <strong>✓ Done</strong> as you go. Every act ends at a good place to stop. Bold zones have a permanent reward. The 1.0 passive tree is not published yet, so there are no point-by-point tree lists; use the creator’s planner once it is updated. ${PEND}`,
   hero: {
     eyebrow: "Path of Exile 2 · Full Release 1.0 · Conquerors of Wraeclast",
     title: "Djinn Disciple of Varashta",
@@ -101,7 +105,7 @@ export default {
       id: "dad-mode", title: "Short-session tips",
       html: `
 <ul class="checklist" data-group="dad">
-  <li><label><input type="checkbox" id="dm-stop"><span>End every session at a waypoint or in town. Each stage below ends at a trial or act boss, which makes a good place to stop.</span></label></li>
+  <li><label><input type="checkbox" id="dm-stop"><span>End every session at a waypoint or in town. Each act below ends at a trial or act boss, which makes a good place to stop; the bottom bar remembers where you were.</span></label></li>
   <li><label><input type="checkbox" id="dm-filter"><span>Loot filter set up before you log in (FilterBlade default; ds_lily suggests “auto adjust for class”). Fewer drops on screen means faster sessions.</span></label></li>
   <li><label><input type="checkbox" id="dm-trade"><span>Don’t trade on Friday night. Prices are chaotic on day 1; the campaign needs no traded gear. Buy upgrades on Saturday or Sunday if you need them.</span></label></li>
   <li><label><input type="checkbox" id="dm-stash"><span>Stash every sceptre, helmet or amulet with <strong>+level of all Minion Skills</strong> or Spirit you see before the trial. They are your swap gear.</span></label></li>
@@ -111,76 +115,125 @@ export default {
   ],
   stages: [
     {
-      n: 1, title: "Levels 1–21 · Acts 1–2 (to the trial)", meta: "caster",
-      intro: "Play a plain caster until the Act 2 trial. Contagion spreads through kills; Spark or Essence Drain finishes packs; Frost Bomb applies Exposure on tougher enemies; Bonestorm from level 14 handles bosses (channel 2–3 seconds). Gear: +level of all spell skills on a wand or staff, or % spell damage.",
+      n: 1, title: "Caster to Ogham Manor", meta: "Spark → Essence Drain + Contagion",
+      intro: "Plain caster all act. Spread Contagion, then Spark or Essence Drain through it; Frost Bomb on tougher packs for Exposure. Wand or staff with +level of all spell skills or % spell damage. Bold zones have a permanent reward; the rest is just the way through.",
       steps: [
-        ["d1s1", "Level 1: Spark. Get Frost Bomb and Contagion from the Mysterious Campsite early in Act 1. Spread Contagion, then Spark through it."],
-        ["d1s2", "Level 6: Essence Drain (or Volcano if you have a good level 2–3 Voltaic or Ashen Staff). Essence Drain + Contagion is your clear from here."],
-        ["d1s3", "Arctic Armour as your first Spirit skill for defence. You will drop it after the swap when minions need the Spirit."],
-        ["d1s4", "Level 14: <strong>Bonestorm</strong> (tier 5 gem from Leitis). It needs lightning damage: put a <strong>Lesser Storm Rune</strong> in your staff or wand. Living Lightning (first tier 2 support, from the Abandoned Camp in the Vastiri Outskirts or Mawdun Mine) goes on it."],
-        ["d1s5", "Boots with movement speed as soon as you see them; resistances and Energy Shield on everything else."],
-        ["d1s6", "Before the trial: about <strong>7,000 gold</strong>, one tier 1 and one tier 2 support for the Djinn, and ideally a <strong>+1 minion sceptre</strong> (Definitiv). Start the Trial of the Sekhemas at level 20–21."],
-        ["d1o1", "Optional: Thunderstorm, a second tier 5 gem from Zarka. Pounce (tier 3 from Crowbell) is in some planners; it needs a Strength node.", true],
+        ["a1s1", "<strong>Clearfell:</strong> kill <strong>Beira of the Rotten Pack</strong> → +10% Cold Resistance. The <strong>Mysterious Campsite</strong> gives an uncut skill gem: take <strong>Contagion</strong> (and Frost Bomb when you get the next one)."],
+        ["a1s2", "<strong>Mud Burrow:</strong> kill <strong>The Devourer</strong> → uncut skill gem + uncut support gem. Supports: Unleash on Contagion, then Chain I / Swift Affliction I on Essence Drain as they come."],
+        ["a1s3", "Level 6: cut <strong>Essence Drain</strong> (or Volcano if you found a good level 2–3 Voltaic or Ashen Staff). Essence Drain + Contagion is your clear from here."],
+        ["a1s4", "<strong>Hunting Grounds:</strong> kill <strong>Crowbell</strong> → +2 weapon set passive points."],
+        ["a1s5", "<strong>Freythorn:</strong> kill <strong>The King in the Mists</strong> → <strong>+30 Spirit</strong>. Put it into Arctic Armour for now."],
+        ["a1s6", "<strong>Ogham Farmlands:</strong> find <strong>Una’s Lute</strong> and bring it back → +2 weapon set passive points."],
+        ["a1s7", "<strong>Ogham Manor:</strong> kill <strong>Candlemass, the Living Rite</strong> → +20 maximum Life, then finish the act. Good place to stop."],
+        ["a1o1", "Optional: Ogham Village smithing tools → unlocks the salvage bench. Grelwood (Aregane’s Hut), Grim Tangle, Tomb of the Consort and the Gallows each have a support gem if you pass them.", true],
+        ["a1o2", "Optional: movement-speed boots the moment you see them; Energy Shield and resistances on everything else.", true],
       ],
       setups: [
         card("Pack clear · cast first", "1 support", [mk("Contagion", "main"), mk("Unleash")]),
         card("Pack clear · from level 6", "2 supports", [mk("Essence Drain", "main"), mk("Chain I"), mk("Swift Affliction I")]),
-        card("Bosses · from level 14", "2 supports", [mk("Bonestorm", "main"), mk("Concentrated Area"), mk("Living Lightning")]),
         card("Levels 1–5 · then drop", "1 support", [mk("Spark", "main"), mk("Unleash")]),
         card("Exposure · tough packs", "no support needed", [mk("Frost Bomb", "main")]),
         card("Spirit · until the swap", "—", [mk("Arctic Armour", "main")]),
       ],
-      note: `Supports from ${DEF} (Swift Affliction I needs +5 Dexterity). Contagion, Spark and Essence Drain changes are ${O}; none breaks this setup. ds_lily’s variant uses Skeletal Sniper + Flame Wall for single target instead of Bonestorm.`,
+      note: `Zone rewards from the last Early Access campaign checklist (Mobalytics, 0.5) ${U}: 1.0 kept Acts 1–4 but moved the Interlude rewards, so a reward may sit somewhere else. Supports from ${DEF}.`,
     },
     {
-      n: 2, title: "About level 21 · Act 2 trial → Act 3", meta: "Kelari",
-      intro: "Ascend, respec into minions and let Kelari carry. Kelari’s Brutality clears packs on a short cooldown; hold Kelari’s Deception on anything big. Guides agree the campaign gets very smooth from here.",
+      n: 2, title: "Bonestorm, then the trial and the swap to Kelari", meta: "ascend ~21",
+      intro: "Bonestorm takes over bosses from level 14. After Balbala you have the key for the Trial of the Sekhemas: ascend, respec and from then on Kelari carries. The cheat sheet below has everything for the trial on one screen.",
       steps: [
-        ["d2s1", "Trial of the Sekhemas (Act 2): choose <strong>Disciple of Varashta</strong>. Spend the first two points on <strong>Barya of Kelari</strong> and <strong>Kelari’s Deception</strong>."],
-        ["d2s2", "Respec the passive tree toward minion damage and Energy Shield with the saved gold (about 7K). Use the creator’s level-21/30 planner once it is updated for the 1.0 tree. [PENDING]"],
-        ["d2s3", "Swap to the <strong>+minion sceptre</strong> and any +minion helmet or amulet you stashed. Sceptre priority: Spirit, +level of minion skills, “Allies in your Presence deal increased damage”."],
-        ["d2s4", "Put your tier 1 and tier 2 supports on Kelari. Drop Arctic Armour when you need the Spirit; keep Essence Drain or Bonestorm on a button for emergencies."],
-        ["d2s5", "Add a cheap persistent minion or two (Skeletal Sniper, Skeletal Cleric) to body-block. They do not boost the Djinn any more (Muster is Undead-only), so don’t chase “one of every type”."],
-        ["d2o1", "Optional: if a fight feels slow, use Kelari’s Brutality until Deception is back instead of waiting.", true],
+        ["a2s1", "<strong>Vastiri Outskirts:</strong> the abandoned / devastated camp gives an uncut support gem: <strong>Living Lightning</strong> (Mawdun Mine is the other source)."],
+        ["a2s2", "Level 14: <strong>Bonestorm</strong> from the tier 5 gem (Leitis’s reward per Definitiv). Put a <strong>Lesser Storm Rune</strong> in your staff or wand so Living Lightning works. Channel 2–3 s on bosses."],
+        ["a2s3", "<strong>Traitor’s Passage:</strong> kill <strong>Balbala</strong> → <strong>Balbala’s Barya</strong>, the key for the Trial of the Sekhemas. The Bellchest here also has an uncut skill gem."],
+        ["a2s4", "Before the trial: tick the <a href=\"#trial\">trial cheat sheet</a> (gold, supports, sceptre). Level 20–21 is the target."],
+        ["a2s5", "<strong>Trial of the Sekhemas:</strong> choose <strong>Disciple of Varashta</strong>, take <strong>Barya of Kelari</strong> + <strong>Kelari’s Deception</strong>, respec, swap gear. Good place to stop."],
+        ["a2s6", "<strong>Keth:</strong> kill <strong>Kabala, Constrictor Queen</strong> → +2 weapon set passive points."],
+        ["a2s7", "<strong>Valley of the Titans:</strong> bring the relic to the altar → <strong>+1 charm slot</strong>; pick 30% increased charm charges gained."],
+        ["a2s8", "<strong>Deshar:</strong> take the <strong>Final Letter</strong> from the corpse to Shambrin → +2 weapon set passive points. <strong>Spires of Deshar:</strong> touch the <strong>Sisters of Garukhan</strong> shrine → +10% Lightning Resistance."],
+        ["a2s9", "Kill the act boss. Kelari’s Brutality for the adds, hold Kelari’s Deception for the big hits. Good place to stop."],
+        ["a2o1", "Optional: Mawdun Quarry camp (Artificer’s Orb), Buried Shrines chests (ring with a matching rune), Deshar’s Watchful Twins (another Barya + loot).", true],
       ],
       setups: [
-        card("Kelari", "your carry", [mk("Kelari’s Brutality", "main"), mk("Kelari’s Deception", "main"), mk("Supports: tier 1 + tier 2", "pend")]),
+        card("Bosses · levels 14–21", "2 supports", [mk("Bonestorm", "main"), mk("Concentrated Area"), mk("Living Lightning")]),
+        card("Kelari · after the trial", "your carry", [mk("Kelari’s Brutality", "main"), mk("Kelari’s Deception", "main"), mk("Supports: tier 1 + tier 2", "pend")]),
         card("Ascendancy", "points 1–2", [mk("Barya of Kelari", "node"), mk("Kelari’s Deception", "node")]),
-        card("Spirit", "body-blockers", [mk("Skeletal Sniper", "main"), mk("Skeletal Cleric", "main")]),
       ],
-      note: `Endgame Kelari supports in guides-factory’s 1.0 check: Bidding II, Cooldown Recovery II, Kurgal’s Leash, Embitter, Frost Nexus ${U}. In the campaign, use what you have; the sockets fill out at levels 40, 65 and 90 ${U}.`,
+      note: `Act 2 rewards from the 0.5 checklist ${U}. Endgame Kelari supports (guides-factory): Bidding II, Cooldown Recovery II, Kurgal’s Leash, Embitter, Frost Nexus ${U}. In the campaign, use what you have.`,
+      html: `
+<article class="cp-card trial-sheet" id="trial"><p class="cp-kicker">Trial cheat sheet · Act 2</p><h3>Everything for the first ascension</h3>
+<ul class="checklist" data-group="trial">
+  <li><label><input type="checkbox" id="tr-gold"><span><strong>~7,000 gold</strong> saved for the passive respec (Definitiv) ${U}.</span></label></li>
+  <li><label><input type="checkbox" id="tr-gems"><span><strong>One tier 1 and one tier 2 support</strong> spare for Kelari.</span></label></li>
+  <li><label><input type="checkbox" id="tr-scep"><span><strong>Sceptre</strong> with Spirit / +1 minion skills in your stash (a plain one if that’s all you found), plus any +minion helmet or amulet.</span></label></li>
+  <li><label><input type="checkbox" id="tr-level"><span>Level <strong>20–21</strong> and <strong>Balbala’s Barya</strong> in your inventory.</span></label></li>
+</ul>
+<p><strong>In the trial:</strong> Bonestorm for the boss, Essence Drain + Contagion for packs. Pick <strong>Disciple of Varashta</strong>.</p>
+<p><strong>Right after, in this order:</strong></p>
+<ol>
+  <li>Ascendancy points: <strong>Barya of Kelari</strong>, then <strong>Kelari’s Deception</strong>.</li>
+  <li>Respec the tree toward minion damage and Energy Shield (creator planner once it’s updated) ${PEND}.</li>
+  <li>Equip the <strong>sceptre</strong> and +minion pieces.</li>
+  <li>Supports on Kelari; drop Arctic Armour if you need its Spirit.</li>
+  <li>Keep Essence Drain or Bonestorm on a key for emergencies.</li>
+</ol>
+<p class="cp-rule">Then: Brutality for packs, hold Deception on anything big, stand back.</p>
+</article>`,
     },
     {
-      n: 3, title: "Acts 3–4 · second ascension", meta: "second Djinn",
-      intro: "The second ascension adds a second Djinn. Guides split here: Ruzhan is the simple campaign pick, Navira is the map-clear pick that needs a Chilled Ground setup. If in doubt, take Ruzhan now and Navira at the third ascension.",
+      n: 3, title: "Second Djinn at the Trial of Chaos", meta: "Spirit +30 · second ascension",
+      intro: "Kelari does the work; you pick up the permanent rewards and the second ascension. Ruzhan is the simple pick for the campaign; Navira is the map-clear pick that needs Chilled Ground. If unsure, Ruzhan now, Navira later.",
       steps: [
-        ["d3s1", "Second ascension (Act 3 Trial of Chaos or the next Sekhemas floor). <strong>Option A (simple):</strong> Barya of Ruzhan + Ruzhan’s Gambit; your spells trigger his swing for Exposure, and Gambit handles stationary bosses (poe-vault, poe2hub). <strong>Option B (clear):</strong> Barya of Navira + Navira’s Fracturing (guides-factory). [UNCONFIRMED]"],
-        ["d3s2", "Quest rewards: take the Act 3 Venom Crypts 25% increased Stun Threshold, and at Act 4 Tribal Medicine take the +30% global Armour, Evasion and Energy Shield. The Act 4 Shark Fin 30% increased Energy Shield is also recommended."],
-        ["d3s3", "Keep resistances capped as you go. Energy Shield on every piece of gear; a Focus or shield in the off hand."],
-        ["d3s4", "Level 30 check: if the Djinn kill fast and you aren’t dying, you’re on track. If damage feels low, the usual fix is more +minion levels (sceptre, helmet, amulet), not more Djinn."],
-        ["d3o1", "Optional: Convalescence for Energy Shield recovery early (Definitiv).", true],
+        ["a3s1", "<strong>Jungle Ruins:</strong> kill <strong>Mighty Silverfist</strong> → +2 weapon set passive points."],
+        ["a3s2", "<strong>Venom Crypts:</strong> bring the <strong>Venom Vial</strong> to Servi → pick <strong>25% increased Stun Threshold</strong>."],
+        ["a3s3", "<strong>Chimeral Wetlands:</strong> kill <strong>Xyclucian</strong> → <strong>Chimeral Inscribed Ultimatum</strong>, the key for the <strong>Trial of Chaos</strong>."],
+        ["a3s4", "<strong>Trial of Chaos</strong> (second ascension). <strong>A (simple):</strong> Barya of Ruzhan + Ruzhan’s Gambit; your spells trigger his swing for Exposure, Gambit handles bosses that stand still. <strong>B (clear):</strong> Barya of Navira + Navira’s Fracturing. [UNCONFIRMED which is better in 1.0] Good place to stop."],
+        ["a3s5", "<strong>Jiquani’s Machinarium:</strong> kill <strong>Blackjaw, the Remnant</strong> → +10% Fire Resistance."],
+        ["a3s6", "<strong>Azak Bog:</strong> kill <strong>Ignagduk, the Bog Witch</strong> → <strong>+30 Spirit</strong> + an uncut Spirit gem. Spend it on a cheap body-blocker (Skeletal Sniper or Skeletal Cleric)."],
+        ["a3s7", "<strong>Aggorat:</strong> put the <strong>Sacrificial Heart</strong> on the altar → +2 weapon set passive points. Then finish the act. Good place to stop."],
+        ["a3s8", "Level 30 check: Djinn killing fast and you aren’t dying? On track. Low damage? More +minion levels (sceptre, helmet, amulet), not more Djinn."],
+        ["a3o1", "Optional: Sandswept Marsh Orok campfire (Lesser Jeweller’s Orb), Molten Vault (Mektul → reforging bench), Convalescence for Energy Shield recovery.", true],
       ],
       setups: [
-        card("Option A", "boss helper", [mk("Barya of Ruzhan", "node"), mk("Ruzhan’s Gambit", "node")]),
-        card("Option B", "map clear", [mk("Barya of Navira", "node"), mk("Navira’s Fracturing", "node"), mk("Frost Nexus on Kelari", "sup")]),
+        card("Option A · Ruzhan", "boss helper", [mk("Barya of Ruzhan", "node"), mk("Ruzhan’s Gambit", "node")]),
+        card("Option B · Navira", "map clear", [mk("Barya of Navira", "node"), mk("Navira’s Fracturing", "node"), mk("Frost Nexus on Kelari", "sup")]),
+        card("Spirit · body-blockers", "cheap", [mk("Skeletal Sniper", "main"), mk("Skeletal Cleric", "main")]),
       ],
-      note: `Point totals: 8 ascendancy points, 2 per ascension (community wiki, as on the sword page) ${U}. Navira’s Fracturing only works on Chilled Ground; Frost Nexus on Kelari’s Deception leaves Chilled Ground for 8 s when it freezes (guides-factory) ${U}.`,
+      note: `8 ascendancy points, 2 per ascension (community wiki) ${U}. Minions no longer boost the Djinn through Muster ${O}; they are there to soak hits. Act 3 rewards from the 0.5 checklist ${U}.`,
     },
     {
-      n: 4, title: "Acts 5–6 → early maps", meta: "defence + clear",
-      intro: "Finish the new acts with extra defence: they are new in 1.0 and nobody knows their difficulty yet. Then take the remaining ascendancy points and set up mapping.",
+      n: 4, title: "Kingsmarch, Energy Shield and the third ascension", meta: "defence",
+      intro: "Act 4 is mostly defence pickups. Cap resistances before you leave it: Acts 5 and 6 are new and nobody knows how hard they hit yet.",
       steps: [
-        ["d4s1", "Third ascension: the Djinn you didn’t take in stage 3 (usually Barya of Navira + Navira’s Fracturing for maps)."],
-        ["d4s2", "Fourth ascension: a defensive notable. <strong>The Fourth Teaching</strong> cuts the Energy Shield recharge delay from 3 to 2 seconds; <strong>Sacred Rituals</strong> lets Energy Shield mitigate physical damage (Definitiv). Some guides take <strong>Baryanic Leylines</strong> instead for Time-Lost jewel radius. [UNCONFIRMED]"],
-        ["d4s3", "Mapping loop: Kelari’s Deception to freeze and make Chilled Ground, then Navira’s Fracturing. Without Navira: alternate Kelari’s Deception and Kelari’s Brutality, and drop Ruzhan’s Gambit on stationary mechanics and the map boss."],
-        ["d4s4", "Chaos Inoculation (immune to chaos damage, 1 maximum Life) is the endgame defence most Djinn guides use. Only take it once your Energy Shield is solid, ideally after the campaign."],
-        ["d4s5", "Re-read the 1.0 nerf callout at the top before buying endgame items: skip anything sold as “Archon of Undeath” or “Muster” tech for Djinn."],
-        ["d4o1", "Optional: Pain Offering for boss burst (see Bossing) once you have the Spirit.", true],
+        ["a4s1", "<strong>Isle of Kin:</strong> kill the <strong>Blind Beast</strong> → Greater Rune (resistance rune if you need it)."],
+        ["a4s2", "<strong>Journey’s End:</strong> kill <strong>Omniphobia, Fear Manifest</strong> (appears with the Dark Mists) → +2 weapon set passive points."],
+        ["a4s3", `<strong>Whakapanu Island:</strong> kill the <strong>Great White One</strong> and take the <strong>Energy Shield</strong> option (guides for this build: 30% increased Energy Shield) ${U}.`],
+        ["a4s4", "<strong>Halls of the Dead:</strong> finish all three trials → tattoo choice: take <strong>resistance</strong>."],
+        ["a4s5", "<strong>Trial of the Ancestors:</strong> beat <strong>Yama the White</strong> → +2 weapon set passive points."],
+        ["a4s6", "<strong>Abandoned Prison:</strong> Goddess of Justice → pick <strong>Mana</strong> flask recovery (commands cost mana)."],
+        ["a4s7", `<strong>Third ascension</strong> when you get the next trial key: the Djinn you skipped in Act 3 (usually Navira’s Fracturing for maps). Where the third key sits in 1.0 is ${PEND}.`],
+        ["a4s8", "Resistances capped, Energy Shield on every slot, then finish the act. Good place to stop."],
+        ["a4o1", "Optional: Eye of Hinekora (pay respect → +5% maximum Mana), Singing Caverns clam (pearl → all-resistance amulet in town), Arastas bells (Exalts / Regals).", true],
       ],
       setups: [
         card("Kelari’s Deception · makes Chilled Ground", "supports", [mk("Kelari’s Deception", "main"), mk("Frost Nexus"), mk("Cooldown Recovery II")]),
         card("Navira’s Fracturing · shatters it", "supports", [mk("Navira’s Fracturing", "main"), mk("Cooldown Recovery II"), mk("Frost Nexus")]),
-        card("Ascendancy", "points 5–8", [mk("Barya of Navira / Ruzhan", "node"), mk("The Fourth Teaching", "node"), mk("Sacred Rituals", "node")]),
+      ],
+      note: `Act 4 rewards from the 0.5 checklist ${U}; the Interlude rewards that used to follow Act 4 were moved by 1.0 ${O}, and where they went is ${PEND}.`,
+    },
+    {
+      n: 5, label: "5–6", title: "New acts, then maps", meta: "route pending",
+      intro: "Acts 5 and 6 are new in 1.0 (24 areas, 18 new bosses per the patch summaries). No route exists yet: play them carefully, grab anything that says Spirit, resistance or passive points, and expect the Interlude rewards (including a third Spirit reward) to show up somewhere here. I’ll fill this act in from the first creator routes.",
+      steps: [
+        ["a5s1", "Before Act 5: resistances capped, Energy Shield up, mana flask with good recovery."],
+        ["a5s2", `Take every permanent reward you see (Spirit, resistances, passive points, life). Note where they were so this page can be updated. ${PEND}`],
+        ["a5s3", "<strong>Fourth ascension:</strong> a defensive notable. <strong>The Fourth Teaching</strong> (Energy Shield recharge delay 3 s → 2 s) or <strong>Sacred Rituals</strong> (Energy Shield mitigates physical damage). Some guides take Baryanic Leylines instead. [UNCONFIRMED]"],
+        ["a5s4", "Mapping loop: Kelari’s Deception to freeze and make Chilled Ground, then Navira’s Fracturing. Without Navira: alternate Deception and Brutality, and drop Ruzhan’s Gambit on map bosses."],
+        ["a5s5", "<strong>Chaos Inoculation</strong> only once your Energy Shield is solid, after the campaign."],
+        ["a5s6", "Skip any item sold as “Archon of Undeath” or “Muster” tech for Djinn: those no longer work on them in 1.0."],
+        ["a5o1", "Optional: Pain Offering for boss burst once you have the Spirit (see Bossing).", true],
+      ],
+      setups: [
+        card("Ascendancy", "points 7–8", [mk("The Fourth Teaching", "node"), mk("Sacred Rituals", "node")]),
+        card("Mapping", "two buttons", [mk("Kelari’s Deception", "main"), mk("Navira’s Fracturing", "main")]),
       ],
       note: `Guides-factory suggests Cooldown Recovery II as a partial replacement for the lost Archon cooldown recovery ${U}. Exact tree, jewels and anoint wait for the 1.0 tree export ${PEND}.`,
     },

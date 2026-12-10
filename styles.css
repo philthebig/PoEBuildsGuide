@@ -1259,3 +1259,41 @@ body.poe2 .btn-gold { background: linear-gradient(180deg, #bfe3f2, #6fb4d6); col
 .rot-steps { list-style: none; padding: 0; margin: 0.6rem 0; counter-reset: rot; }
 .rot-steps li { display: flex; gap: 0.7rem; align-items: flex-start; margin: 0.45rem 0; padding: 0.5rem 0.7rem; border: 1px solid var(--line); border-radius: 10px; background: rgba(0, 0, 0, 0.25); color: var(--ink-soft); }
 .rot-n { flex: 0 0 1.7rem; height: 1.7rem; display: grid; place-items: center; border-radius: 50%; font: 700 0.85rem var(--font-ui); color: #0d1418; background: linear-gradient(180deg, #bfe3f2, #6fb4d6); }
+
+/* ---------- Play mode (Dec 10 2026): "you are here" bar, bigger text, keep screen on */
+.btn[hidden] { display: none !important; }
+.play-tool[aria-pressed="true"] { background: rgba(212, 175, 55, 0.18); border-color: var(--gold); color: var(--gold-bright); }
+html.big-text { font-size: 118.75%; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin: 1rem 0 0; }
+.pill-pending { border-style: dashed; color: var(--ink-muted); }
+
+body.has-now-bar .main { padding-bottom: 9.5rem; }
+.now-bar {
+  position: fixed; z-index: 40; left: calc(var(--sidebar) + 1rem); right: 1rem; bottom: 0.9rem;
+  display: grid; grid-template-columns: 1fr auto; grid-template-areas: "head actions" "body actions";
+  gap: 0.25rem 1rem; align-items: center;
+  padding: 0.7rem 0.9rem 0.75rem 1rem; border-radius: var(--radius);
+  background: rgba(19, 17, 14, 0.96); border: 1px solid var(--line-strong);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.6); backdrop-filter: blur(6px);
+  font-family: var(--font-ui);
+}
+.now-head { grid-area: head; display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 0.7rem; }
+.now-where { font: 700 0.78rem var(--font-ui); letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold-bright); }
+.now-count { font-size: 0.78rem; color: var(--ink-muted); }
+.now-skills { display: flex; flex-wrap: wrap; gap: 0.3rem; }
+.now-skills span { font-size: 0.74rem; padding: 0.05rem 0.5rem; border-radius: 999px; border: 1px solid var(--line); color: var(--ink-soft); }
+.now-body { grid-area: body; font-family: var(--font-body); font-size: 1.02rem; color: var(--ink); line-height: 1.4; }
+.now-clear { color: var(--ink-muted); font-style: italic; }
+.now-actions { grid-area: actions; display: flex; gap: 0.4rem; align-items: center; }
+.now-bar.collapsed { left: auto; display: block; padding: 0; background: none; border: 0; box-shadow: none; backdrop-filter: none; }
+.now-show { box-shadow: 0 10px 26px rgba(0, 0, 0, 0.55); }
+body.has-now-bar:has(.now-bar.collapsed) .main { padding-bottom: 4rem; }
+.route li.flash { outline: 2px solid var(--gold); outline-offset: 2px; border-radius: 8px; transition: outline-color 1.2s; }
+body.poe2 .now-skills span { border-color: rgba(111, 180, 214, 0.35); }
+.trial-sheet, .cp-card { scroll-margin-top: calc(var(--header) + 4.5rem); }
+.trial-sheet ol { margin: 0.4rem 0 0.2rem 1.1rem; padding: 0; }
+.trial-sheet li { margin: 0.25rem 0; }
+@media (max-width: 860px) {
+  .now-bar { left: 0.6rem; right: 0.6rem; bottom: 0.6rem; grid-template-columns: 1fr; grid-template-areas: "head" "body" "actions"; }
+  .now-bar.collapsed { left: auto; }
+}

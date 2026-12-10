@@ -125,6 +125,7 @@ const switcher = (current) => `<label class="build-switch"><span class="sr-only"
       ${poe2Builds.map((p) => `<option value="/poe2/${p.slug}"${current === `poe2:${p.slug}` ? " selected" : ""}>${esc(p.hero.title)} — ${esc(p.status)}</option>`).join("")}
       </optgroup>
     </select></label>`;
+const playTools = `<button class="btn play-tool hide-sm" type="button" data-text-toggle aria-pressed="false" title="Bigger text for reading from across the desk">A+</button><button class="btn play-tool hide-sm" type="button" data-wake hidden aria-pressed="false" title="Stop this screen from going to sleep while the guide is open">Keep screen on</button>`;
 const poe2Link = (active) => `<a class="btn poe2-link hide-sm${active ? " active" : ""}" href="/poe2">PoE 2 · 1.0</a>`;
 const poe2Toc = (activeSlug) => `<li><a class="build-link${activeSlug === "hub" ? " active-build" : ""}" href="/poe2">Launch plan (both characters)</a></li>${poe2Builds.map((p) => `<li><a class="build-link${activeSlug === p.slug ? " active-build" : ""}" href="/poe2/${p.slug}">${esc(p.hero.title)} <span class="status-tag status-poe2">${esc(p.status)}</span></a></li>`).join("")}`;
 const poe2Card = (p) => `<a class="build-card poe2-card${p.featured ? " featured" : ""}" href="/poe2/${p.slug}">
@@ -165,7 +166,7 @@ function buildPage(b) {
     <button class="btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="sidebar" aria-label="Open table of contents">☰</button>
     ${brand(`${b.name} · ${b.status}`)}
     <div class="header-actions">
-      ${poe2Link(false)}${switcher(b.slug)}
+      ${playTools}${poe2Link(false)}${switcher(b.slug)}
       <span class="progress-chip" id="progress-chip"><strong>0</strong> / 0 steps done</span>
       ${b.pob ? `<button class="btn btn-gold hide-sm" type="button" data-copy="${esc(b.pob)}">Copy PoB</button><a class="btn hide-sm" href="${esc(b.pob)}" target="_blank" rel="noopener">Open PoB</a>` : ""}
     </div>
@@ -267,20 +268,24 @@ function homePage() {
 // ---------- PoE 2 page (separate area, own storage key, own content in poe2/)
 const skLi = (g) => `<li class="gem sk sk-${esc(g.kind)}"><span class="jewel" title="${g.kind === "main" ? "Skill" : g.kind === "sup" ? "Support" : g.kind === "node" ? "Ascendancy node" : "Pending"}"></span><span class="name">${esc(g.name)}</span></li>`;
 function poe2Page(p) {
+  const word = p.stageWord || "Stage";
+  const lab = (st) => st.label || String(st.n);
   const stageBlock = (st) => `
-<details class="act-block" id="act-${st.n}" data-act="${st.n}"${st.n === 1 ? " open" : ""}>
-  <summary>Stage ${st.n} — ${esc(st.title)} <span class="act-meta">${esc(st.meta)}</span></summary>
+<details class="act-block" id="act-${st.n}" data-act="${st.n}" data-label="${esc(word)} ${esc(lab(st))}"${st.n === 1 ? " open" : ""}>
+  <summary>${esc(word)} ${esc(lab(st))} — ${esc(st.title)} <span class="act-meta">${esc(st.meta)}</span></summary>
   <div class="act-body">
     <p>${st.intro}</p>
     <ol class="route">${st.steps.map(([id, text, opt], i) => `<li><label><input type="checkbox" id="${esc(id)}"${opt ? " data-optional" : ""}><span class="n">${opt ? "•" : i + 1}</span><span class="t">${text}</span></label></li>`).join("\n")}</ol>
-    <div class="link-setup"><p class="link-setup-kicker">Skills and supports · stage ${st.n}</p><div class="link-groups">${st.setups.map((c) => `<article class="link-card unlinked"><header><span class="slot">${esc(c.slot)}</span><span class="nlink">${esc(c.nlink)}</span></header><ol class="socks">${c.gems.map(skLi).join("")}</ol></article>`).join("")}</div>${st.note ? `<p class="link-note">${st.note}</p>` : ""}</div>
-    <p class="act-done-row"><label><input type="checkbox" id="actdone-${st.n}"><span>Done with stage ${st.n} — collapse this stage</span></label></p>
+    <div class="link-setup"><p class="link-setup-kicker">Skills and supports · ${esc(word.toLowerCase())} ${esc(lab(st))}</p><div class="link-groups">${st.setups.map((c) => `<article class="link-card unlinked"><header><span class="slot">${esc(c.slot)}</span><span class="nlink">${esc(c.nlink)}</span></header><ol class="socks">${c.gems.map(skLi).join("")}</ol></article>`).join("")}</div>${st.note ? `<p class="link-note">${st.note}</p>` : ""}</div>
+    ${st.html || ""}
+    <p class="act-done-row"><label><input type="checkbox" id="actdone-${st.n}"><span>Done with ${esc(word.toLowerCase())} ${esc(lab(st))} — collapse it</span></label></p>
   </div>
 </details>`;
-  const toc = [...p.before.map((s) => [s.id, s.title]), ["leveling", "Leveling by stage"], ...p.after.map((s) => [s.id, s.title])];
+  const toc = [...p.before.map((s) => [s.id, s.title]), ["leveling", `Leveling by ${(p.stageWord || "Stage").toLowerCase()}`], ...(p.quickLinks || []).map(([id, t]) => [id, `↳ ${t}`]), ...p.after.map((s) => [s.id, s.title])];
   const ids = new Set();
   const chk = (h) => { for (const m of String(h).matchAll(/id="([^"]+)"/g)) { if (ids.has(m[1])) throw new Error("poe2: duplicate id " + m[1]); ids.add(m[1]); } };
   for (const s of [...p.before, ...p.after]) chk(s.html);
+  for (const st of p.stages) if (st.html) chk(st.html);
   for (const st of p.stages) { st.steps.forEach(([id]) => chk(`id="${id}"`)); chk(`id="actdone-${st.n}"`); }
   return `${head(`${p.title} — launch plan`, p.hero.lede.replace(/<[^>]+>/g, ""))}
 <body class="poe2" data-storage-key="${esc(p.storageKey)}" data-build="poe2-${esc(p.slug)}">
@@ -288,7 +293,7 @@ function poe2Page(p) {
     <button class="btn menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="sidebar" aria-label="Open table of contents">☰</button>
     ${brand(`PoE 2 · 1.0 · ${p.status}`).replace(esc(common.site.kicker), "GreySky · Path of Exile 2")}
     <div class="header-actions">
-      ${poe2Link(true)}${switcher(`poe2:${p.slug}`)}
+      ${playTools}${poe2Link(true)}${switcher(`poe2:${p.slug}`)}
       <span class="progress-chip" id="progress-chip"><strong>0</strong> / 0 steps done</span>
     </div>
   </header>
@@ -308,13 +313,14 @@ function poe2Page(p) {
         <h1>${esc(p.hero.title)}</h1>
         <p class="lede">${p.hero.lede}</p>
         <div class="meta-row">${p.hero.pills.map((x) => `<span class="pill">${esc(x)}</span>`).join("")}</div>
+        <p class="hero-actions">${p.planner ? `<a class="btn btn-gold" href="${esc(p.planner)}" target="_blank" rel="noopener">Open the 1.0 build planner</a>` : (p.planner === null ? `<span class="pill pill-pending" title="Fill the planner field in poe2/builds/${esc(p.slug)}.mjs once creators publish their 1.0 planner">Build planner link: pending (launch day)</span>` : "")}${(p.quickLinks || []).map(([id, t]) => `<a class="btn" href="#${esc(id)}">${esc(t)}</a>`).join("")}</p>
       </section>
       ${p.callouts.map((c) => `<div class="callout ${esc(c.kind)}"><p class="lead">${esc(c.title)}</p><p>${c.html}</p></div>`).join("\n")}
       ${p.before.map((s) => `<section class="section" id="${esc(s.id)}"><h2>${esc(s.title)}</h2>${s.html}</section>`).join("\n")}
       <section class="section" id="leveling">
-        <h2>Leveling by stage</h2>
+        <h2>Leveling by ${esc(word.toLowerCase())}</h2>
         <p>${p.levelingIntro || "Tick steps as you go; progress saves in this browser only."}</p>
-        <div class="act-jump" role="navigation" aria-label="Jump to stage"><span>I’m in stage</span>${p.stages.map((st) => `<button type="button" data-goto-act="${st.n}">${st.n}</button>`).join("")}</div>
+        <div class="act-jump" role="navigation" aria-label="Jump to ${esc(word.toLowerCase())}"><span>I’m in ${esc(word.toLowerCase())}</span>${p.stages.map((st) => `<button type="button" data-goto-act="${st.n}">${esc(lab(st))}</button>`).join("")}</div>
         ${p.stages.map(stageBlock).join("\n")}
         <p><button class="btn" type="button" id="reset-progress">Reset progress for this build</button></p>
       </section>
