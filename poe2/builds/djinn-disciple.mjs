@@ -1,4 +1,4 @@
-// PoE 2 1.0 — Sorceress Disciple of Varashta, Djinn commander. Launch-weekend pick (safest campaign).
+// PoE 2 1.0 — Sorceress Disciple of Varashta, Djinn commander. Backup (safest campaign).
 // Compiled Thu Dec 10 2026 from the 1.0.0 patch notes (via the gamestar.de full-text mirror and poe2way), ds_lily's and Definitiv's
 // [1.0] Mobalytics guides, guides-factory's 1.0 check of Navira's Fracturing, poexile's per-ascendancy 1.0 diff, and poe-vault (0.5.5).
 // Rendered by build.mjs into dist/poe2/djinn-disciple.html. Own storageKey, nothing shared with other builds.
@@ -17,11 +17,10 @@ const card = (slot, tag, gems) => ({ slot, nlink: tag, gems });
 
 export default {
   slug: "djinn-disciple",
-  order: 1,
-  featured: true,
+  order: 2,
   storageKey: "poe2-1-0-djinn-disciple",
-  title: "PoE 2 — 1.0 · Djinn Disciple of Varashta (launch-weekend pick)",
-  status: "Launch pick · weekend",
+  title: "PoE 2 — 1.0 · Djinn Disciple of Varashta (backup)",
+  status: "Backup",
   patch: "1.0.0 (official notes, Dec 7 2026 PST)",
   compiled: "Thu Dec 10 2026 (America/Toronto)",
   listBlurb: "Sorceress → Disciple of Varashta (Djinn commander)",
@@ -34,11 +33,11 @@ export default {
   hero: {
     eyebrow: "Path of Exile 2 · Full Release 1.0 · Conquerors of Wraeclast",
     title: "Djinn Disciple of Varashta",
-    lede: "Phil’s launch-weekend character, picked for short sessions: spells until the Act 2 trial (about level 21), then you command immortal Djinn that take the hits and do the damage while you stand back. <strong>Honest status:</strong> the campaign is untouched by 1.0, but the endgame lost its two biggest multipliers (Archon of Undeath and Muster now only help Undead minions). Creators call it “nerfed, but still strong” and “very tanky”.",
+    lede: "Phil’s backup character (the launch pick is the <a href=\"/poe2/sword-knight\">sword Duelist</a>), kept for short sessions: spells until the Act 2 trial (about level 21), then you command immortal Djinn that take the hits and do the damage while you stand back. <strong>Honest status:</strong> the campaign is untouched by 1.0, but the endgame lost its two biggest multipliers (Archon of Undeath and Muster now only help Undead minions). Creators call it “nerfed, but still strong” and “very tanky”.",
     pills: ["PoE 2 only", "Patch 1.0.0", "Softcore trade", "Launch Fri Dec 11 · 2 PM Toronto", "Low stress", "Compiled Dec 10 2026"],
   },
   callouts: [
-    { kind: "info", title: "Why this one for launch weekend",
+    { kind: "info", title: "Why it’s the safe backup",
       html: `Minions draw aggro and block projectiles, so a tired evening session doesn’t end in deaths. Djinn are immortal, so there is nothing to resummon. The build needs very little gear in the campaign, and none of its campaign skills were nerfed. Creator verdicts after the notes: ${DEF} says “no longer S+ tier, but still viable for campaign and endgame”; ${LILY} says it is “back in line with how it was before archon was introduced, so not ridiculously OP but still very tanky.” ${U}` },
     { kind: "warn", title: "What 1.0 took away (read before you plan the endgame)",
       html: `Muster now only boosts <em>Undead</em> minions, and the Archon of Undeath buff now grants 25% more <em>Undead</em> Minion Damage (previously all Minion Damage) ${O}. Djinn are not Undead, so the old trick of filling Spirit with one of every minion type and spamming commands under Archon no longer pays off. One 1.0 breakdown says that with Archon up and eight minion types a command used to hit nearly twice as hard and come back three times as fast (${a("https://poexile.com/news/what-1-0-changes/classes/", "poexile")}) ${U}. Plan the endgame around Kelari and Navira, not Archon.` },
@@ -320,7 +319,7 @@ export default {
 <ul>
   <li><strong>Lightning Arrow Deadeye</strong> (Ranger): Lightning Arrow’s attack speed was raised to 100% of base in 1.0, and Fubgun published a 1.0 leveling guide on Dec 7 he calls easy and SSF-viable. Squishier early. ${U}</li>
   <li><strong>Shield Wall Warbringer</strong> (Warrior): the safest melee start after the notes (all Warbringer changes are buffs per geekyinc) ${U}.</li>
-  <li><strong>The sword Duelist</strong>: your mid-week plan on <a href="/poe2/sword-knight">its own page</a>.</li>
+  <li><strong>The sword Duelist</strong>: your launch character on <a href="/poe2/sword-knight">its own page</a>.</li>
 </ul>`,
     },
     {

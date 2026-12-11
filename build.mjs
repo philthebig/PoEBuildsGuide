@@ -253,7 +253,7 @@ function homePage() {
     </div>
     <section class="section poe2-home" id="poe2-home">
       <h2>Path of Exile 2 — 1.0 <span class="status-tag status-poe2">separate from PoE 1</span></h2>
-      <p>A separate area for the PoE 2 full release (Fri Dec 11 2026, 2 PM Toronto): ${esc(poe2Featured.hero.title)} for launch weekend, then the next character mid-week. <a href="/poe2">Open the launch plan</a>. Checklist progress is stored separately from the PoE 1 builds and per PoE 2 build.</p>
+      <p>A separate area for the PoE 2 full release (Fri Dec 11 2026, 2 PM Toronto): ${esc(poe2Featured.hero.title)} is the launch character, with a backup ready. <a href="/poe2">Open the launch plan</a>. Checklist progress is stored separately from the PoE 1 builds and per PoE 2 build.</p>
       <div class="build-grid poe2-grid">${poe2Builds.map(poe2Card).join("\n")}</div>
     </section>
     <section class="section">${common.launch ? `<h2>${esc(common.launch.title)}</h2>${common.launch.html}` : ""}</section>
@@ -313,7 +313,7 @@ function poe2Page(p) {
         <h1>${esc(p.hero.title)}</h1>
         <p class="lede">${p.hero.lede}</p>
         <div class="meta-row">${p.hero.pills.map((x) => `<span class="pill">${esc(x)}</span>`).join("")}</div>
-        <p class="hero-actions">${p.planner ? `<a class="btn btn-gold" href="${esc(p.planner)}" target="_blank" rel="noopener">Open the 1.0 build planner</a>` : (p.planner === null ? `<span class="pill pill-pending" title="Fill the planner field in poe2/builds/${esc(p.slug)}.mjs once creators publish their 1.0 planner">Build planner link: pending (launch day)</span>` : "")}${(p.quickLinks || []).map(([id, t]) => `<a class="btn" href="#${esc(id)}">${esc(t)}</a>`).join("")}</p>
+        <p class="hero-actions">${p.planner ? `<a class="btn btn-gold" href="${esc(p.planner)}" target="_blank" rel="noopener">${esc(p.plannerLabel || "Open the 1.0 build planner")}</a>` : (p.planner === null ? `<span class="pill pill-pending" title="Fill the planner field in poe2/builds/${esc(p.slug)}.mjs once creators publish their 1.0 planner">Build planner link: pending (launch day)</span>` : "")}${(p.quickLinks || []).map(([id, t]) => `<a class="btn" href="#${esc(id)}">${esc(t)}</a>`).join("")}</p>
       </section>
       ${p.callouts.map((c) => `<div class="callout ${esc(c.kind)}"><p class="lead">${esc(c.title)}</p><p>${c.html}</p></div>`).join("\n")}
       ${p.before.map((s) => `<section class="section" id="${esc(s.id)}"><h2>${esc(s.title)}</h2>${s.html}</section>`).join("\n")}
@@ -361,7 +361,7 @@ function poe2HubPage(h) {
         <h1>${esc(h.hero.title)}</h1>
         <p class="lede">${h.hero.lede}</p>
         <div class="meta-row">${h.hero.pills.map((x) => `<span class="pill">${esc(x)}</span>`).join("")}</div>
-        <p><a class="btn btn-gold" href="/poe2/${poe2Featured.slug}">Open the weekend build: ${esc(poe2Featured.hero.title)}</a></p>
+        <p><a class="btn btn-gold" href="/poe2/${poe2Featured.slug}">Open the launch build: ${esc(poe2Featured.hero.title)}</a></p>
       </section>
       <section class="section" id="plan"><h2>The plan</h2>
         <div class="rot"><ol class="rot-steps">${h.plan.map(([when, what, why], i) => `<li><span class="rot-n">${i + 1}</span><div><strong>${esc(when)} · ${esc(what)}</strong><br>${esc(why)}</div></li>`).join("")}</ol></div>

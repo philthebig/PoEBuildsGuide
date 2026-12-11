@@ -14,11 +14,16 @@ const card = (slot, tag, gems) => ({ slot, nlink: tag, gems });
 
 export default {
   slug: "sword-knight",
-  order: 2,
+  order: 1,
+  featured: true,
   storageKey: "poe2-1-0-sword-knight",
+  stageWord: "Act",
+  planner: "https://mobalytics.gg/poe-2/profile/p4wnyhof/builds/1-0-explosive-bleed-master-at-arms-duelist",
+  plannerLabel: "Open P4wnyhof’s 1.0 tree (updated live, act by act)",
+  quickLinks: [["trial", "Trial cheat sheet"], ["bossing", "Boss rotation"]],
   title: "PoE 2 — 1.0 · Sword Duelist (Master at Arms pick, Knight alternative)",
-  status: "Second character · mid-week",
-  levelingIntro: `Stages follow the gem levels creators listed (FGKorbyn21, Mordarim). Passive notables from the official tree are in <a href="#tree">Passive tree</a>; a full point-by-point tree waits for creator PoBs. Tick steps as you go; progress saves in this browser only, separate from PoE 1 and from the other PoE 2 builds.`,
+  status: "Launch pick · today",
+  levelingIntro: `Act by act, zone by zone, merged from the Dec 10–11 creator guides (P4wnyhof, Ronarray, Warlug, guides-factory) and the official tree. The bar at the bottom always shows your act, next step and skills: press <strong>✓ Done</strong> as you go. Every act ends at a good place to stop. For the point-by-point tree, open P4wnyhof’s live guide (button at the top); notables are in <a href="#tree">Passive tree</a>. Tick steps as you go; progress saves in this browser only, separate from PoE 1 and from the other PoE 2 builds.`,
   patch: "1.0.0 (official notes, Dec 7 2026 PST, with GGG’s Dec 8 and Dec 10 updates)",
   compiled: "Tue Dec 8 2026, updated Thu Dec 10 2026 (America/Toronto)",
   listBlurb: "Duelist → Master at Arms (Knight alternative)",
@@ -26,12 +31,12 @@ export default {
   hero: {
     eyebrow: "Path of Exile 2 · Full Release 1.0 · Conquerors of Wraeclast",
     title: "Duelist Master at Arms, two-handed sword",
-    lede: "Phil’s second PoE 2 character, to start mid-week once the tree, PoBs and the first ladder data are out (the launch-weekend pick is the <a href=\"/poe2/djinn-disciple\">Djinn Disciple</a>). Bloodied Blade + Charged Slash while leveling, Cyclone from about level 22, Echoing Strikes about 31–32, Worldcutter for bosses from about 41–42. <strong>Updated Dec 10:</strong> GGG revealed the Master at Arms ascendancy, and on paper it fits this skill plan better than the Knight. Likely strong, <strong>not proven</strong>: nobody has played it live, the tree only came out on Dec 10 (no creator PoBs yet) and the preview numbers were bugged or overtuned.",
-    pills: ["PoE 2 only", "Patch 1.0.0 + Dec 10 update", "Softcore trade", "Start mid-week", "Updated Dec 10 2026"],
+    lede: "Phil’s launch character. Bloodied Blade into Charged Slash while leveling, Blood of the Arena at the first trial, Cyclone from level 22–23, a Worldcutter boss set from Act 4. <strong>Updated Dec 11 morning</strong> with the creator guides rebuilt on the real 1.0 tree. Likely strong, <strong>not proven</strong>: nobody has played it live yet. The <a href=\"/poe2/djinn-disciple\">Djinn Disciple</a> is the backup if it doesn’t click.",
+    pills: ["PoE 2 only", "Patch 1.0.0 + Dec 10 update", "Softcore trade", "Launch Fri Dec 11 · 2 PM Toronto", "Updated Dec 11 2026"],
   },
   callouts: [
-    { kind: "info", title: "Plan change (Dec 10): this is now the mid-week character",
-      html: `With little playtime on launch weekend, the plan is to level the <a href="/poe2/djinn-disciple">Djinn Disciple</a> first (safest campaign, no unknowns) and start this sword Duelist mid-week, when the passive tree, real PoBs and a few days of poe.ninja data exist. Everything below still applies; the <a href="#pending">launch-day verification</a> list just gets done before you start this character instead of on Friday.` },
+    { kind: "info", title: "Plan (Dec 11): this is the launch character",
+      html: `Phil decided to start with swords. Follow <a href="#leveling">Leveling by act</a> with the bar at the bottom; open <strong>P4wnyhof’s live guide</strong> (button above) for the exact passive points, since he updates it act by act from launch day. If something feels off by the level 30 check, the <a href="/poe2/djinn-disciple">Djinn Disciple</a> is the backup.` },
     { kind: "info", title: "Dec 10 update: Master at Arms is out (recommended over Knight, with caveats)",
       html: `GGG posted the Master at Arms tree on X on Dec 10 (03:00 UTC = Dec 9, 10 PM Toronto): ${a("https://x.com/pathofexile/status/2130860053838385435", "official post, five pictures")}. Every node is listed word for word in <a href="#maa-nodes">Master at Arms: every node</a> ${O}. <strong>Verdict: take Master at Arms</strong> for this build (see <a href="#ascendancy">Ascendancy</a>), because it fixes the 2H sword’s two weak points (no parry for Blood Stance, few Frenzy Charges) and adds a third weapon set. Caveats: nobody has played it, the per-node ascendancy point costs are not shown, and several key effects depend on mechanics we can’t verify yet. The Knight was not changed in the Dec 8 or Dec 10 notes updates ${O}.` },
     { kind: "warn", title: "Tree is out (Dec 10, 7:12 PM); PoBs and poe.ninja data still pending",
@@ -122,75 +127,122 @@ export default {
   ],
   stages: [
     {
-      n: 1, title: "Levels 1–21 · Acts 1–2", meta: "two buttons",
-      intro: "Hold Bloodied Blade until you are in Ready Stance, then press Charged Slash for the 360° slash. Sword Slash from Ready Stance on single targets; Intimidate before a big hit. Two buttons from level 1. Identical for Master at Arms and Knight: the ascendancy only starts at the Act 2 trial.",
+      n: 1, title: "Two-button sword to Ogham Manor", meta: "Bloodied Blade → Charged Slash",
+      intro: "Hold Bloodied Blade until you are in Ready Stance, then press Charged Slash for the 360° slash: that is your pack clear all act. Sword Slash from Ready Stance on single targets, Intimidate before a big hit. Bold zones have a permanent reward.",
       steps: [
-        ["p1s1", "Start with the two 1H swords. Hold Bloodied Blade into Charged Slash for packs; Sword Slash from Ready Stance on bosses; Intimidate before big hits."],
-        ["p1s2", "Link: Bloodied Blade (Rapid Attacks I + Rage I), Charged Slash (Elemental Armament I + Rage I), Sword Slash (Rage I + Brutality I), Intimidate (Tireless). Don’t put Brutality I on lightning skills."],
-        ["p1s3", "Swap to a 2H sword as soon as you find a clearly better base. Check vendors every few levels (new 2H bases around levels 6, 11, 16, 22, 28, 33, 36 per Mordarim, unconfirmed). Keep the 1H swords in a second weapon set."],
-        ["p1s4", "Grab Agnar (2H unique, level 9, gains cold damage per level) if you can get it: Mordarim calls it a set-for-the-campaign weapon. Source and drop route unconfirmed."],
-        ["p1s5", "Boots with movement speed whenever you see them; life and resistances on everything else."],
-        ["p1s6", "Act 2: finish Ascent to Power, kill Balbala, run the Trial of the Sekhemas with Balbala’s Barya, choose <strong>Master at Arms</strong> at the Ascension device and spend the first 2 points (see Ascendancy for the order; per-node costs are pending). Trial of Chaos in Act 3 is the alternative. Knight is the alternative class if the launch-day check goes badly."],
-        ["p1o1", "Optional: Spirit +30 from the Act 1 reward (Mordarim’s checklist, may include outdated entries) so War Banner is ready later.", true],
+        ["s1s1", "Start: <strong>Bloodied Blade</strong> (Rapid Attacks I, Rage I) + <strong>Charged Slash</strong> (Elemental Armament I + Lightning Attunement, or Controlled Destruction). Don’t put Brutality I on lightning skills."],
+        ["s1s2", "<strong>Clearfell:</strong> kill <strong>Beira of the Rotten Pack</strong> → +10% Cold Resistance. Mysterious Campsite: uncut skill gem → <strong>Sword Slash</strong> (Rage I, Brutality I) for bosses."],
+        ["s1s3", "<strong>Mud Burrow:</strong> kill <strong>The Devourer</strong> → uncut skill gem + support."],
+        ["s1s4", "<strong>Red Vale:</strong> the <strong>Refined Armaments</strong> always drop a level 5+ weapon base: craft it into your next sword (conquestcapped)."],
+        ["s1s5", "Level 7 (tier 3): <strong>Intimidate</strong> with Tireless. Press it before Sword Slash or Charged Slash on anything big."],
+        ["s1s6", "<strong>Hunting Grounds:</strong> kill <strong>Crowbell</strong> → +2 weapon set passive points."],
+        ["s1s7", "<strong>Freythorn:</strong> kill <strong>The King in the Mists</strong> → <strong>+30 Spirit</strong>: <strong>Herald of Blood</strong> (enemies explode on death; P4wnyhof, Ronarray) or Herald of Thunder (guides-factory)."],
+        ["s1s8", "Level 14 (tier 5): <strong>Perforate</strong> (Crescendo I or Magnified Area I) + <strong>Rending Dash</strong> (Concentrated Area, Brutality I or Cooldown Recovery I) for bosses: Perforate stacks bleeding, Rending Dash cashes it in (P4wnyhof)."],
+        ["s1s9", "<strong>Ogham Farmlands:</strong> Una’s Lute → +2 weapon set points. <strong>Ogham Manor:</strong> Candlemass → +20 maximum Life, then finish the act. Good place to stop."],
+        ["s1o1", "Optional: Earthrend (Upheaval I, Prolonged Duration I) + Blade Plunge (Burgeon I, Eroding Sands) at level 14 instead of Perforate, if you prefer the sand setup (guides-factory).", true],
+        ["s1o2", "Optional: Agnar (2H unique, level 9, gains cold damage per level) if it drops: Mordarim calls it a campaign weapon.", true],
       ],
       setups: [
-        card("Bloodied Blade (hold)", "2 supports", [mk("Bloodied Blade", "main"), mk("Rapid Attacks I"), mk("Rage I")]),
-        card("Charged Slash", "2 supports", [mk("Charged Slash", "main"), mk("Elemental Armament I"), mk("Rage I")]),
-        card("Sword Slash", "2 supports", [mk("Sword Slash", "main"), mk("Rage I"), mk("Brutality I")]),
-        card("Intimidate", "1 support", [mk("Intimidate", "main"), mk("Tireless")]),
+        card("Packs · hold, then press", "2 + 2 supports", [mk("Bloodied Blade", "main"), mk("Rapid Attacks I"), mk("Rage I"), mk("Charged Slash", "main"), mk("Elemental Armament I")]),
+        card("Bosses · from level 14", "bleed combo", [mk("Perforate", "main"), mk("Magnified Area I"), mk("Rending Dash", "main"), mk("Concentrated Area")]),
+        card("Before big hits", "1 support", [mk("Intimidate", "main"), mk("Tireless")]),
+        card("Spirit · after Freythorn", "—", [mk("Herald of Blood", "main")]),
       ],
-      note: `Setup from FGKorbyn21’s Mobalytics guide (Dec 8, work in progress, he says the supports are placeholders). Brutality I values ${O}. Item/gem names may differ slightly in game.`,
+      note: `Gems from P4wnyhof’s 1.0 guide (built on the real tree, updated act by act from launch day), Warlug and guides-factory, all Dec 10–11 ${U}. Zone rewards from the last Early Access checklist (0.5); 1.0 kept Acts 1–4 but moved the Interlude rewards ${U}. <strong>Tree:</strong> start at the bottom (Mercenary side): Attack Damage → two-handed area → <strong>Overwhelm</strong> (12 points) ${T}. Overwhelm needs a 2H sword: switch from 1H swords when you get there.`,
     },
     {
-      n: 2, title: "About level 22 · Acts 2–3", meta: "Cyclone",
-      intro: "At level 22 you can use a tier 7 gem: swap to Cyclone. It needs Blood or Sand Stance to be good. Master at Arms gives you ways to get that without a parry (see the steps).",
+      n: 2, title: "Blood of the Arena, then Cyclone", meta: "ascend ~20 · Cyclone ~22",
+      intro: "Ascend at the Sekhemas trial around level 20, then Cyclone becomes your clear at level 22–23. From here packs are: hold Cyclone, Herald of Blood explodes what dies. Bosses stay Perforate → Rending Dash.",
       steps: [
-        ["p2s1", "Put Cyclone in your main link. No creator has published Cyclone’s supports in text I could read: fill them from a launch-day PoB/Mobalytics guide and keep the stage 1 setup as a fallback. [PENDING]"],
-        ["p2s2", "Get Blood Stance without a parry. <strong>Option A:</strong> Formative Years → <em>Blood of the Arena</em> (your Physical Hits cause Blood Loss): P4wnyhof expects Bloodied Blade to then always enter Blood Stance, a two-button combo. [UNCONFIRMED, see Pending]. <strong>Option B:</strong> Defensive Styles → third option (Deflect the next Hit if you haven’t Deflected recently; it grants a Frenzy Charge). Spend that Frenzy Charge on Bloodied Blade or Sand Scour. <strong>Option C:</strong> dual 1H swords and hold Parry."],
-        ["p2s3", "Manifold Master (extra weapon set + free Weapon Mastery per set): set 1 = your Cyclone sword with <em>Pinpoint</em> (20% less movement speed penalty from using skills while moving, 20% increased cooldown recovery rate). Set 2 = a second sword for bossing (see stage 4). Costs not shown yet. [PENDING]"],
-        ["p2s4", "Check clear speed honestly in Act 2–3 maps. If it feels slow, see Fallbacks. Decide by about level 30."],
-        ["p2s5", "Second ascension (Act 3 Trial of Chaos or the next Sekhemas floor): continue Master at Arms nodes by the order in the Ascendancy section."],
-        ["p2o1", "Optional: Blade Conduit to make shocked ground for Cyclone (Mordarim) once you have it.", true],
+        ["s2s1", "<strong>Vastiri Outskirts:</strong> camp reward → uncut support gem."],
+        ["s2s2", "<strong>Traitor’s Passage:</strong> kill <strong>Balbala</strong> → <strong>Balbala’s Barya</strong> (trial key). The Bellchest here has an uncut skill gem. Check the <a href=\"#trial\">trial cheat sheet</a>."],
+        ["s2s3", "<strong>Trial of the Sekhemas</strong> (~level 20): choose <strong>Master at Arms</strong>, take Armour and Evasion → <strong>Formative Years</strong> → <strong>Blood of the Arena</strong>. Your physical hits now cause Blood Loss (leech + bleed engine). Good place to stop."],
+        ["s2s4", "Level 22–23 (tier 7): <strong>Cyclone</strong> with Burgeon I + Magnified Area I (P4wnyhof) or Rage I + Burgeon I + Close Combat I (Ronarray). Hold it; Herald of Blood does the rest."],
+        ["s2s5", "Save Orbs of Alchemy for a level 16 two-handed sword base in this act (conquestcapped). Highest physical damage wins."],
+        ["s2s6", "<strong>Keth:</strong> kill <strong>Kabala, Constrictor Queen</strong> → +2 weapon set points. <strong>Valley of the Titans:</strong> relic → <strong>+1 charm slot</strong>."],
+        ["s2s7", "<strong>Deshar:</strong> Final Letter to Shambrin → +2 weapon set points. <strong>Spires of Deshar:</strong> Sisters of Garukhan shrine → +10% Lightning Resistance."],
+        ["s2s8", `Tree: go left for <strong>Rage on melee hit</strong>, more area and damage, then <strong>Singular Purpose</strong> (40% two-handed damage, 16 points) ${T}. Kill the act boss. Good place to stop.`],
+        ["s2o1", "Optional: Parry into Blood Stance for a stronger Cyclone; not required with Blood of the Arena (P4wnyhof).", true],
       ],
       setups: [
-        card("Cyclone (Blood Stance)", "supports pending", [mk("Cyclone", "main"), mk("Supports: pending", "pend")]),
-        card("Ascendancy picks", "Master at Arms", [mk("Blood of the Arena", "node"), mk("Deflect → Frenzy Charge", "node"), mk("Manifold Master: Pinpoint", "node")]),
-        card("Keep from stage 1", "fallback", [mk("Bloodied Blade", "main"), mk("Charged Slash", "main")]),
+        card("Packs · from level 22–23", "2 supports", [mk("Cyclone", "main"), mk("Burgeon I"), mk("Magnified Area I")]),
+        card("Bosses", "unchanged", [mk("Perforate", "main"), mk("Rending Dash", "main"), mk("Intimidate", "main")]),
+        card("Ascendancy · points 1–2", "Master at Arms", [mk("Armour and Evasion", "node"), mk("Formative Years → Blood of the Arena", "node")]),
       ],
-      note: `Cyclone becomes a tier 7 gem at about level 22 (Korbyn, Wudijo). Cyclone was bugged at 2x damage in the LA preview, so expect weaker numbers. ${U} The ascendancy node wording is ${O} (see the nodes section); how they combine in play is my reading plus P4wnyhof’s, not tested.`,
+      note: `First pick follows P4wnyhof and guides-factory (Blood of the Arena first, for sustain). Ronarray takes Manifold Master first instead; guides-factory says swap if the first trial feels slow ${U}. Costs and connections ${T}.`,
+      html: `
+<article class="cp-card trial-sheet" id="trial"><p class="cp-kicker">Trial cheat sheet · Act 2</p><h3>Everything for the first ascension</h3>
+<ul class="checklist" data-group="trial">
+  <li><label><input type="checkbox" id="st-level"><span>Level <strong>~20</strong> and <strong>Balbala’s Barya</strong> in your inventory.</span></label></li>
+  <li><label><input type="checkbox" id="st-weapon"><span>Best sword you can get; a 2H with high physical damage if you’re already pathing to Overwhelm.</span></label></li>
+  <li><label><input type="checkbox" id="st-res"><span>Flasks topped up; resistances as high as you can manage.</span></label></li>
+  <li><label><input type="checkbox" id="st-supports"><span>Burgeon I and Magnified Area I spare for Cyclone at level 22–23.</span></label></li>
+</ul>
+<p><strong>In the trial:</strong> Bloodied Blade → Charged Slash for packs, Perforate → Rending Dash for the boss, Intimidate first.</p>
+<p><strong>At the Ascension device:</strong></p>
+<ol>
+  <li>Choose <strong>Master at Arms</strong>.</li>
+  <li>Point 1: <strong>Armour and Evasion</strong> (small). Point 2: <strong>Formative Years</strong>, pick <strong>Blood of the Arena</strong>.</li>
+  <li>Alternative (Ronarray): Passive Points → Manifold Master first, Ruin on your main set.</li>
+</ol>
+<p class="cp-rule">Then: keep leveling to 22–23 and cut Cyclone.</p>
+</article>`,
     },
     {
-      n: 3, title: "About level 31–32 · Acts 3–4", meta: "Echoing Strikes",
-      intro: "Echoing Strikes arrives around level 31–32 (Mordarim 31, Korbyn 32). It repeats a Strike twice at 50% less effectiveness, plus one repeat per Frenzy Charge spent. Blood Rage turns Rage into Frenzy Charges, and the Deflect option makes one on its own.",
+      n: 3, title: "Manifold Master and the Rage engine", meta: "second ascension",
+      intro: "The Trial of Chaos gives the third weapon set: Cyclone on set 1, a boss set on set 2. Blood Rage and Echoing Strikes join the boss rotation.",
       steps: [
-        ["p3s1", "Add Echoing Strikes to Cyclone/bossing. Cast it before the Strike; it is a buff and does not end your stance. Don’t spend it early."],
-        ["p3s2", "Build Rage with Raging Cry / Rage supports and feed Frenzy Charges (Blood Rage). Mordarim says Blood Rage is level 31, Korbyn says 42: the level is disputed, check your gem list."],
-        ["p3s3", "Frenzy Charge sustain is hard early: don’t depend on it for clear. If you took the Deflect option you get a charge each time you Deflect while not Deflected recently (P4wnyhof reads “recently” as about 4 s, unconfirmed)."],
-        ["p3s4", "Level 30 checkpoint: keep the sword Duelist only if clear and defences feel fine; otherwise switch now (Hooded One reshape gems for gold, tree refund is free)."],
-        ["p3o1", "Optional: Warcry mastery Ruin on your bossing set (Warcries Empower an additional Attack) when Intimidate + Infernal Cry are both in the rotation.", true],
+        ["s3s1", "<strong>Jungle Ruins:</strong> Mighty Silverfist → +2 weapon set points. <strong>Venom Crypts:</strong> Venom Vial to Servi → 25% increased Stun Threshold."],
+        ["s3s2", "<strong>Chimeral Wetlands:</strong> kill <strong>Xyclucian</strong> → <strong>Chimeral Inscribed Ultimatum</strong> (Trial of Chaos key)."],
+        ["s3s3", "<strong>Trial of Chaos:</strong> Passive Points (+1 passive point) → <strong>Manifold Master</strong>. Masteries are free: <strong>Ruin</strong> on the Cyclone set (Strikes splash), <strong>Conviction</strong> on the boss set (physical hits are Lucky). Ronarray adds Determination on the third. Good place to stop."],
+        ["s3s4", "Add <strong>Blood Rage</strong> (Cooldown Recovery I, Charge Profusion I), <strong>Echoing Strikes</strong> (Prolonged Duration I) and <strong>Blade Conduit</strong> (Rapid Attacks I, Prolonged Duration I) as they unlock (P4wnyhof)."],
+        ["s3s5", "Boss rotation now: Charged Slash → Intimidate → Perforate (spam) → Rending Dash → repeat (P4wnyhof)."],
+        ["s3s6", "<strong>Jiquani’s Machinarium:</strong> Blackjaw → +10% Fire Resistance. <strong>Azak Bog:</strong> Ignagduk → <strong>+30 Spirit</strong> + Spirit gem. <strong>Aggorat:</strong> Sacrificial Heart → +2 weapon set points."],
+        ["s3s7", "Tree: down the middle to max Rage (P4wnyhof). <strong>Level 30 check:</strong> clear and defence feel fine? Keep going. If not, see Fallbacks (the tree refund is free)."],
+        ["s3o1", "Optional: Molten Vault (Mektul → reforging bench).", true],
       ],
       setups: [
-        card("Boss / elite burst", "pending supports", [mk("Echoing Strikes", "main"), mk("Cyclone", "main"), mk("Blood Rage", "main")]),
-        card("Rage engine", "pending supports", [mk("Raging Cry", "main"), mk("Rage supports: pending", "pend")]),
+        card("Set 1 · clear", "Ruin", [mk("Cyclone", "main"), mk("Herald of Blood", "main")]),
+        card("Set 2 · bosses", "Conviction", [mk("Perforate", "main"), mk("Rending Dash", "main"), mk("Echoing Strikes", "main"), mk("Blood Rage", "main")]),
+        card("Ascendancy · points 3–4", "Master at Arms", [mk("Passive Points", "node"), mk("Manifold Master", "node")]),
       ],
-      note: `Mordarim’s level 31 plan: Blood Rage + Echoing Strikes with Raging Cry / Rage III, Cyclone with Blade Conduit shocked ground. Supports not final. ${U}`,
+      note: `Manifold Master turns 6 main-tree points into weapon-set points and gives back 1 ${T}. Act 3 rewards from the 0.5 checklist ${U}.`,
     },
     {
-      n: 4, title: "About level 41–42 · Act 4 → Acts 5–6 → maps", meta: "Worldcutter",
-      intro: "Worldcutter (2H sword only) comes around level 41–42 (Mordarim 41, Korbyn 42): three stages, each adding +200% more damage on a 2.67 s swing. With the third weapon set you can keep a dedicated boss sword ready.",
+      n: 4, title: "Worldcutter on the boss set", meta: "Act 4 · third ascension",
+      intro: "A second two-handed sword on weapon set 2 carries Worldcutter (2H sword only, about level 41–42): three channel stages, each adding damage. Ready Stance → Echoing Strikes → Worldcutter.",
       steps: [
-        ["p4s1", "Add Worldcutter as your boss skill. Blood Stance gives it Blood Ground that Cyclone can absorb."],
-        ["p4s2", "Boss rotation (Mordarim, six buttons, trim to what you like): Standard → Intimidate → Blood Rage → Sand Scour → Infernal Cry → Echoing Strikes → Worldcutter. Without the Knight you have no Standard: skip it."],
-        ["p4s3", "Boss set: second 2H sword in weapon set 2 with Ruin (warcries empower an additional attack, Strikes splash, Glory on kill). Swap to it for the Intimidate / Infernal Cry / Echoing Strikes / Worldcutter burst. P4wnyhof does the same: “Worldcutter nuking in a weapon set”."],
-        ["p4s4", "Entering maps: re-check gear (resistances, life, move speed), then re-read the Pending list for final numbers."],
-        ["p4o1", "Optional: a spare weapon in set 3 plus a weapon throw from Lessons in War (Conduit of the Stormy Seas with Lightning Strikes: Strikes you use inside the Conduit’s radius also trigger a Brinerot Arc). You cannot attack with the thrown weapon until recalled, so only with a spare weapon. Level 64 skill requirement unconfirmed.", true],
+        ["s4s1", "<strong>Isle of Kin:</strong> Blind Beast → Greater Rune. <strong>Journey’s End:</strong> Omniphobia (with the Dark Mists) → +2 weapon set points."],
+        ["s4s2", `<strong>Whakapanu Island:</strong> Great White One → permanent choice: read both and take the Life/defence one that suits a life build. ${U}`],
+        ["s4s3", "<strong>Halls of the Dead:</strong> three trials → resistance tattoo. <strong>Trial of the Ancestors:</strong> Yama the White → +2 weapon set points. <strong>Abandoned Prison:</strong> Goddess of Justice → Life flask recovery."],
+        ["s4s4", "Second 2H sword on weapon set 2: <strong>Worldcutter</strong> (Burgeon I, Heavy Swing) with Echoing Strikes. Boss burst: Ready Stance → Echoing Strikes → hold Worldcutter to full stages, only during a stun or an opening."],
+        ["s4s5", `<strong>Third ascension</strong>: Armour and Evasion → <strong>Defensive Styles</strong>. Option 2 pairs with Blood of the Arena; option 3 (Deflect) feeds Frenzy Charges for Echoing Strikes (guides-factory). Where the third key sits in 1.0 is ${PEND}.`],
+        ["s4s6", `Tree: more physical damage, sword attack speed, and <strong>Ready to Strike</strong> (25% reduced movement penalty while Readied) ${T}. Cap resistances, then finish the act. Good place to stop.`],
+        ["s4o1", "Optional: Eye of Hinekora (+5% max Mana), Singing Caverns clam (all-res amulet), Arastas bells.", true],
       ],
       setups: [
-        card("Boss combo", "pending supports", [mk("Worldcutter", "main"), mk("Echoing Strikes", "main"), mk("Intimidate", "main"), mk("Infernal Cry", "main")]),
-        card("Stance setup", "—", [mk("Sand Scour", "main"), mk("Blood Rage", "main"), mk("Blood of the Arena", "node")]),
-        card("Weapon sets (Manifold Master)", "3 sets", [mk("Set 1: Cyclone sword + Pinpoint", "node"), mk("Set 2: boss sword + Ruin", "node"), mk("Set 3: optional", "pend")]),
+        card("Set 2 · boss burst", "Conviction", [mk("Echoing Strikes", "main"), mk("Worldcutter", "main"), mk("Burgeon I"), mk("Heavy Swing")]),
+        card("Set 1 · clear", "Ruin", [mk("Cyclone", "main"), mk("Herald of Blood", "main")]),
+        card("Ascendancy · points 5–6", "Master at Arms", [mk("Armour and Evasion", "node"), mk("Defensive Styles", "node")]),
       ],
-      note: `Worldcutter was overtuned in the LA preview (Mordarim: expect a substantially nerfed version). Skill levels and supports are ${PEND}. Masteries must be different per set (Maxroll’s reading of GGG’s wording, ${U}).`,
+      note: `Worldcutter was overtuned in the LA preview (Mordarim: expect it nerfed) ${U}. Act 4 rewards from the 0.5 checklist ${U}.`,
+    },
+    {
+      n: 5, label: "5–6", title: "New acts, then maps", meta: "route pending",
+      intro: "Acts 5 and 6 are new in 1.0 and have no route yet. Take every permanent reward you see (Spirit, resistances, passive points, life) and expect the old Interlude rewards to show up here.",
+      steps: [
+        ["s5s1", "Before Act 5: resistances capped, life on every slot, movement speed boots."],
+        ["s5s2", `Take every permanent reward; note where they were so this page can be updated ${PEND}.`],
+        ["s5s3", "<strong>Fourth ascension:</strong> Attack Damage → <strong>Traditions of Combat → Karui Artefacts</strong> (+200 maximum Life). Vaal Artefacts instead if you go heavy bleed."],
+        ["s5s4", "Full boss rotation (guides-factory): Intimidate → Bloodied Blade / Charged Slash to shock → Sand Scour or Sword Slash until Primed for Stun → heavy stun → Blood Rage + Echoing Strikes → full Worldcutter."],
+        ["s5s5", "Entering maps: re-check gear, then the <a href=\"#pending\">Pending list</a> against live poe.ninja data."],
+        ["s5o1", "Optional: Lessons in War (Conduit of the Stormy Seas + Lightning Strikes) instead of Traditions of Combat, only with a spare weapon.", true],
+      ],
+      setups: [
+        card("Ascendancy · points 7–8", "Master at Arms", [mk("Attack Damage", "node"), mk("Traditions of Combat: Karui", "node")]),
+        card("Mapping", "one button", [mk("Cyclone", "main"), mk("Herald of Blood", "main")]),
+      ],
+      note: `Endgame uniques creators plan around: The Taming, Berek’s Grip / Pass, Birth of Fury, Atziri’s Acuity (Ronarray, Warlug) ${U}.`,
     },
   ],
   after: [
@@ -217,16 +269,16 @@ export default {
   <li><strong>Sceptic notes (mine):</strong> nobody has tested it; the “Requires: Level 64” worry is resolved (the export lists the skills at level 1 with no level requirement ${T}); Blood Stance via Blood Loss is an assumption; a thrown weapon can’t attack until recalled; the Knight has the only hands-on footage.</li>
 </ul>
 <h3>Suggested order (Master at Arms), with the real costs</h3>
-<p class="note">Costs and connections from ${GGG} ${T}. The order is my suggestion, <strong>not creator-confirmed</strong>.</p>
+<p class="note">Costs and connections from ${GGG} ${T}. <strong>Updated Dec 11:</strong> order now follows P4wnyhof and guides-factory (Blood of the Arena first); Ronarray takes Manifold Master first ${U}.</p>
 <div class="tbl-wrap"><table class="tbl">
 <thead><tr><th>Ascension</th><th>Points</th><th>Take</th><th>Why</th></tr></thead>
 <tbody>
-<tr class="hl-row"><td>1 · Act 2 trial (~21)</td><td>2</td><td><strong>Passive Points</strong> (grants 1 passive point) → <strong>Manifold Master</strong></td><td>Third weapon set and <strong>one free Weapon Mastery per set</strong>. <em>Ruin</em> (“Strikes deal Splash Damage”) on your main set makes Bloodied Blade, Charged Slash and later Cyclone clear packs from level 21. Cost: 6 main-tree points become weapon-set points (you get 1 back from the small node).</td></tr>
-<tr><td>2 · Act 3</td><td>2</td><td>Armour and Evasion → <strong>Formative Years</strong></td><td>Blood of the Arena (Physical Hits cause Blood Loss, leech) for sustain, or Sand of the Dunes for a Sand Stance build. Also unlocks the two notables below.</td></tr>
-<tr><td>3</td><td>2</td><td>Armour and Evasion → <strong>Defensive Styles</strong></td><td>Deflect option (Frenzy Charge on Deflect, for Echoing Strikes and Blood Stance without parry), or the Rage option if you stack Rage.</td></tr>
+<tr class="hl-row"><td>1 · Act 2 trial (~20)</td><td>2</td><td>Armour and Evasion → <strong>Formative Years: Blood of the Arena</strong></td><td>Your physical hits cause Blood Loss: life leech and a bleed engine with no Parry needed. Sustain is what a melee campaign needs most.</td></tr>
+<tr class="hl-row"><td>2 · Act 3 Trial of Chaos</td><td>2</td><td>Passive Points (+1 point) → <strong>Manifold Master</strong></td><td>Third weapon set and a free Weapon Mastery per set: <em>Ruin</em> on the Cyclone set (Strikes splash), <em>Conviction</em> on the boss set. Costs 6 main-tree points as weapon-set points (1 back).</td></tr>
+<tr><td>3</td><td>2</td><td>Armour and Evasion → <strong>Defensive Styles</strong></td><td>Option 2 pairs with Blood of the Arena; Deflect option feeds Frenzy Charges for Echoing Strikes.</td></tr>
 <tr><td>4</td><td>2</td><td>Attack Damage (15%) → <strong>Traditions of Combat</strong></td><td>Karui Artefacts: +200 maximum Life. Vaal Artefacts if you go heavy bleed.</td></tr>
 </tbody></table></div>
-<p><strong>Masteries with three sets:</strong> <em>Ruin</em> on the Cyclone/clear set, <em>Conviction</em> (Physical damage with Hits is Lucky, Final Strikes twice) on the Worldcutter boss set, <em>Pinpoint</em> (20% less movement penalty while using skills, 20% cooldown recovery) on the third. Masteries are free to allocate ${T}.</p>
+<p><strong>Masteries with three sets:</strong> <em>Ruin</em> on the Cyclone/clear set, <em>Conviction</em> (Physical damage with Hits is Lucky, Final Strikes twice) on the boss set (P4wnyhof, Ronarray), and <em>Determination</em> (Ronarray) or <em>Pinpoint</em> (20% less movement penalty while using skills) on the third. Masteries are free to allocate ${T}.</p>
 <p><strong>Lessons in War</strong> (weapon throws) costs 2 more (Attack Speed → Lessons in War) and doesn’t fit with the four above. Swap Traditions of Combat for it only if you carry a spare weapon.</p>
 <h3>Knight as alternative (old order, unchanged)</h3>
 <p class="note">Knight nodes were not changed in GGG’s Dec 8 or Dec 10 updates ${O}. Each Knight notable is also 2 points (small node + notable); Oathsworn sits behind Honourbound and Lead the Crusade behind Bannerlord or Glorious Entrance ${T}. Order: <strong>Esteemed Mentor (Squire)</strong> + <strong>Bannerlord (Vaal Standard)</strong> first, then Honourbound and the boss-damage node, Liberator’s Chariot last. Details: Esteemed Mentor → Summon Squire (a companion one level below you; GGG: “also really good as a support class for a traditional sword build”), Bannerlord (one of five Standards; Vaal makes Blood Fields, about 30–35% extra physical per Karn/Wudijo), Honourbound (Valour, waves of about 270% attack damage per Karn), Glorious Entrance → Liberator’s Chariot (558% attack damage at level 15, notes image). Banner changes ${O}: 100 Glory per banner, 10 s duration, one per type, half the Glory per hit, 50% less Glory from Unique monsters.</p>
@@ -384,7 +436,7 @@ export default {
 <tr><td><strong>Knight (same sword build)</strong> — Squire + Vaal Standard</td><td>Stay on the same skills if Master at Arms disappoints on launch day; the Knight was not changed in the Dec 8 / Dec 10 updates</td><td>Banners need 100 Glory, last 10 s, one per type, half Glory per hit, 50% less from Unique monsters</td><td>Medium (the only one with hands-on footage)</td></tr>
 <tr><td><strong>Shield Wall Warbringer</strong> — Warrior, the safest melee start after the notes</td><td>Still melee, but blocks and totems carry the defence, so gear matters less</td><td>Shield Wall attack time 1 s (was 1.25 s); Wooden Wall sends 30% of hit damage to the nearest Totem (was 20%); small block passives 8% (was 6%) (geekyinc summary of the notes) ${U}</td><td>Medium-high</td></tr>
 <tr><td><strong>Mace Titan / Warbringer</strong> — Warrior, Boneshatter or Earthshatter/Sunder</td><td>Cheap, solid, maces lost their attack-speed penalty</td><td>Boneshatter, Earthquake, Earthshatter, Forge Hammer, Sunder at 100% base speed; Boneshatter gives Endurance Charges on stun; Sunder animation more fluid</td><td>Medium</td></tr>
-<tr><td><strong><a href="/poe2/djinn-disciple">Djinn Disciple</a></strong> — keep playing the weekend character</td><td>If the sword isn’t clicking, there is no shame in pushing the Djinn into maps instead</td><td>Campaign untouched; endgame lost Archon of Undeath and Muster (see its page)</td><td>High for the campaign</td></tr>
+<tr><td><strong><a href="/poe2/djinn-disciple">Djinn Disciple</a></strong> — the backup character</td><td>If the sword isn’t clicking, there is no shame in pushing the Djinn into maps instead</td><td>Campaign untouched; endgame lost Archon of Undeath and Muster (see its page)</td><td>High for the campaign</td></tr>
 </tbody></table></div>
 <p class="note">Druid and Monk fallbacks were dropped on purpose (Phil doesn’t want to play them). The full starter shortlist and avoid list are on the <a href="/poe2#shortlist">PoE 2 plan page</a>. Re-check with real poe.ninja data before switching.</p>`,
     },

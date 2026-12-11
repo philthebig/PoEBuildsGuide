@@ -10,13 +10,13 @@ export default {
   hero: {
     eyebrow: "Path of Exile 2 · Full Release 1.0 · Conquerors of Wraeclast",
     title: "PoE 2 1.0 launch plan",
-    lede: "Two characters for a dad’s launch week: a <strong>safe Djinn summoner for the weekend</strong>, then the <strong>sword Duelist mid-week</strong>, once the passive tree, PoBs and a few days of ladder data exist. Monk and Druid are left out on purpose.",
-    pills: ["PoE 2 only", "Patch 1.0.0", "Softcore trade", "Launch Fri Dec 11 · 2 PM Toronto", "Updated Dec 10 2026"],
+    lede: "Launch plan: start with the <strong>sword Duelist</strong> (Master at Arms, Cyclone → Worldcutter). The <strong>Djinn summoner</strong> is the safe backup if swords don’t click by the level 30 check. Monk and Druid are left out on purpose.",
+    pills: ["PoE 2 only", "Patch 1.0.0", "Softcore trade", "Launch Fri Dec 11 · 2 PM Toronto", "Updated Dec 11 2026"],
   },
   plan: [
-    ["Fri–Sun", "Djinn Disciple", "Level through the campaign in short sessions. Minions tank, little gear needed, no 1.0 unknowns in the campaign."],
-    ["Mon–Wed", "Check the data", "Tree export, first PoBs, poe.ninja class shares and day-1 hotfixes. Tick the sword page’s verification list."],
-    ["Mid-week", "Sword Duelist", "Start the Cyclone / Worldcutter Duelist (Master at Arms, Knight alternative) if the data backs it; otherwise push the Djinn into maps."],
+    ["Fri–Sun", "Sword Duelist", "Level act by act with the bottom bar. Blood of the Arena at the first trial (~20), Cyclone at 22–23. P4wnyhof updates his tree live, act by act."],
+    ["Level 30", "Honest check", "Clear and defence feel fine? Keep going. If not, the tree refund is free: switch skills, or start the Djinn backup."],
+    ["Mid-week", "Check the data", "poe.ninja class shares, day-1 hotfixes and the sword page’s Pending list. Fill in the Act 5–6 route as you go."],
   ],
   sections: [
     {
@@ -37,7 +37,7 @@ export default {
   <li><label><input type="checkbox" id="pf-reg"><span>Registered on pathofexile2.com (existing Early Access players have to register too, per GGG, Oct 19 2026). It also unlocks the free launch rewards.</span></label></li>
   <li><label><input type="checkbox" id="pf-dl"><span>Update/download started after realms go down (Fri Dec 11, 2 AM Toronto), so it’s ready by 2 PM.</span></label></li>
   <li><label><input type="checkbox" id="pf-filter"><span>Loot filter ready (FilterBlade) before you log in.</span></label></li>
-  <li><label><input type="checkbox" id="pf-first"><span>First character: <a href="/poe2/djinn-disciple">Djinn Disciple</a> (Sorceress) in <strong>Conquerors of Wraeclast (softcore)</strong>.</span></label></li>
+  <li><label><input type="checkbox" id="pf-first"><span>First character: <a href="/poe2/sword-knight">sword Duelist</a> in <strong>Conquerors of Wraeclast (softcore)</strong>.</span></label></li>
 </ul>`,
     },
     {
@@ -47,10 +47,10 @@ export default {
 <div class="tbl-wrap"><table class="tbl">
 <thead><tr><th>#</th><th>Build</th><th>Campaign</th><th>Endgame</th><th>What 1.0 did</th><th>Confidence</th></tr></thead>
 <tbody>
-<tr class="hl-row"><td>1</td><td><strong><a href="/poe2/djinn-disciple">Djinn Disciple of Varashta</a></strong> (Sorceress) — weekend pick</td><td>5</td><td>3.5</td><td>Campaign untouched; Archon of Undeath and Muster now Undead-only, so the endgame lost its biggest multipliers ${O}. Creators: “nerfed, but still strong”, “very tanky”.</td><td>High (campaign), medium (endgame)</td></tr>
+<tr class="hl-row"><td>1</td><td><strong><a href="/poe2/djinn-disciple">Djinn Disciple of Varashta</a></strong> (Sorceress) — backup</td><td>5</td><td>3.5</td><td>Campaign untouched; Archon of Undeath and Muster now Undead-only, so the endgame lost its biggest multipliers ${O}. Creators: “nerfed, but still strong”, “very tanky”.</td><td>High (campaign), medium (endgame)</td></tr>
 <tr><td>2</td><td>Lightning Arrow Deadeye (Ranger)</td><td>4</td><td>4</td><td>Lightning Arrow attack speed raised to 100% of base; Fubgun’s 1.0 leveling guide (Dec 7) is the consensus Ranger pick. Squishy early. ${U}</td><td>Medium-high</td></tr>
 <tr><td>3</td><td>Shield Wall Warbringer (Warrior)</td><td>4.5</td><td>3</td><td>Every Warbringer change is a buff: Shield Wall attack time 1 s (was 1.25 s), more damage to Totems, block passives 8% (was 6%). ${U}</td><td>Medium-high</td></tr>
-<tr class="hl-row"><td>4</td><td><strong><a href="/poe2/sword-knight">Sword Duelist</a></strong> (Master at Arms / Knight) — mid-week pick</td><td>4?</td><td>4?</td><td>Brand-new class: guides are works in progress, gear-hungry (elemental rings for Cyclone). Tree out since Dec 10: Master at Arms costs confirmed, no creator PoBs yet.</td><td>Low (no live data)</td></tr>
+<tr class="hl-row"><td>4</td><td><strong><a href="/poe2/sword-knight">Sword Duelist</a></strong> (Master at Arms / Knight) — launch pick</td><td>4?</td><td>4?</td><td>Brand-new class: guides are works in progress, gear-hungry (elemental rings for Cyclone). Tree out since Dec 10: Master at Arms costs confirmed, no creator PoBs yet.</td><td>Low (no live data)</td></tr>
 <tr><td>5</td><td>Galvanic Rounds crossbow (Mercenary)</td><td>4</td><td>3.5</td><td>Galvanic Rounds damage greatly increased, with chaining beams; the guide is built to work with bad gear. Mercenary was reworked, so check the tree. ${U}</td><td>Medium</td></tr>
 <tr><td>6</td><td>Essence Drain / Contagion Lich (Witch)</td><td>4</td><td>3</td><td>Contagion now spreads each poison to one enemy and has 20% more area (was 50%) ${O}; Essence Drain scales better late.</td><td>Medium</td></tr>
 <tr><td>7</td><td>Infiltrator / Assassin (Shadow)</td><td>?</td><td>?</td><td>New class, zero live data; Eclipse Assassin is described as powerful but complex.</td><td>Low</td></tr>
