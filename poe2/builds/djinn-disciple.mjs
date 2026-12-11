@@ -10,6 +10,8 @@ const NOTES = a("https://pathofexile2.com/community/post/683", "official 1.0.0 p
 const DEF = a("https://mobalytics.gg/poe-2/builds/definitiv-guide-to-varashta-sorceress-the-perfect-allrounder", "Definitiv’s 1.0 guide");
 const LILY = a("https://mobalytics.gg/poe-2/builds/djinn-sorceress-end-game", "ds_lily’s 1.0 endgame guide");
 
+const GGG = a("https://github.com/grindinggear/poe2-skilltree-export", "GGG’s official tree export");
+const T = '<span class="tag tag-off" title="Read from GGG’s official passive tree export (1.0.0 preview, Dec 10 2026)">TREE DATA</span>';
 const mk = (name, kind = "sup") => ({ name, kind });
 const card = (slot, tag, gems) => ({ slot, nlink: tag, gems });
 
@@ -28,7 +30,7 @@ export default {
   // Fill with the creator's 1.0 build planner URL on launch day; null shows a "pending" pill in the hero.
   planner: null,
   quickLinks: [["trial", "Trial cheat sheet"], ["bossing", "Boss rotation"]],
-  levelingIntro: `Act by act, zone by zone. The bar at the bottom of the screen always shows your current act, the next step and your skills: press <strong>✓ Done</strong> as you go. Every act ends at a good place to stop. Bold zones have a permanent reward. The 1.0 passive tree is not published yet, so there are no point-by-point tree lists; use the creator’s planner once it is updated. ${PEND}`,
+  levelingIntro: `Act by act, zone by zone. The bar at the bottom of the screen always shows your current act, the next step and your skills: press <strong>✓ Done</strong> as you go. Every act ends at a good place to stop. Bold zones have a permanent reward. Passive notables to aim for are in <a href="#tree">Passive tree</a> (official data); a full point-by-point tree waits for the creator planner ${PEND}.`,
   hero: {
     eyebrow: "Path of Exile 2 · Full Release 1.0 · Conquerors of Wraeclast",
     title: "Djinn Disciple of Varashta",
@@ -83,7 +85,7 @@ export default {
 <dt>Spirit</dt><dd>Djinn are persistent minions in your presence; Spirit goes to cheap persistent minions that body-block (Skeletal Snipers/Clerics) and, later, auras. Check the in-game Spirit cost of the Djinn when you ascend ${PEND}</dd>
 <dt>Defence</dt><dd>Energy Shield, resistances, minions in front of you; later The Fourth Teaching / Sacred Rituals and possibly Chaos Inoculation</dd>
 <dt>Buttons</dt><dd>Creators call it “button-heavy”: 3–5 command skills. It also works well on controller (Definitiv) ${U}</dd>
-<dt>Biggest risks</dt><dd>Endgame damage ceiling is lower than in Early Access; tree changes unknown until launch ${PEND}; Navira’s map clear needs a Chilled Ground setup and some budget</dd>
+<dt>Biggest risks</dt><dd>Endgame damage ceiling is lower than in Early Access; no creator PoB on the 1.0 tree yet ${PEND}; Navira’s map clear wants extra Chilled Ground (Frost Nexus) and some budget</dd>
 </dl>
 <h3>How the Djinn work</h3>
 <ul>
@@ -95,11 +97,47 @@ export default {
 <div class="tbl-wrap"><table class="tbl">
 <thead><tr><th>Djinn</th><th>Skill</th><th>What it does</th><th>When</th></tr></thead>
 <tbody>
-<tr><td rowspan="2"><strong>Kelari</strong>, the Tainted Sands</td><td>Kelari’s Brutality</td><td>Multi-hit area attack on a short cooldown: your pack clear in the campaign</td><td>Act 2 (Barya of Kelari)</td></tr>
-<tr><td>Kelari’s Deception</td><td>Big burst; hold it on bosses. Hits apply Critical Weakness. P4wnyhof reports consecutive casts ramp up to 300% damage ${U}</td><td>Act 2 (second point)</td></tr>
-<tr><td><strong>Navira</strong>, the Last Mirage</td><td>Navira’s Fracturing</td><td>Shatters Chilled Ground under enemies for screen-wide clear, 5 s cooldown. Needs Chilled Ground first (Kelari’s Deception + Frost Nexus support, or Ice Nova) ${U}</td><td>Third ascension or later</td></tr>
-<tr><td><strong>Ruzhan</strong>, the Blazing Sword</td><td>Ruzhan’s Gambit (was Ruzhan’s Trap)</td><td>Your self-cast spells trigger his sword swing, which applies Exposure; Gambit places fire traps that become tornadoes. Good on stationary bosses and mechanics (poe-vault, 0.5.5) ${U}</td><td>Second ascension option</td></tr>
-</tbody></table></div>`,
+<tr><td rowspan="2"><strong>Kelari</strong>, the Tainted Sands (physical)</td><td>Kelari’s Brutality <em>(comes with Barya of Kelari)</em></td><td>Piercing projectile that leaves 12 erupting blades; Maims. 5 s cooldown, 2 uses. Kelari’s hits apply Critical Weakness and have +50% critical damage bonus ${T}. Your pack clear in the campaign.</td><td>Act 2</td></tr>
+<tr><td>Kelari’s Deception</td><td>Blast at the target that leaves a clone; casting again while a clone lives makes it explode. <strong>50% more damage per consecutive use, up to 300%</strong>; 5 s cooldown, 3 uses ${T}. Hold it on bosses.</td><td>Act 2 (second point)</td></tr>
+<tr><td rowspan="2"><strong>Navira</strong>, the Last Mirage (cold)</td><td>Navira’s Embrace <em>(comes with Barya of Navira)</em></td><td>Bubble that absorbs 70% of damage from enemies outside it and leaves <strong>Chilled Ground for 6 s</strong>; 15 s cooldown. Every Navira command also gives nearby allies 10% increased Mana Regeneration ${T}.</td><td rowspan="2">Second or third ascension</td></tr>
+<tr><td>Navira’s Fracturing</td><td>Fractures Chilled Ground with enemies on it within 6 m: big cold hit, 200% more Freeze buildup; 5 s cooldown ${T}. Embrace gives it ground every 15 s; guides add Frost Nexus on Kelari’s Deception for ground in between ${U}.</td></tr>
+<tr><td rowspan="2"><strong>Ruzhan</strong>, the Blazing Sword (fire)</td><td>Ruzhan’s Brand <em>(comes with Barya of Ruzhan)</em></td><td>Passive part: Ruzhan swings (Ruzhan’s Zealotry, applies Exposure) when you use a damaging skill, and deals 10% more damage per damaging skill you used recently. Command: a brand that detonates after 3 s, 50% more damage against Burning enemies ${T}.</td><td rowspan="2">Second ascension option</td></tr>
+<tr><td>Ruzhan’s Gambit (was Ruzhan’s Trap)</td><td>He hurls his greatsword and leaves 8 runes; enemies stepping on one get a fire tornado. 8 s cooldown ${T}. Good on bosses that stand still and on mechanics.</td></tr>
+</tbody></table></div>
+<p class="note">Each Djinn has two more skills you can take instead (Kelari’s Judgement / Malediction, Navira’s Well / Oasis, Ruzhan’s Reckoning / Fury) ${T}; this plan doesn’t use them.</p>`,
+    },
+    {
+      id: "tree", title: "Passive tree (official data, Dec 10)",
+      html: `
+<p class="note">GGG published the 1.0 tree on Dec 10 at 7:12 PM Toronto (${GGG}, labelled “1.0.0 preview”). Everything tagged ${T} below is read straight from it. Point counts are the shortest path from the Witch/Sorceress start, counting the notable. There is no creator PoB for 1.0 yet, so the order is my reading of the tree: check it against the creator planner once it is out ${PEND}.</p>
+<h3>Ascendancy: what 8 points buy ${T}</h3>
+<div class="tbl-wrap"><table class="tbl">
+<thead><tr><th>Pick</th><th>Cost</th><th>Path</th></tr></thead>
+<tbody>
+<tr class="hl-row"><td>Kelari (Barya + Kelari’s Deception)</td><td>2</td><td>Barya of Kelari sits on the start; each Djinn skill hangs off its Barya.</td></tr>
+<tr><td>Second Djinn (Barya + one skill)</td><td>2</td><td>Same shape for Navira and Ruzhan.</td></tr>
+<tr><td>The Fourth Teaching</td><td>2</td><td>20% increased max Energy Shield, then the notable: 40% more ES Recharge Rate on Low ES, −1 s to base ES recharge delay.</td></tr>
+<tr><td>Sacred Rituals</td><td>+2 after Fourth Teaching</td><td>Another 20% ES node, then: 60% of current ES added to Armour for physical damage reduction.</td></tr>
+<tr><td>Baryanic Leylines / Varashta’s Intuition / Instruments of Power</td><td>2 each</td><td>Time-Lost jewel radius / elemental damage taken from Mana first / Focus with a Staff.</td></tr>
+</tbody></table></div>
+<p><strong>So the plan is:</strong> Kelari (2) → second Djinn (2) → third Djinn (2) → Energy Shield + The Fourth Teaching (2). <strong>Sacred Rituals doesn’t fit</strong> with three Djinn; take it only if you drop the third Djinn.</p>
+<h3>Main tree: notables worth heading for ${T}</h3>
+<div class="tbl-wrap"><table class="tbl">
+<thead><tr><th>Points</th><th>Notable</th><th>What it gives</th></tr></thead>
+<tbody>
+<tr><td>5</td><td>Pure Energy</td><td>30% increased maximum Energy Shield, +10 Intelligence</td></tr>
+<tr><td>7</td><td>Dampening Shield / Rapid Recharge</td><td>28% ES and ES added to Stun/Ailment Threshold / faster ES recharge</td></tr>
+<tr><td>10</td><td>Emboldening Lead</td><td>Minions deal 30% increased damage if <em>you</em> have Hit recently: keep a cheap spell in your rotation</td></tr>
+<tr><td>10</td><td>Melding</td><td>40% increased maximum ES, 10% reduced maximum Mana</td></tr>
+<tr><td>12</td><td>Deadly Swarm / Necrotised Flesh</td><td>Minion damage / minion life (helps the body-blockers, Djinn are invulnerable)</td></tr>
+<tr class="hl-row"><td>14</td><td>Hidden Hand</td><td>35% surpassing chance for a Puppet Master stack whenever you use a Command skill</td></tr>
+<tr class="hl-row"><td>15</td><td>At your Command</td><td>Minions deal 10% increased Command damage <strong>per type of Persistent Minion in your Presence</strong>: still rewards a few cheap minion types even without Muster</td></tr>
+<tr><td>15</td><td>Armed Force</td><td>Minions deal 30% increased Physical damage (Kelari is physical)</td></tr>
+<tr><td>15</td><td>Growing Swarm</td><td>Minions have 20% increased Area of Effect and Cooldown Recovery Rate (whether that speeds up commands is ${U})</td></tr>
+<tr><td>16</td><td>Endless Dance</td><td>15% Mana Cost Efficiency of Command skills, +1 maximum Puppet Master stacks</td></tr>
+<tr><td>16</td><td>Necromantic Talisman (keystone)</td><td>Your amulet’s bonuses apply to minions instead of you: endgame only</td></tr>
+</tbody></table></div>
+<p class="note">Leveling order I’d use: Pure Energy and Dampening Shield while you’re still a caster, then Emboldening Lead, Deadly Swarm and Armed Force right after the Act 2 respec, Hidden Hand and At your Command next, Melding when Energy Shield starts to matter.</p>`,
     },
     {
       id: "dad-mode", title: "Short-session tips",
@@ -185,19 +223,19 @@ export default {
         ["a3s1", "<strong>Jungle Ruins:</strong> kill <strong>Mighty Silverfist</strong> → +2 weapon set passive points."],
         ["a3s2", "<strong>Venom Crypts:</strong> bring the <strong>Venom Vial</strong> to Servi → pick <strong>25% increased Stun Threshold</strong>."],
         ["a3s3", "<strong>Chimeral Wetlands:</strong> kill <strong>Xyclucian</strong> → <strong>Chimeral Inscribed Ultimatum</strong>, the key for the <strong>Trial of Chaos</strong>."],
-        ["a3s4", "<strong>Trial of Chaos</strong> (second ascension). <strong>A (simple):</strong> Barya of Ruzhan + Ruzhan’s Gambit; your spells trigger his swing for Exposure, Gambit handles bosses that stand still. <strong>B (clear):</strong> Barya of Navira + Navira’s Fracturing. [UNCONFIRMED which is better in 1.0] Good place to stop."],
+        ["a3s4", "<strong>Trial of Chaos</strong> (second ascension). <strong>A (simple):</strong> Barya of Ruzhan + Ruzhan’s Gambit; he swings and applies Exposure whenever you use a damaging skill, Gambit handles bosses that stand still. <strong>B (clear + defence):</strong> Barya of Navira + Navira’s Fracturing; Navira’s Embrace bubble absorbs 70% of outside damage and makes the Chilled Ground Fracturing needs. Good place to stop."],
         ["a3s5", "<strong>Jiquani’s Machinarium:</strong> kill <strong>Blackjaw, the Remnant</strong> → +10% Fire Resistance."],
-        ["a3s6", "<strong>Azak Bog:</strong> kill <strong>Ignagduk, the Bog Witch</strong> → <strong>+30 Spirit</strong> + an uncut Spirit gem. Spend it on a cheap body-blocker (Skeletal Sniper or Skeletal Cleric)."],
+        ["a3s6", "<strong>Azak Bog:</strong> kill <strong>Ignagduk, the Bog Witch</strong> → <strong>+30 Spirit</strong> + an uncut Spirit gem. Spend it on cheap minions of <em>different types</em> (Skeletal Sniper, Skeletal Cleric): they body-block, and At your Command gives 10% command damage per type."],
         ["a3s7", "<strong>Aggorat:</strong> put the <strong>Sacrificial Heart</strong> on the altar → +2 weapon set passive points. Then finish the act. Good place to stop."],
         ["a3s8", "Level 30 check: Djinn killing fast and you aren’t dying? On track. Low damage? More +minion levels (sceptre, helmet, amulet), not more Djinn."],
         ["a3o1", "Optional: Sandswept Marsh Orok campfire (Lesser Jeweller’s Orb), Molten Vault (Mektul → reforging bench), Convalescence for Energy Shield recovery.", true],
       ],
       setups: [
         card("Option A · Ruzhan", "boss helper", [mk("Barya of Ruzhan", "node"), mk("Ruzhan’s Gambit", "node")]),
-        card("Option B · Navira", "map clear", [mk("Barya of Navira", "node"), mk("Navira’s Fracturing", "node"), mk("Frost Nexus on Kelari", "sup")]),
+        card("Option B · Navira", "map clear", [mk("Barya of Navira", "node"), mk("Navira’s Fracturing", "node"), mk("Navira’s Embrace", "main")]),
         card("Spirit · body-blockers", "cheap", [mk("Skeletal Sniper", "main"), mk("Skeletal Cleric", "main")]),
       ],
-      note: `8 ascendancy points, 2 per ascension (community wiki) ${U}. Minions no longer boost the Djinn through Muster ${O}; they are there to soak hits. Act 3 rewards from the 0.5 checklist ${U}.`,
+      note: `Each Djinn costs exactly 2 points (Barya + one skill) ${T}. Muster no longer boosts the Djinn ${O}, but At your Command still counts minion types ${T}. Act 3 rewards from the 0.5 checklist ${U}.`,
     },
     {
       n: 4, title: "Kingsmarch, Energy Shield and the third ascension", meta: "defence",
@@ -225,17 +263,17 @@ export default {
       steps: [
         ["a5s1", "Before Act 5: resistances capped, Energy Shield up, mana flask with good recovery."],
         ["a5s2", `Take every permanent reward you see (Spirit, resistances, passive points, life). Note where they were so this page can be updated. ${PEND}`],
-        ["a5s3", "<strong>Fourth ascension:</strong> a defensive notable. <strong>The Fourth Teaching</strong> (Energy Shield recharge delay 3 s → 2 s) or <strong>Sacred Rituals</strong> (Energy Shield mitigates physical damage). Some guides take Baryanic Leylines instead. [UNCONFIRMED]"],
-        ["a5s4", "Mapping loop: Kelari’s Deception to freeze and make Chilled Ground, then Navira’s Fracturing. Without Navira: alternate Deception and Brutality, and drop Ruzhan’s Gambit on map bosses."],
+        ["a5s3", `<strong>Fourth ascension:</strong> 20% Energy Shield node + <strong>The Fourth Teaching</strong> (−1 s ES recharge delay, 40% more ES recharge on Low ES). With three Djinn there is no room for Sacred Rituals as well ${T}.`],
+        ["a5s4", "Mapping loop: Navira’s Embrace (bubble + Chilled Ground) → Navira’s Fracturing, Kelari’s Deception and Brutality in between. Guides put Frost Nexus on Deception for more Chilled Ground. Without Navira: alternate Deception and Brutality, and drop Ruzhan’s Gambit on map bosses."],
         ["a5s5", "<strong>Chaos Inoculation</strong> only once your Energy Shield is solid, after the campaign."],
         ["a5s6", "Skip any item sold as “Archon of Undeath” or “Muster” tech for Djinn: those no longer work on them in 1.0."],
         ["a5o1", "Optional: Pain Offering for boss burst once you have the Spirit (see Bossing).", true],
       ],
       setups: [
-        card("Ascendancy", "points 7–8", [mk("The Fourth Teaching", "node"), mk("Sacred Rituals", "node")]),
+        card("Ascendancy", "points 7–8", [mk("Energy Shield (20%)", "node"), mk("The Fourth Teaching", "node")]),
         card("Mapping", "two buttons", [mk("Kelari’s Deception", "main"), mk("Navira’s Fracturing", "main")]),
       ],
-      note: `Guides-factory suggests Cooldown Recovery II as a partial replacement for the lost Archon cooldown recovery ${U}. Exact tree, jewels and anoint wait for the 1.0 tree export ${PEND}.`,
+      note: `Guides-factory suggests Cooldown Recovery II as a partial replacement for the lost Archon cooldown recovery ${U}. Tree notables are in <a href="#tree">Passive tree</a>; jewels and anoint wait for creator PoBs ${PEND}.`,
     },
   ],
   after: [
@@ -290,10 +328,11 @@ export default {
       html: `
 <ul>
   <li>${NOTES} (Dec 7 2026 PST). The official page needs JavaScript, so the lines tagged ${O} were read through the full-text mirror on ${a("https://www.gamestar.de/artikel/path-of-exile-2-patchnotes,3464698,seite2.html", "gamestar.de")} and ${a("https://www.poe2way.com/patch-notes/1.0.0", "poe2way")}.</li>
+  <li>${GGG} (1.0.0 preview, pushed Dec 10 2026 7:12 PM Toronto): ascendancy nodes, costs and Djinn skill text tagged ${T}.</li>
   <li>Creator guides tagged 1.0: ${DEF} (Starter, Endgame, SSF; he says the written guide is about 90% up to date) · ${LILY} (Dec 9) · ${a("https://mobalytics.gg/poe-2/builds/djinn-sorceress-leveling", "ds_lily’s leveling guide")} (tagged 1.0 on Dec 10, but the copy I could read still had 0.5 text) · ${a("https://mobalytics.gg/poe-2/profile/p4wnyhof/builds/archon-djinn-blaster-super-speed", "P4wnyhof’s Archon Djinn Blaster")} (gems unchanged from 0.5.5).</li>
   <li>1.0 diffs: ${a("https://poexile.com/news/what-1-0-changes/classes/", "poexile class changes")} · ${a("https://guides-factory.com/guides/poe2-disciple-of-varashta-build", "guides-factory Navira’s Fracturing 1.0 check")} · ${a("https://www.geekyinc.com/path-of-exile-2-best-league-starter-builds-1-0/", "geekyinc starter list")} (which calls the Djinn untouched; that is true for the campaign only).</li>
   <li>Older guides used for campaign details: ${a("https://www.poe-vault.com/poe2/sorceress/disciple-of-varashta/djinn-commander-leveling-build", "poe-vault Djinn Commander")} (0.5.5, flagged “needs a 1.0 update”) · ${a("https://poe2hub.net/builds/sorceress/disciple-of-varashta/", "poe2hub")}.</li>
-  <li><strong>Unverified:</strong> I could not read Maxroll’s Djinn guide (blocked), watch videos or reach Reddit. Quest reward locations may have moved now that Acts 5–6 replace the Interludes ${O}. The 1.0 passive tree is not out, so no tree, PoB or poe.ninja data yet ${PEND}.</li>
+  <li><strong>Unverified:</strong> I could not read Maxroll’s Djinn guide (blocked), watch videos or reach Reddit. Quest reward locations may have moved now that Acts 5–6 replace the Interludes ${O}. The tree is out (preview export), but there are no 1.0 PoBs or poe.ninja data yet ${PEND}. The Reddit post announcing the tree couldn’t be opened from here; the data came straight from GGG’s GitHub.</li>
 </ul>`,
     },
   ],
