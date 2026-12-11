@@ -368,11 +368,12 @@ function initNowBar() {
     const steps = $$(".route input[type=checkbox]", cur);
     const next = steps.find((el) => !el.checked && !el.hasAttribute("data-optional")) || steps.find((el) => !el.checked);
     const done = steps.filter((el) => el.checked).length;
-    const skills = [...new Set($$(".link-card", cur).map((c) => {
-      // PoE 2 cards mark skills with .sk-main (nodes/supports are skipped); PoE 1 cards list the main gem first.
-      const main = c.querySelector(".sk-main .name") || (c.querySelector(".sk") ? null : c.querySelector(".socks li .name"));
-      return main ? main.textContent.replace(/\s*NEW\s*$/, "").trim() : "";
-    }).filter(Boolean))].slice(0, 5);
+    const skills = [...new Set($$(".link-card", cur).flatMap((c) => {
+      // PoE 2 cards mark every skill with .sk-main (nodes/supports are skipped); PoE 1 cards list the main gem first.
+      const mains = $$(".sk-main .name", c);
+      const els = mains.length ? mains : (c.querySelector(".sk") ? [] : [c.querySelector(".socks li .name")].filter(Boolean));
+      return els.map((el) => el.textContent.replace(/\s*NEW\s*$/, "").trim());
+    }).filter(Boolean))].slice(0, 6);
     const nextBlock = blocks.find((b) => Number(b.dataset.act) === n + 1);
     if (collapsed) {
       bar.innerHTML = `<button class="btn now-show" type="button" data-now="show">▲ ${labelOf(cur)} · next step</button>`;
