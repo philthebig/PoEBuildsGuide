@@ -1,0 +1,47 @@
+{
+ "start": "50986",
+ "checkpoints": [
+  {
+   "id": "act-1",
+   "label": "End of Act 1",
+   "budget": 17,
+   "targets": [
+    "48006",
+    "25513"
+   ]
+  },
+  {
+   "id": "act-2",
+   "label": "End of Act 2",
+   "budget": 35,
+   "targets": [
+    "55746",
+    "61935",
+    "4624",
+    "47363",
+    "52392"
+   ]
+  },
+  {
+   "id": "act-3",
+   "label": "End of Act 3",
+   "budget": 52,
+   "targets": [
+    "49550",
+    "37276",
+    "8881"
+   ]
+  },
+  {
+   "id": "act-4",
+   "label": "End of Act 4",
+   "budget": 66,
+   "targets": [
+    "52308",
+    "59263",
+    "46565"
+   ]
+  }
+ ],
+ "note": "Path built from P4wnyhof\u2019s Dec 11 act directions on GGG\u2019s official tree. Point totals include weapon-set points from quests (+2 each from Crowbell, Una\u2019s Lute, Kabala, the Final Letter, Silverfist, Aggorat, Omniphobia and Yama)."
+}

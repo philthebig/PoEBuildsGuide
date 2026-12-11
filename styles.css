@@ -1297,3 +1297,23 @@ body.poe2 .now-skills span { border-color: rgba(111, 180, 214, 0.35); }
   .now-bar { left: 0.6rem; right: 0.6rem; bottom: 0.6rem; grid-template-columns: 1fr; grid-template-areas: "head" "body" "actions"; }
   .now-bar.collapsed { left: auto; }
 }
+
+/* ---------- PoE 2 interactive passive tree (poe2tree.js) */
+.p2tree { margin: 0.6rem 0 0.8rem; }
+.p2tree.loading { min-height: 3rem; }
+.p2t-bar { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; margin-bottom: 0.5rem; }
+.p2t-label { font: 600 0.72rem var(--font-ui); letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-muted); margin-right: 0.2rem; }
+.p2t-sep { flex: 1; }
+.p2t-cp.active { background: rgba(240, 192, 90, 0.18); border-color: #f0c05a; color: #ffe39a; }
+.p2t-stage { position: relative; height: min(70vh, 620px); border: 1px solid var(--line-strong); border-radius: var(--radius); overflow: hidden; background: radial-gradient(ellipse at center, #17140f 0%, #0b0a08 75%); touch-action: none; }
+.p2t-stage canvas { display: block; cursor: grab; }
+.p2t-stage canvas:active { cursor: grabbing; }
+.p2t-tip { position: absolute; z-index: 2; max-width: 300px; padding: 0.55rem 0.7rem; border-radius: 10px; background: rgba(19, 17, 14, 0.97); border: 1px solid var(--line-strong); box-shadow: 0 10px 28px rgba(0, 0, 0, 0.6); font: 0.82rem/1.4 var(--font-ui); color: var(--ink-soft); pointer-events: none; }
+.p2t-tip strong { color: var(--ink); font-size: 0.9rem; }
+.p2t-kind { font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold-bright); margin-left: 0.3rem; }
+.p2t-where { margin-top: 0.35rem; font-size: 0.74rem; color: var(--ink-muted); }
+.p2t-status { margin: 0.5rem 0 0.2rem; font-family: var(--font-ui); font-size: 0.9rem; }
+.p2t-legend { font: 0.78rem var(--font-ui); color: var(--ink-muted); display: flex; flex-wrap: wrap; gap: 0.3rem 0.8rem; align-items: center; }
+.p2t-legend .sw { display: inline-block; width: 0.8rem; height: 0.8rem; border-radius: 50%; margin-right: 0.3rem; vertical-align: -0.1rem; }
+.sw-old { background: #6fb4d6; } .sw-new { background: #f0c05a; } .sw-tgt { border: 2px solid #ffe39a; }
+.tree-for-act { margin: 0.4rem 0 0; }

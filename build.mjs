@@ -278,6 +278,7 @@ function poe2Page(p) {
     <ol class="route">${st.steps.map(([id, text, opt], i) => `<li><label><input type="checkbox" id="${esc(id)}"${opt ? " data-optional" : ""}><span class="n">${opt ? "•" : i + 1}</span><span class="t">${text}</span></label></li>`).join("\n")}</ol>
     <div class="link-setup"><p class="link-setup-kicker">Skills and supports · ${esc(word.toLowerCase())} ${esc(lab(st))}</p><div class="link-groups">${st.setups.map((c) => `<article class="link-card unlinked"><header><span class="slot">${esc(c.slot)}</span><span class="nlink">${esc(c.nlink)}</span></header><ol class="socks">${c.gems.map(skLi).join("")}</ol></article>`).join("")}</div>${st.note ? `<p class="link-note">${st.note}</p>` : ""}</div>
     ${st.html || ""}
+    ${p.treePlan && st.n <= (p.treeActs || 4) ? `<p class="tree-for-act"><a class="btn" href="#tree" data-tree-cp="act-${st.n}">Passive tree for ${esc(word.toLowerCase())} ${esc(lab(st))}</a></p>` : ""}
     <p class="act-done-row"><label><input type="checkbox" id="actdone-${st.n}"><span>Done with ${esc(word.toLowerCase())} ${esc(lab(st))} — collapse it</span></label></p>
   </div>
 </details>`;
@@ -328,6 +329,7 @@ function poe2Page(p) {
       <footer class="footer">Personal reference for GreySky · Path of Exile 2 area, patch ${esc(p.patch)}, compiled ${esc(p.compiled || "")}. Progress is saved only in this browser. Not affiliated with Grinding Gear Games. <a href="/poe2">PoE 2 plan</a> · <a href="/">PoE 1 builds</a></footer>
     </main>
   </div>
+  ${p.treePlan ? `<script src="/poe2tree.js" defer></script>` : ""}
   <script src="/app.js"></script>
 </body>
 </html>`;
@@ -394,6 +396,6 @@ fs.writeFileSync(path.join(OUT, "index.html"), homePage());
 for (const b of builds) fs.writeFileSync(path.join(OUT, "builds", `${b.slug}.html`), buildPage(b));
 fs.writeFileSync(path.join(OUT, "poe2.html"), poe2HubPage(poe2Hub));
 for (const p of poe2Builds) fs.writeFileSync(path.join(OUT, "poe2", `${p.slug}.html`), poe2Page(p));
-for (const f of ["styles.css", "app.js", "viewer.js"]) fs.copyFileSync(path.join(ROOT, f), path.join(OUT, f));
+for (const f of ["styles.css", "app.js", "viewer.js", "poe2tree.js"]) fs.copyFileSync(path.join(ROOT, f), path.join(OUT, f));
 for (const d of ["data", "assets"]) if (fs.existsSync(path.join(ROOT, d))) fs.cpSync(path.join(ROOT, d), path.join(OUT, d), { recursive: true, filter: (p) => !p.endsWith(".raw.json") && !/[\\/]assets[\\/]art([\\/]|$)/.test(p) });
 console.log(`Built PoE 2 hub + ${poe2Builds.length} PoE 2 builds: ${poe2Builds.map((p) => p.slug).join(", ")}. Built home + ${builds.length} builds: ${builds.map((b) => b.slug).join(", ")} (featured: ${featured.slug})`);
