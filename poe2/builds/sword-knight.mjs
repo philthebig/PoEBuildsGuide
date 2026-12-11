@@ -18,6 +18,7 @@ export default {
   featured: true,
   storageKey: "poe2-1-0-sword-knight",
   stageWord: "Act",
+  treePlan: "sword-knight",
   planner: "https://mobalytics.gg/poe-2/profile/p4wnyhof/builds/1-0-explosive-bleed-master-at-arms-duelist",
   plannerLabel: "Open P4wnyhof’s 1.0 tree (updated live, act by act)",
   quickLinks: [["trial", "Trial cheat sheet"], ["bossing", "Boss rotation"]],
@@ -288,6 +289,8 @@ export default {
     {
       id: "tree", title: "Passive tree (official data, Dec 10)",
       html: `
+<div class="p2tree" data-plan="sword-knight"><p class="note">Loading the passive tree…</p></div>
+<p class="note">Interactive tree: GGG’s official 1.0 data, with the path drawn from P4wnyhof’s Dec 11 act-by-act directions (Attack Damage → two-handed area → Overwhelm; then Rage on Hit → Singular Purpose; then max Rage; then Ready to Strike, Ripping Blade, Spirit of Daresso). The exact route between goals is the shortest path, picked by script, not by a creator: if P4wnyhof’s planner differs, follow his. Point totals include weapon-set points from quests ${U}.</p>
 <p class="note">Read from ${GGG} (1.0.0 preview, Dec 10 7:12 PM Toronto) ${T}. “Points” is the shortest path from the Duelist/Mercenary start, counting the notable. No creator PoB exists for this on the 1.0 tree yet, so the grouping is <strong>my reading</strong>; switch to a creator tree when one is out ${PEND}.</p>
 <h3>Leveling, roughly in this order</h3>
 <div class="tbl-wrap"><table class="tbl">
