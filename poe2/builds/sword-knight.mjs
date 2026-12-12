@@ -1,13 +1,17 @@
-// PoE 2 1.0 — Duelist 2H sword launch plan (Master at Arms pick, Knight alternative). Source of truth: /home/box/agent-data/poe-kb/POE2-1.0-sword-duelist-plan-2026-12-08.md
-// (+ POE2-1.0-briefing.md, POE2-1.0-starter-survey-2026-12-08.md, official 1.0.0 notes https://pathofexile2.com/community/post/683).
-// Rendered by build.mjs into dist/poe2.html. Nothing here is shared with the PoE 1 builds (own storageKey).
+// PoE 2 1.0 — Duelist Knight, two-handed sword, following Zizaran's live route (Dec 12 2026).
+// Sources: Zizaran "One of my SMOOTHEST Leveling Experiences! - Day 1 Knight Build Update" (https://www.youtube.com/watch?v=zadlnBHu-8Y, transcript read)
+// and his Maxroll planner "Knight for video" (https://maxroll.gg/poe2/planner/pqfmkm08, level 68: gems, items, exact passive order).
+// Earlier Master at Arms plan: git history before Dec 12. Rendered by build.mjs into dist/poe2/sword-knight.html (own storageKey).
 const U = '<span class="tag tag-unc" title="Creator claim or inference, not confirmed by GGG or by live play">UNCONFIRMED</span>';
 const O = '<span class="tag tag-off" title="From the official 1.0.0 patch notes or a GGG source">OFFICIAL</span>';
-const PEND = '<span class="tag tag-pend" title="Cannot be known until the tree and live data are out">PENDING</span>';
+const PEND = '<span class="tag tag-pend" title="Not known yet">PENDING</span>';
+const Z = '<span class="tag tag-ziz" title="From Zizaran’s Dec 12 video or his Maxroll planner: he is in maps on this build">ZIZ</span>';
 const a = (href, t) => `<a href="${href}" target="_blank" rel="noopener">${t}</a>`;
 const GGG = a("https://github.com/grindinggear/poe2-skilltree-export", "GGG’s official tree export");
 const T = '<span class="tag tag-off" title="Read from GGG’s official passive tree export (1.0.0 preview, Dec 10 2026)">TREE DATA</span>';
 const NOTES = a("https://pathofexile2.com/community/post/683", "official 1.0.0 patch notes");
+const VID = a("https://www.youtube.com/watch?v=zadlnBHu-8Y", "Ziz’s Day 1 Knight update");
+const PLAN = a("https://maxroll.gg/poe2/planner/pqfmkm08", "Ziz’s planner");
 
 const mk = (name, kind = "sup", extra = "") => ({ name, kind, extra });
 const card = (slot, tag, gems) => ({ slot, nlink: tag, gems });
@@ -19,31 +23,30 @@ export default {
   storageKey: "poe2-1-0-sword-knight",
   stageWord: "Act",
   treePlan: "sword-knight",
-  planner: "https://mobalytics.gg/poe-2/profile/p4wnyhof/builds/1-0-explosive-bleed-master-at-arms-duelist",
-  plannerLabel: "Open P4wnyhof’s 1.0 tree (updated live, act by act)",
-  quickLinks: [["trial", "Trial cheat sheet"], ["bossing", "Boss rotation"]],
-  title: "PoE 2 — 1.0 · Sword Duelist (Master at Arms pick, Knight alternative)",
-  status: "Launch pick · today",
-  levelingIntro: `Act by act, zone by zone, merged from the Dec 10–11 creator guides (P4wnyhof, Ronarray, Warlug, guides-factory) and the official tree. The bar at the bottom always shows your act, next step and skills: press <strong>✓ Done</strong> as you go. Every act ends at a good place to stop. For the point-by-point tree, open P4wnyhof’s live guide (button at the top); notables are in <a href="#tree">Passive tree</a>. Tick steps as you go; progress saves in this browser only, separate from PoE 1 and from the other PoE 2 builds.`,
-  patch: "1.0.0 (official notes, Dec 7 2026 PST, with GGG’s Dec 8 and Dec 10 updates)",
-  compiled: "Tue Dec 8 2026, updated Thu Dec 10 2026 (America/Toronto)",
-  listBlurb: "Duelist → Master at Arms (Knight alternative)",
-  homeBlurb: "Bloodied Blade / Charged Slash → Cyclone + Echoing Strikes → Worldcutter. Updated Dec 10 for GGG’s Master at Arms reveal: recommended over Knight on paper, still unplayed. Launch overview, leveling by stage, ascendancy nodes, gear, bossing, fallbacks. Official tree data added Dec 10 (ascendancy costs, notables); creator PoBs still pending.",
+  treeActs: 5,
+  planner: "https://maxroll.gg/poe2/planner/pqfmkm08",
+  plannerLabel: "Open Ziz’s planner (his level-68 Knight, Dec 12)",
+  quickLinks: [["trial", "Trial cheat sheet"], ["bossing", "Boss combo"]],
+  title: "PoE 2 — 1.0 · Sword Duelist Knight (Zizaran’s route)",
+  status: "Launch pick · Ziz route",
+  levelingIntro: `Act by act, zone by zone, following ${VID} and ${PLAN} (Dec 12: he is in maps on this exact build). The bar at the bottom always shows your act, next step and skills: press <strong>✓ Done</strong> as you go. Every act ends at a good place to stop. Each act has a <strong>Passive tree</strong> button that shows Ziz’s own points for that act. Progress saves in this browser only.`,
+  patch: "1.0.0 (official notes) + launch hotfixes, Dec 11–12 2026",
+  compiled: "Tue Dec 8 2026, switched to Zizaran’s Knight route Sat Dec 12 2026 (America/Toronto)",
+  listBlurb: "Duelist → Knight (Zizaran’s route)",
+  homeBlurb: "Bloodied Blade → Charged Slash, spammed from Act 1 to maps, lightning supports, Squire + Kalguuran Standard. Follows Zizaran’s Dec 12 video and planner: his exact gems, ascendancy order and passive points, act by act.",
   hero: {
     eyebrow: "Path of Exile 2 · Full Release 1.0 · Conquerors of Wraeclast",
-    title: "Duelist Master at Arms, two-handed sword",
-    lede: "Phil’s launch character. Bloodied Blade into Charged Slash while leveling, Blood of the Arena at the first trial, Cyclone from level 22–23, a Worldcutter boss set from Act 4. <strong>Updated Dec 11 morning</strong> with the creator guides rebuilt on the real 1.0 tree. Likely strong, <strong>not proven</strong>: nobody has played it live yet. The <a href=\"/poe2/djinn-disciple\">Djinn Disciple</a> is the backup if it doesn’t click.",
-    pills: ["PoE 2 only", "Patch 1.0.0 + Dec 10 update", "Softcore trade", "Launch Fri Dec 11 · 2 PM Toronto", "Updated Dec 11 2026"],
+    title: "Duelist Knight, two-handed sword (Zizaran’s route)",
+    lede: "Phil’s launch character. Hold Bloodied Blade, press Charged Slash: that’s the whole campaign, bosses included. Lightning supports on Charged Slash, the Squire at the first trial, the Kalguuran Standard at the second. <strong>Switched Dec 12</strong> to Zizaran’s route: he played it straight from launch into maps and calls it one of his strongest league starts. The <a href=\"/poe2/djinn-disciple\">Djinn Disciple</a> is still the backup.",
+    pills: ["PoE 2 only", "Patch 1.0.0", "Softcore trade", "Proven live (Ziz, maps)", "Updated Dec 12 2026"],
   },
   callouts: [
-    { kind: "info", title: "Plan (Dec 11): this is the launch character",
-      html: `Phil decided to start with swords. Follow <a href="#leveling">Leveling by act</a> with the bar at the bottom; open <strong>P4wnyhof’s live guide</strong> (button above) for the exact passive points, since he updates it act by act from launch day. If something feels off by the level 30 check, the <a href="/poe2/djinn-disciple">Djinn Disciple</a> is the backup.` },
-    { kind: "info", title: "Dec 10 update: Master at Arms is out (recommended over Knight, with caveats)",
-      html: `GGG posted the Master at Arms tree on X on Dec 10 (03:00 UTC = Dec 9, 10 PM Toronto): ${a("https://x.com/pathofexile/status/2130860053838385435", "official post, five pictures")}. Every node is listed word for word in <a href="#maa-nodes">Master at Arms: every node</a> ${O}. <strong>Verdict: take Master at Arms</strong> for this build (see <a href="#ascendancy">Ascendancy</a>), because it fixes the 2H sword’s two weak points (no parry for Blood Stance, few Frenzy Charges) and adds a third weapon set. Caveats: nobody has played it, the per-node ascendancy point costs are not shown, and several key effects depend on mechanics we can’t verify yet. The Knight was not changed in the Dec 8 or Dec 10 notes updates ${O}.` },
-    { kind: "warn", title: "Tree is out (Dec 10, 7:12 PM); PoBs and poe.ninja data still pending",
-      html: `GGG published the 1.0 passive tree tonight (${GGG}, labelled “1.0.0 preview”). The Master at Arms point costs, connections and skill levels are now confirmed (see <a href="#ascendancy">Ascendancy</a>) and the main-tree notables are in <a href="#tree">Passive tree</a>. Still missing: <strong>creator PoBs and poe.ninja data</strong> for this build. Final skill numbers are unknown: Cyclone was bugged at 2x damage at the LA event, Worldcutter was “overtuned”, and GGG said the sand-disk boss combo will be nerfed. Use the <a href="#pending">launch-day to-do list</a> to re-check everything before you commit.` },
+    { kind: "info", title: "Dec 12: the plan is now Zizaran’s Knight",
+      html: `Ziz stayed up from launch and reached maps on a Knight. His verdict: Charged Slash is absurdly strong, he was one-shotting most bosses with it, and the bleed, Cyclone and Worldcutter setups he tried felt like much more work for less. So this page now follows his ${VID} and the gems and points in ${PLAN} ${Z}. The earlier Master at Arms / bleed / Cyclone plan is gone; Master at Arms stays as the <a href="#ascendancy">alternative</a>.` },
+    { kind: "warn", title: "What Ziz says to skip",
+      html: `Herald of Blood and Vitality don’t matter much. Blood Rage and the Frenzy Charge tricks are clunky, and he tells newer players to stay away from them. Cyclone takes more effort and needs bleed or really good gear. Dual-wielding two two-handers comes late (level 45–50) and needs a lot of Strength: ignore it until then ${Z}.` },
     { kind: "info", title: "How to read the tags",
-      html: `${O} = from the ${NOTES} or GGG itself (including the pictures GGG posted for Master at Arms). ${U} = a creator claim, a second-hand report or my inference. ${PEND} = cannot be known yet. Anything without a tag comes from GGG’s ExileCon talk/Deep Dive or several agreeing creator guides. Numbers on skill tooltips seen so far are previews, not final.` },
+      html: `${Z} = from Zizaran’s Dec 12 video or planner. ${O} = from the ${NOTES} or GGG itself. ${T} = read from GGG’s tree export. ${U} = my inference or a detail Ziz didn’t confirm. ${PEND} = not known yet.` },
   ],
   before: [
     {
@@ -67,252 +70,209 @@ export default {
 </ul>`,
     },
     {
-      id: "pending", title: "Pending: verify before you start this character",
+      id: "pending", title: "Still open (check as you go)",
       html: `
-<div class="callout warn pending-box"><p class="lead">Pending: verified PoB / poe.ninja data</p><p>The tree answered three of these on Dec 10 (marked <strong>Answered</strong>); the rest need live play or creator PoBs.</p></div>
 <ul class="checklist" data-group="pending">
-  <li><label><input type="checkbox" id="pd-tree"><span><strong>Answered:</strong> passive tree published Dec 10, 7:12 PM Toronto (${GGG}). Notables for this build are in <a href="#tree">Passive tree</a>. ${T}</span></label></li>
-  <li><label><input type="checkbox" id="pd-pob"><span>A real PoB / poe.ninja build exists for Cyclone/Worldcutter on Master at Arms (and on Knight), with gem links for Cyclone, Echoing Strikes and Worldcutter. ${PEND}</span></label></li>
-  <li><label><input type="checkbox" id="pd-cost"><span><strong>Answered: Master at Arms point costs.</strong> Every notable is 2 points (a small node + the notable). Defensive Styles and Traditions of Combat sit <em>behind</em> Formative Years. Manifold Master, Formative Years, Defensive Styles and Traditions of Combat together cost exactly 8; Lessons in War doesn’t fit with all four. ${T}</span></label></li>
-  <li><label><input type="checkbox" id="pd-blood"><span><strong>Blood of the Arena → Blood Stance:</strong> does “Physical Hits cause Blood Loss” count as Bloodied Blade inflicting Bleeding (so no parry is needed)? P4wnyhof assumes yes; GGG’s text does not say. ${U}</span></label></li>
-  <li><label><input type="checkbox" id="pd-lvl64"><span><strong>Answered (mostly): level requirement.</strong> In the tree export the granted skills are level 1 with only a weapon requirement, no level requirement. The “Requires: Level 64” on GGG’s pictures was the requirement for the level-15 preview of the gem. Granted skills should grow with your level, like other ascendancy skills: confirm on your character. ${T}</span></label></li>
-  <li><label><input type="checkbox" id="pd-sand"><span>Was the sand-disk (Earthrend → Sand Scour → Blade Plunge) combo nerfed, and by how much? Matters for Sand of the Dunes and Maraketh Artefacts too. ${PEND}</span></label></li>
-  <li><label><input type="checkbox" id="pd-cyc"><span>Final Cyclone and Worldcutter numbers (Cyclone was 2x bugged, Worldcutter overtuned in the LA preview). Is Worldcutter a Slam (for Blades of the Blackguard)? ${PEND}</span></label></li>
-  <li><label><input type="checkbox" id="pd-maa"><span>Re-compare Master at Arms vs Knight with live data (poe.ninja ascendancy share, first creator guides). Respec rules in 1.0 are not confirmed. ${PEND}</span></label></li>
-  <li><label><input type="checkbox" id="pd-banner"><span>Banner Glory in practice, if you go Knight: is the Vaal Standard still up on bosses after the 100 Glory / 50% less from Uniques changes?</span></label></li>
-  <li><label><input type="checkbox" id="pd-list"><span>Maxroll / Mobalytics / Zizaran 1.0 tier lists and poe.ninja class share (none existed as of Dec 8). ${PEND}</span></label></li>
-  <li><label><input type="checkbox" id="pd-hotfix"><span>Any day-1 hotfix or exploit-nerf patch notes on the forum.</span></label></li>
-</ul>
-<p class="note">Sources I could not check: I could not watch any video; Zizaran, ronarray, LilBotQ, Fubgun and Palsteron opinions reach me second-hand via aggregators (ExileWatch, evergamer). Reddit was not reachable, and I could not read Fubgun’s reaction post on X (blocked).</p>`,
+  <li><label><input type="checkbox" id="pz-names"><span>The first two notables, <strong>Guts and Glory</strong> and <strong>Armed to the Teeth</strong>, have those names in Ziz’s planner but different names (Projectile) in GGG’s Dec 10 preview export. Read their text in game; the tree viewer marks them. ${U}</span></label></li>
+  <li><label><input type="checkbox" id="pz-crusade"><span><strong>Lead the Crusade</strong> (third ascension): Ziz says he takes “Crusade of Justice” there. Confirm the option name on the node in game. ${U}</span></label></li>
+  <li><label><input type="checkbox" id="pz-fourth"><span><strong>Fourth ascension:</strong> Ziz hadn’t done it yet (he was about to do his third). ${PEND}</span></label></li>
+  <li><label><input type="checkbox" id="pz-standard"><span><strong>Kalguuran Standard supports</strong> (Living Lightning, Shock, Potent Exposure, Lightning Exposure): Ziz says he is still testing them. ${Z}</span></label></li>
+  <li><label><input type="checkbox" id="pz-hotfix"><span>Launch hotfixes so far fixed crashes, a third-weapon-set display bug and an Ogham Prison lock-in; nothing changed for this build.</span></label></li>
+</ul>`,
     },
     {
       id: "build", title: "The build at a glance",
       html: `
-<div class="callout info"><p class="lead">Do creators think swords are strong?</p><p>Mostly yes: Karn (6 h at the Munich event), Wudijo, FGKorbyn21, Mordarim and Sejrin are all planning to start swords. But it is hype on pre-release builds. Hands-on impressions: strong boss damage, mobility built into the skills, smoother than expected; <strong>doubt about map clear speed</strong> (Karn: nothing “super good clear” seen yet; Sejrin: “the main thing to solve is clear”). Sejrin also warns to ignore anyone calling it “the best build” before the tree exists.</p></div>
 <dl class="props">
 <dt>Class</dt><dd>Duelist (Str/Dex, shares its tree start with Mercenary)</dd>
-<dt>Ascendancy</dt><dd><strong>Master at Arms</strong> (revealed Dec 10, recommended); <strong>Knight</strong> is the alternative. See <a href="#ascendancy">Ascendancy</a> and <a href="#maa-nodes">every Master at Arms node</a></dd>
-<dt>Weapon</dt><dd>Two-handed sword (Worldcutter and Blade Plunge need a 2H sword; Cyclone works with a 2H or two 1H swords)</dd>
-<dt>Leveling skills</dt><dd>Bloodied Blade (hold) → Charged Slash; Sword Slash; Intimidate</dd>
-<dt>Main skills</dt><dd><strong>Cyclone</strong> (gem tier 7, about level 22) for packs and mobility; <strong>Echoing Strikes</strong> (about 31–32); <strong>Worldcutter</strong> (about 41–42) for bosses</dd>
-<dt>Spirit</dt><dd>War Banner (+ Vaal Standard only if you go Knight); Mordarim also lists Herald of Ash and Attrition but fears “too many buttons”</dd>
-<dt>Feel</dt><dd>GGG designer: “Rending Dash, Cyclone. Both of the ready stance skills have movement baked into them so that mobility is pretty key.” You fight at mid-range. Combo-heavy: stances are mandatory.</dd>
-<dt>Biggest risks</dt><dd>Clear speed unknown; Cyclone/Worldcutter/sand-disk nerfs; banner Glory changes; Master at Arms is unplayed and its point costs are unknown; unknown tree</dd>
+<dt>Ascendancy</dt><dd><strong>Knight</strong>: Squire → Kalguuran Standard → Lead the Crusade. See <a href="#ascendancy">Ascendancy</a> ${Z}</dd>
+<dt>Weapon</dt><dd>Two-handed sword. Ziz used one until about level 45–50, then two two-handers with Giant’s Blood once his gear had the Strength.</dd>
+<dt>The skill</dt><dd><strong>Bloodied Blade → Charged Slash</strong>, all game, packs and bosses. Most of the damage is lightning, from the supports.</dd>
+<dt>Boss burst</dt><dd>Banner down → Bloodied Blade (Ready Stance) → <strong>Echoing Strikes</strong> → Charged Slash. Echoing Strikes then repeats the Charged Slash. See <a href="#bossing">Boss combo</a>.</dd>
+<dt>Spirit</dt><dd>War Banner first (it’s what the Kalguuran Standard needs), then Herald of Ash and Seething Metal as Spirit allows.</dd>
+<dt>Squire</dt><dd>Give him any sword and socket Earthrend (Galvanising Blades, Upheaval) and Intimidate in his gem.</dd>
+<dt>Risks</dt><dd>Not very tanky: Ziz says he’d go slower and pick up more armour on hardcore. Gear late on needs a lot of Strength.</dd>
 </dl>
-<h3>How the stances work</h3>
+<h3>How Charged Slash works with Bloodied Blade</h3>
 <ul>
-  <li><strong>Ready Stance:</strong> hold a starter skill (Bloodied Blade or Sand Scour) and your <em>next</em> sword skill is empowered. Warcries (Intimidate, Infernal Cry) and Rending Dash do not break it.</li>
-  <li><strong>Blood Stance</strong> (upgraded Ready Stance): Bloodied Blade enters it when it inflicts Bleeding. That needs a <strong>Parried</strong> enemy (hold Parry: needs a 1H sword in the off hand, so dual wielding) <em>or</em> a spent <strong>Frenzy Charge</strong>. A 2H sword has no parry, so use Frenzy Charges, the Master at Arms options (Deflect → Frenzy Charge; Blood of the Arena makes your Physical Hits cause Blood Loss, which P4wnyhof expects to enter Blood Stance, unconfirmed) or the Knight’s Vaal Standard.</li>
-  <li><strong>Sand Stance:</strong> Sand Scour enters it after Heavy Stunning a primed enemy or spending a Frenzy Charge. Sand Stance gives Perforate/Cyclone/Sword Slash/Blade Plunge <em>sand disks</em>.</li>
-  <li><strong>Vaal Standard blood ground</strong> (Knight alternative, Bannerlord): placing the banner makes 2 Blood Fields and then one more every 8 s, plus roughly 30–35% extra physical while inside. Spinning on blood ground counts you as in Blood Stance, so Cyclone can skip the parry setup (Karn, Korbyn). Numbers approximate, from creator footage.</li>
-  <li><strong>Cyclone</strong> is a Strike and a Wind skill: it soaks blood, burning and shocked ground, and sends out blood waves (Blood) or sand disks (Sand). Without a stance it does nothing special (Wudijo: “you cannot just spin”).</li>
-  <li><strong>Buried Blades:</strong> Earthrend makes them (30% attack damage each, 8 s, max 10); Charged Slash/Blade Conduit electrify them; <strong>Blade Plunge</strong> detonates them all.</li>
-</ul>
-<h3>Skills</h3>
-<div class="tbl-wrap"><table class="tbl">
-<thead><tr><th>Skill</th><th>What it does</th><th>Notes</th></tr></thead>
-<tbody>
-<tr><td>Bloodied Blade</td><td>Stance starter: 9 mana at lvl 1, 60% attack damage; hold for Ready/Blood Stance</td><td>Dual wielding adds one extra hit</td></tr>
-<tr><td>Charged Slash</td><td>Ready-Stance follow-up, 360° slash</td><td>Good trash clear, not for bossing (Korbyn)</td></tr>
-<tr><td>Sword Slash</td><td>Default attack; applies Bleed in Blood Stance (bleed lasts 8 s)</td><td>Single-target option from Ready Stance</td></tr>
-<tr><td>Cyclone</td><td>Channelled spin with movement; tier 7 gem</td><td>Needs a stance to be good; mana and clear speed are the open questions</td></tr>
-<tr><td>Echoing Strikes</td><td>Repeats the attack twice at 50% less effectiveness, +1 repeat per Frenzy Charge spent</td><td>Needs a Strike (Cyclone, Worldcutter); a buff, so it does not end your stance</td></tr>
-<tr><td>Blood Rage</td><td>Converts Rage into Frenzy Charges</td><td>Level is disputed, see leveling</td></tr>
-<tr><td>Worldcutter</td><td>Huge 2H-only swing, three stages of +200% more damage, 2.67 s swing; leaves Blood Ground in Blood Stance</td><td>Hard to land; overtuned in the LA preview ${U}</td></tr>
-<tr><td>Earthrend / Blade Plunge</td><td>Buried Blades and the detonation</td><td>Sand-disk combo is the announced nerf target</td></tr>
-<tr><td>Haemorrhage / Rending Dash</td><td>Compress bleed / dash through and consume Blood Loss</td><td>Dual-wield bleed combo; Rending Dash is the built-in movement</td></tr>
-<tr><td>Intimidate / Infernal Cry</td><td>Warcries that empower the next attack</td><td>Do not break Ready Stance; two warcries can empower the same attack; Infernal Cry +20% AoE ${O}</td></tr>
-</tbody></table></div>
-<p class="note">About 4 more Duelist skills are not yet revealed (Rogers, via Mordarim). Skill numbers are ExileCon/Deep Dive previews at gem level 20 and will not match what you see while leveling.</p>`,
+  <li><strong>Ready Stance:</strong> hold Bloodied Blade and your <em>next</em> sword skill is empowered. Charged Slash is that next skill: a big lightning slash. Warcries don’t break the stance.</li>
+  <li><strong>Echoing Strikes</strong> is a buff: use it after Bloodied Blade and before Charged Slash, and the slash gets repeated by afterimages.</li>
+  <li><strong>The Squire</strong> fights next to you and uses the gems you socket in his skill. Galvanising Blades alone adds about 20% more damage and electrifies his Earthrend blades (Ziz’s numbers ${Z}).</li>
+  <li><strong>War Banner + Kalguuran Standard:</strong> place the banner before fights; the standard rides on it.</li>
+</ul>`,
     },
   ],
   stages: [
     {
-      n: 1, title: "Two-button sword to Ogham Manor", meta: "Bloodied Blade → Charged Slash",
-      intro: "Hold Bloodied Blade until you are in Ready Stance, then press Charged Slash for the 360° slash: that is your pack clear all act. Sword Slash from Ready Stance on single targets, Intimidate before a big hit. Bold zones have a permanent reward.",
+      n: 1, title: "Two buttons to Ogham Manor", meta: "Bloodied Blade → Charged Slash",
+      intro: "Hold Bloodied Blade until you are in Ready Stance, then press Charged Slash. Do it on everything, bosses included. Bold zones have a permanent reward.",
       steps: [
-        ["s1s1", "Start: <strong>Bloodied Blade</strong> (Rapid Attacks I, Rage I) + <strong>Charged Slash</strong> (Elemental Armament I + Lightning Attunement, or Controlled Destruction). Don’t put Brutality I on lightning skills."],
-        ["s1s2", "<strong>Clearfell:</strong> kill <strong>Beira of the Rotten Pack</strong> → +10% Cold Resistance. Mysterious Campsite: uncut skill gem → <strong>Sword Slash</strong> (Rage I, Brutality I) for bosses."],
+        ["s1z1", "Start: <strong>Bloodied Blade</strong> (Rage I, Rapid Attacks I) + <strong>Charged Slash</strong> (Elemental Armament I, Lightning Attunement). Ziz’s early mistake: trying to auto-attack a lot in Act 1. Just Bloodied Blade → Charged Slash."],
+        ["s1s2", "<strong>Clearfell:</strong> kill <strong>Beira of the Rotten Pack</strong> → +10% Cold Resistance. Mysterious Campsite: uncut skill gem."],
         ["s1s3", "<strong>Mud Burrow:</strong> kill <strong>The Devourer</strong> → uncut skill gem + support."],
-        ["s1s4", "<strong>Red Vale:</strong> the <strong>Refined Armaments</strong> always drop a level 5+ weapon base: craft it into your next sword (conquestcapped)."],
-        ["s1s5", "Level 7 (tier 3): <strong>Intimidate</strong> with Tireless. Press it before Sword Slash or Charged Slash on anything big."],
+        ["s1s4", "<strong>Red Vale:</strong> the <strong>Refined Armaments</strong> always drop a level 5+ weapon base: craft it into your next two-handed sword."],
+        ["s1z2", "As soon as you have the gem: <strong>Volt</strong> on Charged Slash. Level ~6–7: <strong>Intimidate</strong> (press before big hits; it moves to the Squire later)."],
         ["s1s6", "<strong>Hunting Grounds:</strong> kill <strong>Crowbell</strong> → +2 weapon set passive points."],
-        ["s1s7", "<strong>Freythorn:</strong> kill <strong>The King in the Mists</strong> → <strong>+30 Spirit</strong>: <strong>Herald of Blood</strong> (enemies explode on death; P4wnyhof, Ronarray) or Herald of Thunder (guides-factory)."],
-        ["s1s8", "Level 14 (tier 5): <strong>Perforate</strong> (Crescendo I or Magnified Area I) + <strong>Rending Dash</strong> (Concentrated Area, Brutality I or Cooldown Recovery I) for bosses: Perforate stacks bleeding, Rending Dash cashes it in (P4wnyhof)."],
+        ["s1z3", "<strong>Freythorn:</strong> kill <strong>The King in the Mists</strong> → <strong>+30 Spirit</strong>. At level ~10: <strong>War Banner</strong> (Prolonged Duration I, Magnified Area I). Ziz: the banner is very important. Skip Herald of Blood."],
+        ["s1z4", "Level ~10: <strong>Rapid Attacks II</strong> on Bloodied Blade when you have it. Rage I → II → III as they come."],
         ["s1s9", "<strong>Ogham Farmlands:</strong> Una’s Lute → +2 weapon set points. <strong>Ogham Manor:</strong> Candlemass → +20 maximum Life, then finish the act. Good place to stop."],
-        ["s1o1", "Optional: Earthrend (Upheaval I, Prolonged Duration I) + Blade Plunge (Burgeon I, Eroding Sands) at level 14 instead of Perforate, if you prefer the sand setup (guides-factory).", true],
-        ["s1o2", "Optional: Agnar (2H unique, level 9, gains cold damage per level) if it drops: Mordarim calls it a campaign weapon.", true],
+        ["s1z5", "Optional: Perforate and Rending Dash for bosses (the old plan). Ziz doesn’t bother: Charged Slash is his single target too.", true],
       ],
       setups: [
-        card("Packs · hold, then press", "2 + 2 supports", [mk("Bloodied Blade", "main"), mk("Rapid Attacks I"), mk("Rage I"), mk("Charged Slash", "main"), mk("Elemental Armament I")]),
-        card("Bosses · from level 14", "bleed combo", [mk("Perforate", "main"), mk("Magnified Area I"), mk("Rending Dash", "main"), mk("Concentrated Area")]),
-        card("Before big hits", "1 support", [mk("Intimidate", "main"), mk("Tireless")]),
-        card("Spirit · after Freythorn", "—", [mk("Herald of Blood", "main")]),
+        card("Everything · hold, then press", "2 + 3 supports", [mk("Bloodied Blade", "main"), mk("Rage I"), mk("Rapid Attacks I"), mk("Charged Slash", "main"), mk("Elemental Armament I"), mk("Lightning Attunement"), mk("Volt")]),
+        card("Before big hits", "—", [mk("Intimidate", "main")]),
+        card("Spirit · after Freythorn", "2 supports", [mk("War Banner", "main"), mk("Prolonged Duration I"), mk("Magnified Area I")]),
       ],
-      note: `Gems from P4wnyhof’s 1.0 guide (built on the real tree, updated act by act from launch day), Warlug and guides-factory, all Dec 10–11 ${U}. Zone rewards from the last Early Access checklist (0.5); 1.0 kept Acts 1–4 but moved the Interlude rewards ${U}. <strong>Tree:</strong> start at the bottom (Mercenary side): Attack Damage → two-handed area → <strong>Overwhelm</strong> (12 points) ${T}. Overwhelm needs a 2H sword: switch from 1H swords when you get there.`,
+      note: `Gems from ${VID} and ${PLAN} ${Z}. Gem levels are approximate (from the gem tier). <strong>Tree:</strong> Ziz’s first points go attack speed → <strong>Guts and Glory</strong> → <strong>Armed to the Teeth</strong>, then the Strength/Dexterity path toward Blood Rush. Press <em>Passive tree for act 1</em> to see his exact 17 points.`,
     },
     {
-      n: 2, title: "Blood of the Arena, then Cyclone", meta: "ascend ~20 · Cyclone ~22",
-      intro: "Ascend at the Sekhemas trial around level 20, then Cyclone becomes your clear at level 22–23. From here packs are: hold Cyclone, Herald of Blood explodes what dies. Bosses stay Perforate → Rending Dash.",
+      n: 2, title: "Squire at the first trial", meta: "ascend ~20 · Knight",
+      intro: "Same two buttons. At the Sekhemas trial around level 20, pick the Knight and take the Squire. From then on he fights next to you with your Earthrend and Intimidate.",
       steps: [
         ["s2s1", "<strong>Vastiri Outskirts:</strong> camp reward → uncut support gem."],
         ["s2s2", "<strong>Traitor’s Passage:</strong> kill <strong>Balbala</strong> → <strong>Balbala’s Barya</strong> (trial key). The Bellchest here has an uncut skill gem. Check the <a href=\"#trial\">trial cheat sheet</a>."],
-        ["s2s3", "<strong>Trial of the Sekhemas</strong> (~level 20): choose <strong>Master at Arms</strong>, take Armour and Evasion → <strong>Formative Years</strong> → <strong>Blood of the Arena</strong>. Your physical hits now cause Blood Loss (leech + bleed engine). Good place to stop."],
-        ["s2s4", "Level 22–23 (tier 7): <strong>Cyclone</strong> with Burgeon I + Magnified Area I (P4wnyhof) or Rage I + Burgeon I + Close Combat I (Ronarray). Hold it; Herald of Blood does the rest."],
-        ["s2s5", "Save Orbs of Alchemy for a level 16 two-handed sword base in this act (conquestcapped). Highest physical damage wins."],
+        ["s2z3", "<strong>Trial of the Sekhemas</strong> (~level 20): choose <strong>Knight</strong>. Take Companion Damage → <strong>Esteemed Mentor</strong> (Summon Squire). Good place to stop."],
+        ["s2z4", "Set up the <strong>Squire</strong>: give him any one- or two-handed sword (not a talisman; one with Ancestrally Boosted is a bonus). Socket <strong>Earthrend</strong> with <strong>Galvanising Blades</strong> and <strong>Upheaval</strong>, plus <strong>Intimidate</strong>, into his gem."],
+        ["s2z5", "<strong>Ancestral Call</strong> on Charged Slash as soon as you have it: Ziz loves it there. Keep upgrading Elemental Armament and Rage as new tiers drop."],
+        ["s2s5", "Save Orbs of Alchemy for a level 16 two-handed sword base in this act. Highest damage wins; lightning damage is great for this build."],
         ["s2s6", "<strong>Keth:</strong> kill <strong>Kabala, Constrictor Queen</strong> → +2 weapon set points. <strong>Valley of the Titans:</strong> relic → <strong>+1 charm slot</strong>."],
         ["s2s7", "<strong>Deshar:</strong> Final Letter to Shambrin → +2 weapon set points. <strong>Spires of Deshar:</strong> Sisters of Garukhan shrine → +10% Lightning Resistance."],
-        ["s2s8", `Tree: go left for <strong>Rage on melee hit</strong>, more area and damage, then <strong>Singular Purpose</strong> (40% two-handed damage, 16 points) ${T}. Kill the act boss. Good place to stop.`],
-        ["s2o1", "Optional: Parry into Blood Stance for a stronger Cyclone; not required with Blood of the Arena (P4wnyhof).", true],
+        ["s2z8", "Tree: <strong>Blood Rush</strong> (skill speed), then <strong>Smash</strong> and <strong>Beef</strong> (+25 Strength). Kill the act boss. Good place to stop."],
       ],
       setups: [
-        card("Packs · from level 22–23", "2 supports", [mk("Cyclone", "main"), mk("Burgeon I"), mk("Magnified Area I")]),
-        card("Bosses", "unchanged", [mk("Perforate", "main"), mk("Rending Dash", "main"), mk("Intimidate", "main")]),
-        card("Ascendancy · points 1–2", "Master at Arms", [mk("Armour and Evasion", "node"), mk("Formative Years → Blood of the Arena", "node")]),
+        card("Everything", "unchanged", [mk("Bloodied Blade", "main"), mk("Charged Slash", "main"), mk("Ancestral Call")]),
+        card("Squire’s gem", "from the trial", [mk("Summon Squire", "main"), mk("Earthrend", "main"), mk("Galvanising Blades"), mk("Upheaval"), mk("Intimidate", "main")]),
+        card("Ascendancy · points 1–2", "Knight", [mk("Companion Damage", "node"), mk("Esteemed Mentor (Squire)", "node")]),
       ],
-      note: `First pick follows P4wnyhof and guides-factory (Blood of the Arena first, for sustain). Ronarray takes Manifold Master first instead; guides-factory says swap if the first trial feels slow ${U}. Costs and connections ${T}.`,
+      note: `Order from ${VID}: Squire first, then the Kalguuran Standard ${Z}. Costs and connections ${T}.`,
       html: `
 <article class="cp-card trial-sheet" id="trial"><p class="cp-kicker">Trial cheat sheet · Act 2</p><h3>Everything for the first ascension</h3>
 <ul class="checklist" data-group="trial">
   <li><label><input type="checkbox" id="st-level"><span>Level <strong>~20</strong> and <strong>Balbala’s Barya</strong> in your inventory.</span></label></li>
-  <li><label><input type="checkbox" id="st-weapon"><span>Best sword you can get; a 2H with high physical damage if you’re already pathing to Overwhelm.</span></label></li>
+  <li><label><input type="checkbox" id="st-weapon"><span>Best two-handed sword you can get, plus a <strong>spare sword for the Squire</strong> (any sword; keep one from the floor).</span></label></li>
   <li><label><input type="checkbox" id="st-res"><span>Flasks topped up; resistances as high as you can manage.</span></label></li>
-  <li><label><input type="checkbox" id="st-supports"><span>Burgeon I and Magnified Area I spare for Cyclone at level 22–23.</span></label></li>
+  <li><label><input type="checkbox" id="st-gems"><span>Earthrend, Galvanising Blades and Upheaval ready for the Squire (Intimidate moves to him).</span></label></li>
 </ul>
-<p><strong>In the trial:</strong> Bloodied Blade → Charged Slash for packs, Perforate → Rending Dash for the boss, Intimidate first.</p>
+<p><strong>In the trial:</strong> Bloodied Blade → Charged Slash for everything. War Banner down before the boss.</p>
 <p><strong>At the Ascension device:</strong></p>
 <ol>
-  <li>Choose <strong>Master at Arms</strong>.</li>
-  <li>Point 1: <strong>Armour and Evasion</strong> (small). Point 2: <strong>Formative Years</strong>, pick <strong>Blood of the Arena</strong>.</li>
-  <li>Alternative (Ronarray): Passive Points → Manifold Master first, Ruin on your main set.</li>
+  <li>Choose <strong>Knight</strong>.</li>
+  <li>Point 1: <strong>Companion Damage</strong> (small). Point 2: <strong>Esteemed Mentor</strong>: grants Summon Squire.</li>
+  <li>Open the Skills panel: give the Squire a sword and socket his gems.</li>
 </ol>
-<p class="cp-rule">Then: keep leveling to 22–23 and cut Cyclone.</p>
+<p class="cp-rule">Then: keep spamming Charged Slash. Next trial is the Kalguuran Standard.</p>
 </article>`,
     },
     {
-      n: 3, title: "Manifold Master and the Rage engine", meta: "second ascension",
-      intro: "The Trial of Chaos gives the third weapon set: Cyclone on set 1, a boss set on set 2. Blood Rage and Echoing Strikes join the boss rotation.",
+      n: 3, title: "Kalguuran Standard and Echoing Strikes", meta: "second ascension",
+      intro: "The Trial of Chaos gives the Kalguuran Standard. Echoing Strikes arrives around level 31 and turns Charged Slash into the boss burst.",
       steps: [
         ["s3s1", "<strong>Jungle Ruins:</strong> Mighty Silverfist → +2 weapon set points. <strong>Venom Crypts:</strong> Venom Vial to Servi → 25% increased Stun Threshold."],
         ["s3s2", "<strong>Chimeral Wetlands:</strong> kill <strong>Xyclucian</strong> → <strong>Chimeral Inscribed Ultimatum</strong> (Trial of Chaos key)."],
-        ["s3s3", "<strong>Trial of Chaos:</strong> Passive Points (+1 passive point) → <strong>Manifold Master</strong>. Masteries are free: <strong>Ruin</strong> on the Cyclone set (Strikes splash), <strong>Conviction</strong> on the boss set (physical hits are Lucky). Ronarray adds Determination on the third. Good place to stop."],
-        ["s3s4", "Add <strong>Blood Rage</strong> (Cooldown Recovery I, Charge Profusion I), <strong>Echoing Strikes</strong> (Prolonged Duration I) and <strong>Blade Conduit</strong> (Rapid Attacks I, Prolonged Duration I) as they unlock (P4wnyhof)."],
-        ["s3s5", "Boss rotation now: Charged Slash → Intimidate → Perforate (spam) → Rending Dash → repeat (P4wnyhof)."],
-        ["s3s6", "<strong>Jiquani’s Machinarium:</strong> Blackjaw → +10% Fire Resistance. <strong>Azak Bog:</strong> Ignagduk → <strong>+30 Spirit</strong> + Spirit gem. <strong>Aggorat:</strong> Sacrificial Heart → +2 weapon set points."],
-        ["s3s7", "Tree: down the middle to max Rage (P4wnyhof). <strong>Level 30 check:</strong> clear and defence feel fine? Keep going. If not, see Fallbacks (the tree refund is free)."],
-        ["s3o1", "Optional: Molten Vault (Mektul → reforging bench).", true],
+        ["s3z3", "<strong>Trial of Chaos:</strong> Banner Duration → <strong>Bannerlord</strong>, pick the <strong>Kalguuran Standard</strong> (Ziz: he’d take it from the start; skip the Vaal one). It uses your War Banner. Good place to stop."],
+        ["s3z4", "Kalguuran Standard supports (Ziz is testing them): <strong>Living Lightning</strong>, <strong>Shock</strong>, <strong>Potent Exposure</strong>, <strong>Lightning Exposure</strong>: the standard shocks and adds lightning exposure."],
+        ["s3z5", "Level ~31: <strong>Echoing Strikes</strong> (Second Wind, Heightened Charges). Boss combo: banner down → Bloodied Blade → Echoing Strikes → Charged Slash. See <a href=\"#bossing\">Boss combo</a>."],
+        ["s3s6", "<strong>Jiquani’s Machinarium:</strong> Blackjaw → +10% Fire Resistance. <strong>Azak Bog:</strong> Ignagduk → <strong>+30 Spirit</strong>: <strong>Herald of Ash</strong> (Vitality). <strong>Aggorat:</strong> Sacrificial Heart → +2 weapon set points."],
+        ["s3z7", "Tree: <strong>Shockwaves</strong>, <strong>Singular Purpose</strong>, then Rage on Hit → <strong>Prolonged Fury</strong>. Finish the act. Good place to stop."],
+        ["s3z8", "Optional, Ziz’s level-68 setup: <strong>Gladiator’s Prowess</strong> (level ~31) in place of Bloodied Blade, with Rage III, Rapid Attacks II and Charge Inhibitor. Bloodied Blade is fine until then.", true],
       ],
       setups: [
-        card("Set 1 · clear", "Ruin", [mk("Cyclone", "main"), mk("Herald of Blood", "main")]),
-        card("Set 2 · bosses", "Conviction", [mk("Perforate", "main"), mk("Rending Dash", "main"), mk("Echoing Strikes", "main"), mk("Blood Rage", "main")]),
-        card("Ascendancy · points 3–4", "Master at Arms", [mk("Passive Points", "node"), mk("Manifold Master", "node")]),
+        card("Everything", "lightning", [mk("Bloodied Blade", "main"), mk("Charged Slash", "main"), mk("Elemental Armament II"), mk("Lightning Attunement"), mk("Volt"), mk("Ancestral Call")]),
+        card("Boss burst · from ~31", "2 supports", [mk("Echoing Strikes", "main"), mk("Second Wind"), mk("Heightened Charges")]),
+        card("Standard · Bannerlord", "Ziz testing", [mk("Kalguuran Standard", "main"), mk("Living Lightning"), mk("Shock"), mk("Potent Exposure"), mk("Lightning Exposure")]),
+        card("Ascendancy · points 3–4", "Knight", [mk("Banner Duration", "node"), mk("Bannerlord: Kalguuran", "node")]),
       ],
-      note: `Manifold Master turns 6 main-tree points into weapon-set points and gives back 1 ${T}. Act 3 rewards from the 0.5 checklist ${U}.`,
+      note: `Act 3 rewards from the last Early Access checklist ${U}. Gems ${Z}.`,
     },
     {
-      n: 4, title: "Worldcutter on the boss set", meta: "Act 4 · third ascension",
-      intro: "A second two-handed sword on weapon set 2 carries Worldcutter (2H sword only, about level 41–42): three channel stages, each adding damage. Ready Stance → Echoing Strikes → Worldcutter.",
+      n: 4, title: "Lead the Crusade, sword nodes", meta: "Act 4 · third ascension",
+      intro: "Nothing changes in how you play. The third ascension adds Glory for the banner, the tree picks up sword speed, a jewel socket and Spirit of Daresso.",
       steps: [
         ["s4s1", "<strong>Isle of Kin:</strong> Blind Beast → Greater Rune. <strong>Journey’s End:</strong> Omniphobia (with the Dark Mists) → +2 weapon set points."],
-        ["s4s2", `<strong>Whakapanu Island:</strong> Great White One → permanent choice: read both and take the Life/defence one that suits a life build. ${U}`],
+        ["s4s2", `<strong>Whakapanu Island:</strong> Great White One → permanent choice: read both and take the Life/defence one. ${U}`],
         ["s4s3", "<strong>Halls of the Dead:</strong> three trials → resistance tattoo. <strong>Trial of the Ancestors:</strong> Yama the White → +2 weapon set points. <strong>Abandoned Prison:</strong> Goddess of Justice → Life flask recovery."],
-        ["s4s4", "Second 2H sword on weapon set 2: <strong>Worldcutter</strong> (Burgeon I, Heavy Swing) with Echoing Strikes. Boss burst: Ready Stance → Echoing Strikes → hold Worldcutter to full stages, only during a stun or an opening."],
-        ["s4s5", `<strong>Third ascension</strong>: Armour and Evasion → <strong>Defensive Styles</strong>. Option 2 pairs with Blood of the Arena; option 3 (Deflect) feeds Frenzy Charges for Echoing Strikes (guides-factory). Where the third key sits in 1.0 is ${PEND}.`],
-        ["s4s6", `Tree: more physical damage, sword attack speed, and <strong>Ready to Strike</strong> (25% reduced movement penalty while Readied) ${T}. Cap resistances, then finish the act. Good place to stop.`],
-        ["s4o1", "Optional: Eye of Hinekora (+5% max Mana), Singing Caverns clam (all-res amulet), Arastas bells.", true],
+        ["s4z4", "<strong>Third ascension:</strong> Banner Area → <strong>Lead the Crusade</strong> (Ziz picks Crusade of Justice). Skills that need Glory generate it over time, so the banner is up more often."],
+        ["s4z5", "Upgrades as they drop: <strong>Rage III</strong> on Bloodied Blade, <strong>Ancestral Call II</strong> on Charged Slash, <strong>Seething Metal</strong> if you have Spirit left."],
+        ["s4z6", "Tree: <strong>Battle Dance</strong>, sword damage and speed, a <strong>jewel socket</strong> (attack speed, damage, lightning), <strong>Spirit of Daresso</strong> (sword skills from Ready Stance can be Echoed), <strong>Heavy Blade</strong>, <strong>Ripping Blade</strong>. Cap resistances, finish the act. Good place to stop."],
+        ["s4o1", "Optional: Eye of Hinekora (+5% max Mana), Singing Caverns clam (all-res amulet).", true],
       ],
       setups: [
-        card("Set 2 · boss burst", "Conviction", [mk("Echoing Strikes", "main"), mk("Worldcutter", "main"), mk("Burgeon I"), mk("Heavy Swing")]),
-        card("Set 1 · clear", "Ruin", [mk("Cyclone", "main"), mk("Herald of Blood", "main")]),
-        card("Ascendancy · points 5–6", "Master at Arms", [mk("Armour and Evasion", "node"), mk("Defensive Styles", "node")]),
+        card("Everything", "upgrades", [mk("Bloodied Blade", "main"), mk("Rage III"), mk("Rapid Attacks II"), mk("Charged Slash", "main"), mk("Ancestral Call II")]),
+        card("Spirit", "as it allows", [mk("War Banner", "main"), mk("Herald of Ash", "main"), mk("Seething Metal", "main")]),
+        card("Ascendancy · points 5–6", "Knight", [mk("Banner Area", "node"), mk("Lead the Crusade", "node")]),
       ],
-      note: `Worldcutter was overtuned in the LA preview (Mordarim: expect it nerfed) ${U}. Act 4 rewards from the 0.5 checklist ${U}.`,
+      note: `Act 4 rewards from the last Early Access checklist ${U}. Ziz hadn’t done his third ascension when he recorded; the order is what he said he’d take ${Z}.`,
     },
     {
-      n: 5, label: "5–6", title: "New acts, then maps", meta: "route pending",
-      intro: "Acts 5 and 6 are new in 1.0 and have no route yet. Take every permanent reward you see (Spirit, resistances, passive points, life) and expect the old Interlude rewards to show up here.",
+      n: 5, label: "5–6", title: "New acts, then maps", meta: "Giant’s Blood later",
+      intro: "Acts 5 and 6 are new in 1.0 and Ziz didn’t describe them. Keep playing the same way; the tree continues into Rage, Mass Hysteria and two-handed damage.",
       steps: [
         ["s5s1", "Before Act 5: resistances capped, life on every slot, movement speed boots."],
-        ["s5s2", `Take every permanent reward; note where they were so this page can be updated ${PEND}.`],
-        ["s5s3", "<strong>Fourth ascension:</strong> Attack Damage → <strong>Traditions of Combat → Karui Artefacts</strong> (+200 maximum Life). Vaal Artefacts instead if you go heavy bleed."],
-        ["s5s4", "Full boss rotation (guides-factory): Intimidate → Bloodied Blade / Charged Slash to shock → Sand Scour or Sword Slash until Primed for Stun → heavy stun → Blood Rage + Echoing Strikes → full Worldcutter."],
-        ["s5s5", "Entering maps: re-check gear, then the <a href=\"#pending\">Pending list</a> against live poe.ninja data."],
-        ["s5o1", "Optional: Lessons in War (Conduit of the Stormy Seas + Lightning Strikes) instead of Traditions of Combat, only with a spare weapon.", true],
+        ["s5z2", "Take every permanent reward you see (Spirit, resistances, passive points, life)."],
+        ["s5z3", "<strong>Giant’s Blood</strong> (two-handers in one hand) <strong>only</strong> when you have a second good two-handed sword <em>and</em> the Strength for both. Ziz got there around level 45–50 with Strength on his ring, amulet and helmet and Jarngreipr gloves. Without the gear, skip it and take the next nodes."],
+        ["s5z4", "Tree after that: max Rage → <strong>Battle Trance</strong>, attack speed → <strong>Mass Hysteria</strong>, two-handed damage → <strong>Colossal Weapon</strong>, <strong>Overwhelm</strong>, <strong>Adrenaline Rush</strong>, dual-wield speed → <strong>Blade Flurry</strong>."],
+        ["s5z5", `<strong>Fourth ascension:</strong> Ziz hadn’t taken it yet ${PEND}. Check his planner when you get there.`],
+        ["s5z6", "Entering maps: re-check gear, then Ziz’s planner for anything he changed."],
+        ["s5o1", "Optional, his weapon set 2: a dagger for <strong>Shroud</strong> (mobility; resets on kill) and a shield for <strong>Parry</strong>. He barely parries.", true],
       ],
       setups: [
-        card("Ascendancy · points 7–8", "Master at Arms", [mk("Attack Damage", "node"), mk("Traditions of Combat: Karui", "node")]),
-        card("Mapping", "one button", [mk("Cyclone", "main"), mk("Herald of Blood", "main")]),
+        card("Mapping", "unchanged", [mk("Bloodied Blade", "main"), mk("Charged Slash", "main")]),
+        card("Weapon set 2 · optional", "dagger + shield", [mk("Shroud", "main"), mk("Parry", "main")]),
       ],
-      note: `Endgame uniques creators plan around: The Taming, Berek’s Grip / Pass, Birth of Fury, Atziri’s Acuity (Ronarray, Warlug) ${U}.`,
+      note: `Ziz’s level-68 gear: two two-handed swords, Jarngreipr gloves, Strength on several slots ${Z}. Items in his planner are what he had, not a shopping list.`,
     },
   ],
   after: [
     {
-      id: "ascendancy", title: "Ascendancy: Master at Arms vs Knight (verdict and order)",
+      id: "ascendancy", title: "Ascendancy: Knight (Ziz’s order), Master at Arms as the alternative",
       html: `
-<div class="callout info"><p class="lead">Verdict (Dec 10): Master at Arms for this build — moderate-low confidence</p><p>On paper it solves the 2H sword build’s two weak points (no parry for Blood Stance; few Frenzy Charges for Echoing Strikes and Sand Scour), it adds a third weapon set with free masteries that fit Cyclone and the warcry boss burst, and it has explicit defensive picks. The Knight’s edge is the Squire and banners, and <em>real hands-on footage</em> (Karn, Wudijo): nobody has played Master at Arms yet. Because you can likely respec by redoing a trial (community wiki, 1.0 rules unconfirmed), the downside of trying it is limited. ${U}</p></div>
-<h3>Head to head for the 2H sword build (Bloodied Blade/Charged Slash → Cyclone + Echoing Strikes → Worldcutter)</h3>
-<div class="tbl-wrap"><table class="tbl">
-<thead><tr><th></th><th>Master at Arms</th><th>Knight</th></tr></thead>
-<tbody>
-<tr><td>League-start power</td><td>Strong on paper: many free-allocate Weapon Masteries and a choice-heavy tree (27 choices per Maxroll). Several nodes need level 64 skills (see below) or an unconfirmed Blood Loss interaction. ${U}</td><td>Squire and banners from the first trial (Act 2). Seen in about 5–6 h of creator hands-on (Karn, Wudijo); Vaal Standard looked strong in demos. Banner Glory was nerfed in 1.0.0 ${O}.</td></tr>
-<tr><td>Feel and clear speed</td><td>Pinpoint: 20% less movement speed penalty from using skills while moving (Cyclone is the skill that has that penalty), 20% increased cooldown recovery. Ruin: Strikes deal Splash Damage (Cyclone is a Strike). ${O} for the wording, effect size in play ${PEND}.</td><td>Squire fights alongside you and lags if you dash; banner/Vaal blood ground gives Blood Stance while you spin on it. Clear speed still the open question for Cyclone in general.</td></tr>
-<tr><td>Bossing</td><td>Ruin: Warcries Empower an additional Attack (fits Intimidate + Infernal Cry before Worldcutter). Third weapon set for a boss sword; thrown-weapon fields (Conduit/Forge/Tempest) as extra damage.</td><td>Liberator’s Chariot opener (heavy stun), boss-damage node, Honourbound waves, Squire. Banners give 50% less Glory from Unique monsters ${O}.</td></tr>
-<tr><td>Defences</td><td>Pick one of three: Rage-based life-loss prevention (up to 50%, then lost over 4 s, 30% less effect of Rage), Life Leech can Overflow maximum Life (80% less Leeched while on Full Life), or Deflect (grants a Frenzy Charge). Karui Artefacts: +200 to maximum Life. ${O}</td><td>Valour from Honourbound; the node’s own values are ${PEND}.</td></tr>
-<tr><td>Gear needs</td><td>Two or three weapons (a second 2H sword for set 2, a spare for a weapon throw). Weapons have 20% reduced Attribute Requirements. 6 Passive Skill Points become Weapon Set Skill Points.</td><td>One main weapon plus whatever the Squire needs (he can wear uniques).</td></tr>
-<tr><td>Skill choice</td><td><strong>Does not change the core plan</strong>: P4wnyhof still plans Bloodied Blade → Haemorrhage → Perforate, Cyclone + Echoing Strikes, and Worldcutter in a second weapon set. It opens up Slam-based picks (Blades of the Blackguard), swapping to a mace or dagger set, and warcry stacking.</td><td>Squire casts Earthrend for Blade Plunge; Vaal Standard feeds Cyclone.</td></tr>
-</tbody></table></div>
-<h3>Creator and site takes (Dec 9–10, second-hand unless noted)</h3>
-<ul>
-  <li><strong>P4wnyhof</strong> (YouTube, “${a("https://www.youtube.com/watch?v=Pizopvaz4Xs", "Master at Arms Just Nuked My PoE 2 Duelist Plans")}”, I read the transcript): “I’m a Master at Arms fanboy now.” His reasoning: Master at Arms “seems to be able to do everything better that the Knight can do. Only that the Knight has his Squire”; faster, more bleed, more healing, more defensive. He still plans the same skills. He admits he is “foaming out of my mouth over the new and hot thing”.</li>
-  <li><strong>Maxroll</strong> (Cptn Garbage, ${a("https://maxroll.gg/poe2/news/path-of-exile-2-the-master-at-arms-ascendancy-reveal", "reveal summary")}): “by far the most choice-rich Ascendancy released in PoE 2”, “an absolutely excellent addition to the Sword archetype”; calls the first defensive option very powerful on a Rage-stacking build with good recovery. Zen_M (${a("https://maxroll.gg/poe2/resources/master-at-arms-ascendancy-overview", "overview")}): “a good choice for the Duelist’s sword skills like Cyclone and Perforate”.</li>
-  <li><strong>Fubgun</strong> posted “wtf is this ascendancy lmao” on X right after the reveal (I could not open the post; treat it as excitement, not analysis). Players on X noted the third weapon set and free mastery points.</li>
-  <li><strong>Sceptic notes (mine):</strong> nobody has tested it; the “Requires: Level 64” worry is resolved (the export lists the skills at level 1 with no level requirement ${T}); Blood Stance via Blood Loss is an assumption; a thrown weapon can’t attack until recalled; the Knight has the only hands-on footage.</li>
-</ul>
-<h3>Suggested order (Master at Arms), with the real costs</h3>
-<p class="note">Costs and connections from ${GGG} ${T}. <strong>Updated Dec 11:</strong> order now follows P4wnyhof and guides-factory (Blood of the Arena first); Ronarray takes Manifold Master first ${U}.</p>
+<div class="callout info"><p class="lead">Knight, in Ziz’s order</p><p>Squire first, then the Kalguuran Standard, then Lead the Crusade. Ziz said that if he could start again he’d take the Kalguuran Standard from the beginning and skip the Vaal one and the bleed setup ${Z}. Each Knight notable costs 2 points (a small node + the notable) ${T}.</p></div>
 <div class="tbl-wrap"><table class="tbl">
 <thead><tr><th>Ascension</th><th>Points</th><th>Take</th><th>Why</th></tr></thead>
 <tbody>
-<tr class="hl-row"><td>1 · Act 2 trial (~20)</td><td>2</td><td>Armour and Evasion → <strong>Formative Years: Blood of the Arena</strong></td><td>Your physical hits cause Blood Loss: life leech and a bleed engine with no Parry needed. Sustain is what a melee campaign needs most.</td></tr>
-<tr class="hl-row"><td>2 · Act 3 Trial of Chaos</td><td>2</td><td>Passive Points (+1 point) → <strong>Manifold Master</strong></td><td>Third weapon set and a free Weapon Mastery per set: <em>Ruin</em> on the Cyclone set (Strikes splash), <em>Conviction</em> on the boss set. Costs 6 main-tree points as weapon-set points (1 back).</td></tr>
-<tr><td>3</td><td>2</td><td>Armour and Evasion → <strong>Defensive Styles</strong></td><td>Option 2 pairs with Blood of the Arena; Deflect option feeds Frenzy Charges for Echoing Strikes.</td></tr>
-<tr><td>4</td><td>2</td><td>Attack Damage (15%) → <strong>Traditions of Combat</strong></td><td>Karui Artefacts: +200 maximum Life. Vaal Artefacts if you go heavy bleed.</td></tr>
+<tr class="hl-row"><td>1 · Act 2 Sekhemas (~20)</td><td>2</td><td>Companion Damage → <strong>Esteemed Mentor</strong></td><td>Grants <strong>Summon Squire</strong>: a reviving companion one level below you who takes 80% less damage, wears the sword you give him and uses the gems you socket ${T}.</td></tr>
+<tr class="hl-row"><td>2 · Act 3 Trial of Chaos</td><td>2</td><td>Banner Duration → <strong>Bannerlord</strong>: Kalguuran Standard</td><td>Lightning standard on your War Banner. Ziz runs it with shock and lightning exposure supports.</td></tr>
+<tr><td>3</td><td>2</td><td>Banner Area → <strong>Lead the Crusade</strong></td><td>Skills that need Glory generate 3 Glory every 2 seconds ${T}, so the banner comes back faster. Ziz picks “Crusade of Justice” ${U}.</td></tr>
+<tr><td>4</td><td>2</td><td>${PEND}</td><td>Not taken in Ziz’s video. Options: Honourbound (Valour, waves of justice), Glorious Entrance (Liberator’s Chariot), Righteous Bastion (Guard from blocked damage, needs a shield) ${T}.</td></tr>
 </tbody></table></div>
-<p><strong>Masteries with three sets:</strong> <em>Ruin</em> on the Cyclone/clear set, <em>Conviction</em> (Physical damage with Hits is Lucky, Final Strikes twice) on the boss set (P4wnyhof, Ronarray), and <em>Determination</em> (Ronarray) or <em>Pinpoint</em> (20% less movement penalty while using skills) on the third. Masteries are free to allocate ${T}.</p>
-<p><strong>Lessons in War</strong> (weapon throws) costs 2 more (Attack Speed → Lessons in War) and doesn’t fit with the four above. Swap Traditions of Combat for it only if you carry a spare weapon.</p>
-<h3>Knight as alternative (old order, unchanged)</h3>
-<p class="note">Knight nodes were not changed in GGG’s Dec 8 or Dec 10 updates ${O}. Each Knight notable is also 2 points (small node + notable); Oathsworn sits behind Honourbound and Lead the Crusade behind Bannerlord or Glorious Entrance ${T}. Order: <strong>Esteemed Mentor (Squire)</strong> + <strong>Bannerlord (Vaal Standard)</strong> first, then Honourbound and the boss-damage node, Liberator’s Chariot last. Details: Esteemed Mentor → Summon Squire (a companion one level below you; GGG: “also really good as a support class for a traditional sword build”), Bannerlord (one of five Standards; Vaal makes Blood Fields, about 30–35% extra physical per Karn/Wudijo), Honourbound (Valour, waves of about 270% attack damage per Karn), Glorious Entrance → Liberator’s Chariot (558% attack damage at level 15, notes image). Banner changes ${O}: 100 Glory per banner, 10 s duration, one per type, half the Glory per hit, 50% less Glory from Unique monsters.</p>
+<h3>The Squire</h3>
+<ul>
+  <li><strong>Lazy setup (what Ziz uses):</strong> any sword, ideally with Ancestrally Boosted. In his gem: <strong>Earthrend</strong> with <strong>Galvanising Blades</strong> (most important) and <strong>Upheaval</strong>, then <strong>Intimidate</strong>. Ziz’s maths: Galvanising Blades is about 20% more damage plus electrified blades, Intimidate about 10% more ${Z}.</li>
+  <li><strong>Try-hard setup (skip for now):</strong> one or two Greentusk uniques and Engage with Faster Attacks so the Squire spams Frenzy Charges while you stand next to him. Ziz calls it brain-melting.</li>
+  <li>The Squire can’t use talismans, only melee martial weapons, and gets +25 to an attribute per socketed gem that needs it ${T}.</li>
+</ul>
+<h3>Master at Arms instead?</h3>
+<p>Still a fine pick and one of the most played ascendancies on the day-1 ladder. The skills on this page work with it too. The old Master at Arms order was Blood of the Arena → Manifold Master (Ruin on the main set) → Defensive Styles → Traditions of Combat (Karui Artefacts, +200 Life); every node is listed below in <a href="#maa-nodes">Master at Arms: every node</a>. Ziz’s route is the one proven into maps, so it’s the one to follow ${U}.</p>
 <h3>Where the points come from</h3>
-<p>Community wiki, via ${a("https://waypost.gg/poe-2/ascend", "Waypost")} (not confirmed in the 1.0.0 notes, which only add that multi-choice nodes now show as a list): 8 points total, 2 per ascension. First 2: Act 2 Trial of the Sekhemas with Balbala’s Barya, or Act 3 Trial of Chaos (Chimeral Inscribed Ultimatum). Third set via Elzarah’s Djinn Barya. ${U} The tree export confirms 8 points’ worth of 2-point notables, which fits 2 per ascension ${T}.</p>`,
+<p>8 points total, 2 per ascension: Act 2 Trial of the Sekhemas (Balbala’s Barya), Act 3 Trial of Chaos (Chimeral Inscribed Ultimatum), then later trials ${U}.</p>`,
     },
     {
-      id: "tree", title: "Passive tree (official data, Dec 10)",
+      id: "tree", title: "Passive tree (Ziz’s exact points)",
       html: `
 <div class="p2tree" data-plan="sword-knight"><p class="note">Loading the passive tree…</p></div>
-<p class="note">Interactive tree: GGG’s official 1.0 data, with the path drawn from P4wnyhof’s Dec 11 act-by-act directions (Attack Damage → two-handed area → Overwhelm; then Rage on Hit → Singular Purpose; then max Rage; then Ready to Strike, Ripping Blade, Spirit of Daresso). The exact route between goals is the shortest path, picked by script, not by a creator: if P4wnyhof’s planner differs, follow his. Point totals include weapon-set points from quests ${U}.</p>
-<p class="note">Read from ${GGG} (1.0.0 preview, Dec 10 7:12 PM Toronto) ${T}. “Points” is the shortest path from the Duelist/Mercenary start, counting the notable. No creator PoB exists for this on the 1.0 tree yet, so the grouping is <strong>my reading</strong>; switch to a creator tree when one is out ${PEND}.</p>
-<h3>Leveling, roughly in this order</h3>
+<p class="note">Interactive tree: GGG’s official 1.0 tree data, with <strong>Ziz’s own allocation order</strong> copied node for node from ${PLAN} (91 points at level 68) ${Z}. The act buttons cut his order at about the points you’ll have by then (levels plus quest points); that cut-off is my estimate ${U}. Two notables near the start (Guts and Glory, Armed to the Teeth) and the small nodes before them are named as in his planner: GGG’s Dec 10 preview export still calls that cluster Projectile, so read their text in game.</p>
+<h3>His order, notable by notable</h3>
 <div class="tbl-wrap"><table class="tbl">
-<thead><tr><th>Points</th><th>Notable</th><th>What it gives</th><th>Why for this build</th></tr></thead>
+<thead><tr><th>Points</th><th>Notable</th><th>What it gives</th></tr></thead>
 <tbody>
-<tr><td>5</td><td>Battle-hardened</td><td>Hits against you: 20% reduced crit damage bonus; 20% Armour and Evasion; +5 Str/Dex</td><td>Cheap early defence on the way out</td></tr>
-<tr><td>7</td><td>Hard to Kill / Feel no Pain</td><td>0.75% Life regen + 40% faster life flask / 20% Stun Threshold + 20% Armour and Evasion</td><td>Campaign sustain and stun protection for melee</td></tr>
-<tr class="hl-row"><td>9</td><td>Devastation</td><td>15% increased Attack Area Damage; 12% increased Attack Area of Effect</td><td>Bloodied Blade, Charged Slash and Cyclone are area attacks</td></tr>
-<tr class="hl-row"><td>10</td><td>Heavy Weaponry</td><td>15% Melee Damage; 15% melee Stun buildup; +15 Strength</td><td>Damage + Strength for 2H swords</td></tr>
-<tr><td>11</td><td>Colossal Weapon / Adrenaline Rush</td><td>12% Attack AoE, +10 Str / 8% Attack Speed + 4% Movement Speed if you killed recently</td><td>Clear speed</td></tr>
-<tr class="hl-row"><td>12</td><td>Overwhelm</td><td>25% increased Damage with Two Handed Weapons; 15% Stun buildup</td><td>Core 2H damage</td></tr>
-<tr><td>12–14</td><td>Jewel sockets</td><td>Three sockets 12–14 points from the start</td><td>Fill once you have jewels</td></tr>
-<tr><td>13</td><td>Brutal / Press the Advantage</td><td>16% Melee Damage, +10 Str / 20% AoE after stunning with a 2H melee weapon</td><td>More 2H scaling</td></tr>
-<tr><td>14</td><td>Ready to Strike</td><td>25% reduced Movement Speed Penalty while Readied</td><td>Fits the stance play while leveling</td></tr>
-<tr><td>15</td><td>Perpetual Motion</td><td>50% chance to avoid Stun while Channelling; 25% Mana Cost Efficiency of Channelling skills</td><td>Worth it if Cyclone/Worldcutter channel in your version ${U}</td></tr>
-<tr><td>15</td><td>The Frenzied Bear / Greatsword</td><td>25% damage + 5% skill speed after consuming a Frenzy Charge / +30% crit damage bonus and +0.3 m reach with 2H</td><td>Frenzy for Echoing Strikes; reach for Cyclone</td></tr>
-<tr class="hl-row"><td>16</td><td>Singular Purpose</td><td>40% increased Damage with Two Handed Weapons; 20% Stun buildup; 5% reduced Attack Speed</td><td>Biggest 2H damage node nearby</td></tr>
+<tr><td>5</td><td>Guts and Glory</td><td>Attack cluster next to the start (text in game) ${U}</td></tr>
+<tr><td>8</td><td>Armed to the Teeth</td><td>Same cluster (text in game) ${U}</td></tr>
+<tr class="hl-row"><td>24</td><td>Blood Rush</td><td>6% increased Skill Speed; part of skill mana costs converted to life costs ${T}</td></tr>
+<tr><td>27</td><td>Smash</td><td>20% increased melee damage, 40% increased against heavy-stunned enemies ${T}</td></tr>
+<tr><td>31</td><td>Beef</td><td>+25 Strength ${T}</td></tr>
+<tr><td>36</td><td>Shockwaves</td><td>25% increased area of effect after stunning with a two-handed melee weapon ${T}</td></tr>
+<tr class="hl-row"><td>38</td><td>Singular Purpose</td><td>40% increased damage with two-handed weapons; 20% stun buildup; 5% reduced attack speed ${T}</td></tr>
+<tr><td>42</td><td>Prolonged Fury</td><td>Rage is lost 25% slower (after three Rage on Hit nodes) ${T}</td></tr>
+<tr><td>54</td><td>Battle Dance</td><td>35% increased attack damage while moving ${T}</td></tr>
+<tr><td>59–60</td><td>Jewel socket, Spirit of Daresso</td><td>Sword skills used from Ready Stance have 20% chance to be Echoed ${T}</td></tr>
+<tr><td>62–63</td><td>Heavy Blade, Ripping Blade</td><td>Sword area and attack speed per enemy killed recently ${T}</td></tr>
+<tr><td>67</td><td>Giant’s Blood (keystone)</td><td>Two-handers in one hand, but triples weapon attribute requirements. <strong>Only with the gear</strong> (see Acts 5–6) ${T}</td></tr>
+<tr><td>71</td><td>Battle Trance</td><td>+8 maximum Rage (after three +2 Rage nodes) ${T}</td></tr>
+<tr><td>75</td><td>Mass Hysteria</td><td>Attack speed for you and allies in your Presence ${T}</td></tr>
+<tr><td>80–82</td><td>Colossal Weapon, Overwhelm</td><td>12% attack area +10 Strength; 25% two-handed damage ${T}</td></tr>
+<tr><td>86–91</td><td>Adrenaline Rush, Blade Flurry</td><td>Speed if you killed recently; attack speed while dual wielding ${T}</td></tr>
 </tbody></table></div>
-<h3>If you lean into bleed</h3>
-<p>Bloodletting (11: 20% attack damage vs bleeding, bleed 10% faster), Staggering Wounds (12: 15% bleed magnitude), Slicing Stance (15: 40% bleed magnitude for skills used while Readied), Aggravation (15), and the <strong>Crimson Assault</strong> keystone (12: your bleeds are Aggravated, 1 s base duration, 50% more bleed magnitude) ${T}. Crit chance is almost gone from the tree ${O}, so skip crit-bleed nodes like Perfectly Placed Knife.</p>
-<h3>Skip for this build</h3>
-<p>Projectile, crossbow and grenade notables on the Mercenary side (Remorseless, Ricochet, Specialised Shots, Trarthan Ingenuity), dual-wield nodes (Blade Flurry, Cross Strike) and Giant’s Blood (2H weapons in one hand; triples attribute requirements) ${T}.</p>`,
+<p class="note">His video order differs a little from the planner (he mentions Prolonged Fury, then Mass Hysteria, then max Rage); the planner is his snapshot of the finished character, so the viewer follows it. He also says he may go for lightning nodes or the Greatsword area next.</p>`,
     },
     {
       id: "maa-nodes", title: "Master at Arms: every node as GGG published it",
@@ -380,81 +340,63 @@ export default {
 </details>`,
     },
     {
-      id: "gear", title: "Gear priorities and budget",
+      id: "gear", title: "Gear priorities",
       html: `
 <ul class="checklist" data-group="gear">
-  <li><label><input type="checkbox" id="g-sword"><span><strong>2H sword first</strong> (Mordarim: “the two-handed sword comes first”): flat physical, % increased physical, attack speed. Flat lightning/cold is a bonus. Crit is mostly off the tree.</span></label></li>
-  <li><label><input type="checkbox" id="g-set2"><span><strong>Second and third weapon (Master at Arms):</strong> Manifold Master gives a third set with a free Weapon Mastery each, and weapons get 20% reduced Attribute Requirements, so a second 2H sword (or a spare weapon for the throw skills) is cheaper to equip. Budget one extra weapon, not a full second build. ${U}</span></label></li>
-  <li><label><input type="checkbox" id="g-boots"><span><strong>Boots: movement speed</strong> (Korbyn: most important stat).</span></label></li>
-  <li><label><input type="checkbox" id="g-flat"><span>Gloves and rings: flat damage to attacks (physical &gt; lightning &gt; cold &gt; fire).</span></label></li>
-  <li><label><input type="checkbox" id="g-life"><span>Life on body armour and belt, resistances and attributes everywhere (Str/Dex).</span></label></li>
-  <li><label><input type="checkbox" id="g-amu"><span>Amulet: life, resistances, + level of all melee skills.</span></label></li>
-  <li><label><input type="checkbox" id="g-craft"><span>Crafting cheap upgrade: a sword with only about 22 flat physical plus a physical essence is roughly a 3x upgrade (Sejrin/Karn); gold gamble sword bases. ${U}</span></label></li>
+  <li><label><input type="checkbox" id="gz-sword"><span><strong>Two-handed sword:</strong> damage first; lightning damage is great since most of the build’s damage is lightning. Ziz barely upgraded and was still fine on a level-22 sword at level 44 ${Z}.</span></label></li>
+  <li><label><input type="checkbox" id="gz-squire"><span><strong>A sword for the Squire</strong> from the first trial on. Any sword works; Ancestrally Boosted is a bonus.</span></label></li>
+  <li><label><input type="checkbox" id="g-boots"><span><strong>Boots: movement speed</strong>, plus life and resistances.</span></label></li>
+  <li><label><input type="checkbox" id="gz-def"><span><strong>Armour and life</strong> on body, helmet, belt; resistances everywhere. Ziz says he isn’t very tanky and would add a lot more armour on hardcore ${Z}.</span></label></li>
+  <li><label><input type="checkbox" id="gz-str"><span><strong>Strength</strong> on rings, amulet and helmet once you plan Giant’s Blood: two two-handers with tripled requirements need a lot. Ziz used <strong>Jarngreipr</strong> gloves for the Strength ${Z}.</span></label></li>
+  <li><label><input type="checkbox" id="g-craft"><span>Cheap upgrades: craft the Red Vale base and the Act 2 level-16 base with Orbs of Alchemy; gold-gamble sword bases at vendors.</span></label></li>
 </ul>
-<h3>Week-1 upgrade path</h3>
-<p class="note">Order is my suggestion from the creator priorities; prices unknown until the economy opens.</p>
-<ol>
-  <li>Vendor / Agnar 2H while leveling.</li>
-  <li>Rare 2H with flat physical and attack speed.</li>
-  <li>Boots with movement speed plus life and resistances.</li>
-  <li>Rings and gloves with flat damage.</li>
-  <li>Possible boss swap: <strong>Hiltless</strong> (2H, level 27, about 2x the damage of a normal sword, each attack costs 8% of your life). Sustain is the risk ${U}.</li>
-</ol>
-<p>Endgame ideas floated by Korbyn (do not buy until prices settle; <strong>The Taming</strong> “if not nerfed”): The Taming (Cyclone is a Wind skill: all three elemental ground types, “Gain 150% of damage”), Vestige of Darkness + Herald of Ice for freeze clear, The Coming Calamity on the Squire. ${U}</p>`,
+<p class="note">Uniques Ziz mentions (none required): Wake of Destruction boots (he wants to replace them) and Blood Price. He is also trying Seething Metal, a Spirit skill: fun, not overpowered. Prices unknown until the economy settles.</p>`,
     },
     {
       id: "defences", title: "Defences",
       html: `
-<p class="note">Thin section on purpose: nobody has published a tested defensive setup and Master at Arms is unplayed. Defensive notables near the start are listed in <a href="#tree">Passive tree</a>. ${PEND}</p>
 <ul>
-  <li><strong>Base:</strong> Str/Dex class: armour/evasion hybrid plus life. Life on every piece (Korbyn). Elemental resistances capped at 75% as usual.</li>
-  <li><strong>Master at Arms, Defensive Styles (pick one)</strong> ${O}: (1) Prevent 0.5% of Life Loss from Hits per Rage up to 50%, then lose that much Life over 4 seconds, with 30% less effects of Rage. (2) Life Leech can Overflow maximum Life, with 80% less Life Leeched while on Full Life. (3) Deflect the next Hit you take if you haven’t Deflected Recently, and gain a Frenzy Charge when you do. My lean: option 3 for this build because the Frenzy Charge feeds Echoing Strikes and Sand Scour; option 1 if your supports build a lot of Rage. Real numbers need a PoB. ${U}</li>
-  <li><strong>Master at Arms extras:</strong> Karui Artefacts +200 maximum Life and Guard from Mana Flasks (100% of recovery for 4 s); Blood of the Arena leeches Life from Blood Loss (32% on Killing Blow, 18% of Blood Loss consumed) ${O}; Consideration mastery +15% Block chance.</li>
-  <li><strong>Knight alternative:</strong> Honourbound Valour. The unique The Knight-errant is officially listed with 1% more armour and evasion per Valour up to 40%; the Knight node’s own values are ${PEND}. Banner aura and Squire for support.</li>
-  <li><strong>Parry:</strong> Dance with Death keystone (moved to the Duelist area): “Hits with Parry Heavily Stun enemies unless you have Danced with Death…” ${O}. Parry needs a 1H sword in the off hand, so a 2H sword build has no parry: that is why Master at Arms’ Frenzy/Blood-Loss options matter.</li>
-  <li><strong>Charms:</strong> 6 charm slots. <strong>Emergency Aid</strong> keystone (SE of the Duelist/Mercenary start): companions use your life flasks at Low Life, only useful with the Squire ${O}.</li>
-  <li><strong>Heavy stun threshold:</strong> Bloodied Blade gives +42% Stun Threshold and +0.8 m melee range while channelling (preview tooltip).</li>
+  <li><strong>Base:</strong> armour/evasion hybrid with life on every slot, elemental resistances capped at 75%.</li>
+  <li><strong>Squire:</strong> he takes 80% less damage and has +30% to all elemental resistances, so he rarely dies and keeps aggro off you ${T}.</li>
+  <li><strong>Banner:</strong> keep it up; Lead the Crusade makes it come back sooner.</li>
+  <li><strong>Herald of Ash with Vitality</strong> in Ziz’s planner; he says Vitality isn’t essential ${Z}.</li>
+  <li><strong>Charms:</strong> 6 charm slots in 1.0 ${O}. Fill them as you find them.</li>
+  <li>If you die a lot in Acts 4–6, slow down and buy armour and life before more damage (Ziz’s own advice for hardcore).</li>
 </ul>`,
     },
     {
-      id: "bossing", title: "Bossing rotation",
+      id: "bossing", title: "Boss combo",
       html: `
 <div class="rot"><ol class="rot-steps">
-  <li><span class="rot-n">1</span><div><strong>Swap to the boss weapon set</strong> (Manifold Master set 2, Ruin mastery). Knight alternative: open with Liberator’s Chariot and drop the Vaal Standard instead. ${U}</div></li>
-  <li><span class="rot-n">2</span><div><strong>Warcries:</strong> Intimidate, then Infernal Cry (they don’t break Ready Stance). Ruin: Warcries Empower an additional Attack ${O}.</div></li>
-  <li><span class="rot-n">3</span><div><strong>Charges and stance:</strong> Blood Rage → Frenzy Charges (or a Deflect charge); Sand Scour for Sand Stance, or Bloodied Blade into Blood Stance if Blood of the Arena makes it bleed. ${U}</div></li>
-  <li><span class="rot-n">4</span><div><strong>Echoing Strikes</strong> (more repeats per Frenzy Charge).</div></li>
-  <li><span class="rot-n">5</span><div><strong>Worldcutter</strong>, three stages, 2.67 s swing. Hard to land: wait for a heavy stun window or an opener. Ruin makes Strikes splash; whether that applies to Worldcutter is ${PEND}.</div></li>
-  <li><span class="rot-n">6</span><div><strong>Cyclone</strong> between windows for movement and damage (Pinpoint set).</div></li>
+  <li><span class="rot-n">1</span><div><strong>War Banner down</strong> before the fight (the Kalguuran Standard comes with it from the second ascension).</div></li>
+  <li><span class="rot-n">2</span><div><strong>Blood Rage</strong> if you use it (Ziz’s lazy setup has it; optional).</div></li>
+  <li><span class="rot-n">3</span><div><strong>Bloodied Blade</strong> (or Gladiator’s Prowess later): hold until Ready Stance.</div></li>
+  <li><span class="rot-n">4</span><div><strong>Echoing Strikes</strong> while in Ready Stance: afterimages repeat your next strike.</div></li>
+  <li><span class="rot-n">5</span><div><strong>Charged Slash</strong>: it gets echoed. Repeat from 3.</div></li>
 </ol></div>
-<p class="note">Source: Mordarim’s boss combo and P4wnyhof’s Dec 10 plan (“a weapon set to Worldcutter and nuke bosses”); GGG’s ExileCon demo for the sand/buried-blade combo. The Earthrend (Pin) + Combat Frenzy → Sand Scour → Blade Plunge combo was described as the strongest boss burst and is <strong>announced to be nerfed</strong>; treat it as a bonus, not the plan. Banners give 50% less Glory from Unique monsters ${O}, which is one reason the Knight alternative is weaker on bosses than previews looked.</p>`,
+<p class="note">From ${VID} ${Z}. Ziz says he got the combo wrong half the time and still melted bosses, so don’t stress the order. Before level ~31 (no Echoing Strikes) it’s just Bloodied Blade → Charged Slash with Intimidate from the Squire.</p>`,
     },
     {
-      id: "fallback", title: "Fallback builds and the level-30 switch",
+      id: "fallback", title: "Fallbacks",
       html: `
-<div class="callout warn"><p class="lead">Decide by about level 30</p><p>If clear is slow, Cyclone feels clunky or defences don’t hold in Acts 3–4, switch rather than push into maps. The Hooded One can reshape gems for gold, tree refund is free, so a re-roll costs little (ascendancy respec rules in 1.0 are unconfirmed).</p></div>
 <div class="tbl-wrap"><table class="tbl">
-<thead><tr><th>Fallback</th><th>Why</th><th>1.0.0 facts</th><th>Confidence</th></tr></thead>
+<thead><tr><th>Fallback</th><th>Why</th></tr></thead>
 <tbody>
-<tr><td><strong>Knight (same sword build)</strong> — Squire + Vaal Standard</td><td>Stay on the same skills if Master at Arms disappoints on launch day; the Knight was not changed in the Dec 8 / Dec 10 updates</td><td>Banners need 100 Glory, last 10 s, one per type, half Glory per hit, 50% less from Unique monsters</td><td>Medium (the only one with hands-on footage)</td></tr>
-<tr><td><strong>Shield Wall Warbringer</strong> — Warrior, the safest melee start after the notes</td><td>Still melee, but blocks and totems carry the defence, so gear matters less</td><td>Shield Wall attack time 1 s (was 1.25 s); Wooden Wall sends 30% of hit damage to the nearest Totem (was 20%); small block passives 8% (was 6%) (geekyinc summary of the notes) ${U}</td><td>Medium-high</td></tr>
-<tr><td><strong>Mace Titan / Warbringer</strong> — Warrior, Boneshatter or Earthshatter/Sunder</td><td>Cheap, solid, maces lost their attack-speed penalty</td><td>Boneshatter, Earthquake, Earthshatter, Forge Hammer, Sunder at 100% base speed; Boneshatter gives Endurance Charges on stun; Sunder animation more fluid</td><td>Medium</td></tr>
-<tr><td><strong><a href="/poe2/djinn-disciple">Djinn Disciple</a></strong> — the backup character</td><td>If the sword isn’t clicking, there is no shame in pushing the Djinn into maps instead</td><td>Campaign untouched; endgame lost Archon of Undeath and Muster (see its page)</td><td>High for the campaign</td></tr>
+<tr><td><strong>Master at Arms</strong> (same skills)</td><td>If you prefer it at a trial; see <a href="#ascendancy">Ascendancy</a>. Popular on the day-1 ladder.</td></tr>
+<tr><td><strong><a href="/poe2/djinn-disciple">Djinn Disciple</a></strong></td><td>The backup character if swords stop being fun.</td></tr>
+<tr><td><strong>Shield Wall Warbringer</strong></td><td>Safest melee alternative; blocks and totems carry the defence.</td></tr>
 </tbody></table></div>
-<p class="note">Druid and Monk fallbacks were dropped on purpose (Phil doesn’t want to play them). The full starter shortlist and avoid list are on the <a href="/poe2#shortlist">PoE 2 plan page</a>. Re-check with real poe.ninja data before switching.</p>`,
+<p class="note">Druid and Monk are left out on purpose. The full shortlist is on the <a href="/poe2#shortlist">PoE 2 plan page</a>.</p>`,
     },
     {
-      id: "sources", title: "Sources and what is unverified",
+      id: "sources", title: "Sources",
       html: `
 <ul>
-  <li>${a("https://pathofexile2.com/community/post/683", "Official 1.0.0 patch notes")} (Dec 7 2026 PST) · GGG ${a("https://store.steampowered.com/news/app/2694490/view/698783137904199598", "launch FAQ, Steam news Dec 6")}.</li>
-  <li>GGG: ${a("https://youtu.be/WMo3RYyr4vY", "Duelist Deep Dive")} and ExileCon 2026 ${a("https://www.youtube.com/watch?v=e9-IgmB8glc", "Developing the Duelist and Shadow")} (transcripts read).</li>
-  <li>Creators: ${a("https://mobalytics.gg/poe-2/profile/fgkorbyn21/builds/1-0-cyclone-worldcutter-duelist-league-starter-full-guide-breakdown-wip", "FGKorbyn21 Cyclone + Worldcutter")} (Dec 8, WIP) · ${a("https://mobalytics.gg/poe-2/profile/mordarim/builds/duelist-knight-leveling-build-league-starter", "Mordarim Knight leveling")} (Dec 7) · Wudijo LA footage video · Sejrin reacting to Karn’s Munich footage.</li>
-  <li>Master at Arms (Dec 10): GGG on X ${a("https://x.com/pathofexile/status/2130860053838385435", "official post, five pictures")} · ${a("https://lockit.gg/poe2/1-0/master-at-arms/", "lockit.gg")} · ${a("https://poecaddy.com/blog/path-of-exile-2-master-at-arms-ascendancy", "poecaddy")} · ${a("https://mobalytics.gg/poe-2/guides/master-at-arms", "Mobalytics")} · ${a("https://maxroll.gg/poe2/news/path-of-exile-2-the-master-at-arms-ascendancy-reveal", "Maxroll news")} and ${a("https://maxroll.gg/poe2/resources/master-at-arms-ascendancy-overview", "overview")} · P4wnyhof ${a("https://www.youtube.com/watch?v=Pizopvaz4Xs", "video")} (transcript read).</li>
-  <li>Aggregators: ${a("https://raiddex.com/en/path-of-exile-2/guides/duelist-class", "raiddex Duelist")}, ${a("https://poe2.evergamer.com/duelist-builds-for-1-0", "evergamer Duelist builds")}, ${a("https://lockit.gg/poe2/1-0/knight/", "lockit.gg Knight")}, ${a("https://waypost.gg/poe-2/ascend", "Waypost ascendancy points")}.</li>
-  <li><strong>Master at Arms caveat:</strong> I found no news or forum post for the reveal, only GGG’s X post with five pictures; I read the node text from them. Node costs and connections are now confirmed by GGG’s tree export (Dec 10, 7:12 PM). The Reddit post about the tree couldn’t be opened from here; the data came straight from GGG’s GitHub. Fubgun’s reaction post was unreadable.</li>
-  <li>${GGG} (1.0.0 preview, pushed Dec 10 2026 7:12 PM Toronto): ascendancy costs, connections and main-tree notables tagged ${T}.</li>
-  <li><strong>Unverified:</strong> all creator quotes and levels are from pre-launch guides; Zizaran, ronarray, LilBotQ, Fubgun and Palsteron opinions are second-hand; I could not watch videos or reach Reddit; Cyclone supports and the passive tree are not published. Knowledge-base file: <code>POE2-1.0-sword-duelist-plan-2026-12-08.md</code>.</li>
+  <li>Zizaran, ${a("https://www.youtube.com/watch?v=zadlnBHu-8Y", "One of my SMOOTHEST Leveling Experiences! - Day 1 Knight Build Update")} (Dec 12 2026, transcript read) and his ${a("https://maxroll.gg/poe2/planner/pqfmkm08", "Maxroll planner “Knight for video”")} (level 68: gems, gear, passive order read directly).</li>
+  <li>Zizaran, ${a("https://www.youtube.com/watch?v=u_sjIG39jGk", "My League Start Build! - Duelist KNIGHT Ascended Guide")} (Dec 11, pre-launch plan).</li>
+  <li>${a("https://pathofexile2.com/community/post/683", "Official 1.0.0 patch notes")} and ${GGG} (1.0.0 preview, Dec 10) for node text and costs.</li>
+  <li>Zone rewards for Acts 1–4 come from the last Early Access checklist; Acts 5–6 have no route here yet.</li>
+  <li><strong>Not verified:</strong> the names and text of the first notable cluster (see Still open), the “Crusade of Justice” option name, and the act cut-offs in the tree viewer.</li>
 </ul>`,
     },
   ],

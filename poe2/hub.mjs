@@ -10,11 +10,11 @@ export default {
   hero: {
     eyebrow: "Path of Exile 2 · Full Release 1.0 · Conquerors of Wraeclast",
     title: "PoE 2 1.0 launch plan",
-    lede: "Launch plan: start with the <strong>sword Duelist</strong> (Master at Arms, Cyclone → Worldcutter). The <strong>Djinn summoner</strong> is the safe backup if swords don’t click by the level 30 check. Monk and Druid are left out on purpose.",
-    pills: ["PoE 2 only", "Patch 1.0.0", "Softcore trade", "Launch Fri Dec 11 · 2 PM Toronto", "Updated Dec 11 2026"],
+    lede: "Launch plan: the <strong>sword Duelist Knight</strong>, following Zizaran’s live route (Bloodied Blade → Charged Slash, Squire, Kalguuran Standard). The <strong>Djinn summoner</strong> is the safe backup if swords don’t click by the level 30 check. Monk and Druid are left out on purpose.",
+    pills: ["PoE 2 only", "Patch 1.0.0", "Softcore trade", "Launch Fri Dec 11 · 2 PM Toronto", "Updated Dec 12 2026"],
   },
   plan: [
-    ["Fri–Sun", "Sword Duelist", "Level act by act with the bottom bar. Blood of the Arena at the first trial (~20), Cyclone at 22–23. P4wnyhof updates his tree live, act by act."],
+    ["Fri–Sun", "Sword Duelist", "Level act by act with the bottom bar: Bloodied Blade → Charged Slash all the way. Knight at the first trial (~20) for the Squire. The tree shows Ziz’s own points per act."],
     ["Level 30", "Honest check", "Clear and defence feel fine? Keep going. If not, the tree refund is free: switch skills, or start the Djinn backup."],
     ["Mid-week", "Check the data", "poe.ninja class shares, day-1 hotfixes and the sword page’s Pending list. Fill in the Act 5–6 route as you go."],
   ],
@@ -50,7 +50,7 @@ export default {
 <tr class="hl-row"><td>1</td><td><strong><a href="/poe2/djinn-disciple">Djinn Disciple of Varashta</a></strong> (Sorceress) — backup</td><td>5</td><td>3.5</td><td>Campaign untouched; Archon of Undeath and Muster now Undead-only, so the endgame lost its biggest multipliers ${O}. Creators: “nerfed, but still strong”, “very tanky”.</td><td>High (campaign), medium (endgame)</td></tr>
 <tr><td>2</td><td>Lightning Arrow Deadeye (Ranger)</td><td>4</td><td>4</td><td>Lightning Arrow attack speed raised to 100% of base; Fubgun’s 1.0 leveling guide (Dec 7) is the consensus Ranger pick. Squishy early. ${U}</td><td>Medium-high</td></tr>
 <tr><td>3</td><td>Shield Wall Warbringer (Warrior)</td><td>4.5</td><td>3</td><td>Every Warbringer change is a buff: Shield Wall attack time 1 s (was 1.25 s), more damage to Totems, block passives 8% (was 6%). ${U}</td><td>Medium-high</td></tr>
-<tr class="hl-row"><td>4</td><td><strong><a href="/poe2/sword-knight">Sword Duelist</a></strong> (Master at Arms / Knight) — launch pick</td><td>4?</td><td>4?</td><td>Brand-new class: guides are works in progress, gear-hungry (elemental rings for Cyclone). Tree out since Dec 10: Master at Arms costs confirmed, no creator PoBs yet.</td><td>Low (no live data)</td></tr>
+<tr class="hl-row"><td>4</td><td><strong><a href="/poe2/sword-knight">Sword Duelist</a></strong> (Knight, Zizaran’s route) — launch pick</td><td>4?</td><td>4?</td><td>Zizaran reached maps on it from launch (Dec 12): Charged Slash with lightning supports one-shots most campaign bosses. Not very tanky.</td><td>Medium-high (proven live)</td></tr>
 <tr><td>5</td><td>Galvanic Rounds crossbow (Mercenary)</td><td>4</td><td>3.5</td><td>Galvanic Rounds damage greatly increased, with chaining beams; the guide is built to work with bad gear. Mercenary was reworked, so check the tree. ${U}</td><td>Medium</td></tr>
 <tr><td>6</td><td>Essence Drain / Contagion Lich (Witch)</td><td>4</td><td>3</td><td>Contagion now spreads each poison to one enemy and has 20% more area (was 50%) ${O}; Essence Drain scales better late.</td><td>Medium</td></tr>
 <tr><td>7</td><td>Infiltrator / Assassin (Shadow)</td><td>?</td><td>?</td><td>New class, zero live data; Eclipse Assassin is described as powerful but complex.</td><td>Low</td></tr>
