@@ -1241,6 +1241,7 @@ body.poe2 .btn-gold { background: linear-gradient(180deg, #bfe3f2, #6fb4d6); col
 .tag-unc { color: #1a1206; background: #e0b25a; }
 .tag-off { color: #0d1418; background: #8fd0a0; }
 .tag-pend { color: #fff; background: #a1493a; }
+.tag-ziz { color: #0d1418; background: #9cc4ef; }
 .pending-box { margin-top: 0.4rem; }
 .tbl-wrap { overflow-x: auto; margin: 0.8rem 0 1rem; }
 .tbl { border-collapse: collapse; width: 100%; font-family: var(--font-ui); font-size: 0.88rem; color: var(--ink-soft); }
