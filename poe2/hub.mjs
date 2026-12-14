@@ -11,7 +11,7 @@ export default {
     eyebrow: "Path of Exile 2 · Full Release 1.0 · Conquerors of Wraeclast",
     title: "PoE 2 1.0 launch plan",
     lede: "Launch plan: the <strong>sword Duelist Knight</strong>, following Zizaran’s live route (Bloodied Blade → Charged Slash, Squire, Kalguuran Standard). The <strong>Djinn summoner</strong> is the safe backup if swords don’t click by the level 30 check. Monk and Druid are left out on purpose.",
-    pills: ["PoE 2 only", "Patch 1.0.0", "Softcore trade", "Launch Fri Dec 11 · 2 PM Toronto", "Updated Dec 12 2026"],
+    pills: ["PoE 2 only", "Patch 1.0.0", "Softcore trade", "Launch Fri Dec 11 · 2 PM Toronto", "Updated Dec 13 2026"],
   },
   plan: [
     ["Fri–Sun", "Sword Duelist", "Level act by act with the bottom bar: Bloodied Blade → Charged Slash all the way. Knight at the first trial (~20) for the Squire. The tree shows Ziz’s own points per act."],
